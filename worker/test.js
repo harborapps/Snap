@@ -171,5 +171,40 @@ await t('calibration fixes an overconfident model', async () => {
   assert.ok(calibrated(0.95, f.a, f.b) < 0.85, JSON.stringify(f));
 });
 
+await t('weather: brackets, features, model and training run end to end', async () => {
+  const { bracket, eventDate, climateDay } = await import('../scripts/build-weather.mjs');
+  assert.deepEqual(bracket({ strike_type: 'between', floor_strike: 46, cap_strike: 47 }), { lo: 46, hi: 47 });
+  assert.deepEqual(bracket({ strike_type: 'less', cap_strike: 46 }), { lo: null, hi: 45 });
+  assert.deepEqual(bracket({ strike_type: 'greater', floor_strike: 53 }), { lo: 54, hi: null });
+  assert.equal(eventDate('KXHIGHNY-26DEC12'), '2026-12-12');
+  assert.equal(climateDay(Date.UTC(2026, 6, 4, 4, 30)), '2026-07-03');
+  const W = await import('../docs/lib/weather.js');
+  // fake climate: temps rise to a peak around 3pm, official high = max reading + 0 or 1
+  let seed = 3; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  const days = [];
+  for (let i = 0; i < 400; i++) {
+    const date = new Date(Date.UTC(2025, 0, 1) + i * 864e5).toISOString().slice(0, 10);
+    const peak = 40 + 30 * Math.sin((i / 365) * Math.PI) + rnd() * 10;
+    const obs = [];
+    for (let m = 51; m < 1440; m += 60) obs.push([m, Math.round((peak - 12 + 12 * Math.max(0, Math.sin(((m - 360) / 900) * Math.PI))) * 10) / 10]);
+    const M = Math.max(...obs.map((o) => o[1]));
+    days.push({ date, high: Math.round(M) + (rnd() < 0.3 ? 1 : 0), obs });
+  }
+  const f = W.featuresAt(days[0].obs, 900, days[0].date);
+  assert.ok(f && f.hour === 15);
+  const model = W.buildTable(days.slice(0, 300));
+  const late = W.featuresAt(days[350].obs, 1380, days[350].date);
+  const pIn = W.bracketProb(model, late, days[350].high - 1, days[350].high);
+  assert.ok(pIn > 0.9, `late-day bracket chance ${pIn}`);
+  // markets priced naively at 50/50 all day → the model should find winners late
+  const mk = { days: days.slice(200).map((d) => {
+    const lo = d.high - (d.high % 2), markets = [];
+    for (let b = lo - 6; b <= lo + 6; b += 2) markets.push({ ticker: `${d.date}-${b}`, title: `${b}-${b + 1}`, lo: b, hi: b + 1, result: d.high >= b && d.high <= b + 1 ? 'yes' : 'no', px: Array.from({ length: 200 }, (_, k) => [300 + k * 5, 15, 20]) });
+    return { date: d.date, markets };
+  }) };
+  const r = W.trainWeather({ days }, mk, { target: 0.75 });
+  assert.ok(r.best && r.passed, JSON.stringify({ best: r.best?.test, top: r.top }));
+});
+
 if (failed) { console.log(`\n${failed} failed`); process.exit(1); }
 console.log('\nall passed');

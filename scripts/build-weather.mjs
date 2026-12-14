@@ -86,6 +86,23 @@ async function kalshiEvents() {
       if (!cursor || !(j.events || []).length) break;
     }
   }
+  // older markets live in Kalshi's historical archive (also the older HIGHNY series)
+  for (const series of [SERIES, 'HIGHNY']) {
+    let cursor = '';
+    const byEvent = new Map();
+    for (let page = 0; page < 60; page++) {
+      let j;
+      try { j = await get(`${KALSHI}/historical/markets?series_ticker=${series}&limit=1000${cursor ? `&cursor=${encodeURIComponent(cursor)}` : ''}`, { wait: 150 }); } catch (e) { console.error('  historical', series, e.message); break; }
+      for (const m of j.markets || []) {
+        if (!byEvent.has(m.event_ticker)) byEvent.set(m.event_ticker, { event_ticker: m.event_ticker, series, markets: [] });
+        byEvent.get(m.event_ticker).markets.push(m);
+      }
+      cursor = j.cursor;
+      if (!cursor || !(j.markets || []).length) break;
+    }
+    log(`  historical ${series}: ${byEvent.size} events`);
+    out.push(...byEvent.values());
+  }
   const seen = new Set();
   return out.filter((e) => !seen.has(e.event_ticker) && seen.add(e.event_ticker));
 }
@@ -122,7 +139,8 @@ async function loadMarkets(prev) {
       const b = bracket(m);
       if (!b || !['yes', 'no'].includes(m.result)) continue;
       const q = `?start_ts=${Math.floor(start / 1000)}&end_ts=${Math.floor(end / 1000)}&period_interval=1`;
-      let j = await get(`${KALSHI}/series/${SERIES}/markets/${m.ticker}/candlesticks${q}`, { wait: 120 }).catch(() => ({}));
+      const series = e.series || String(e.event_ticker).split('-')[0] || SERIES;
+      let j = e.series ? {} : await get(`${KALSHI}/series/${series}/markets/${m.ticker}/candlesticks${q}`, { wait: 120 }).catch(() => ({}));
       if (!(j.candlesticks || []).length) j = await get(`${KALSHI}/historical/markets/${m.ticker}/candlesticks${q}`, { wait: 120 }).catch(() => ({}));
       const c = (x) => (x === undefined || x === null || x === '' ? null : Math.round(Number(x) * 100));
       // 5-minute snapshots: [minutes after 05:00Z, yes bid, yes ask]
