@@ -74,11 +74,11 @@ export function bracketProb(model, f, lo, hi) {
   return Math.min(0.998, Math.max(0.002, p));
 }
 
-/** Price showing at minute t: last 5-minute snapshot at or before t. */
+/** Price showing at minute t: the last change at or before t. */
 export function priceAt(px, t) {
   let last = null;
   for (const row of px) { if (row[0] > t) break; last = row; }
-  return last && last[0] >= t - 15 ? { yb: last[1], ya: last[2] } : null;
+  return last ? { yb: last[1], ya: last[2] } : null;
 }
 
 /** Every candidate trade at one moment: both sides of every bracket with its chance and cost. */

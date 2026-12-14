@@ -12,6 +12,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { execSync } from 'node:child_process';
 
 const args = process.argv.slice(2);
 const opt = (k, d) => { const i = args.indexOf(`--${k}`); return i >= 0 ? args[i + 1] : d; };
@@ -128,7 +129,8 @@ export function bracket(m) {
   return null;
 }
 
-async function loadMarkets(prev) {
+async function loadMarkets(prev, saveProgress) {
+  let added = 0;
   const have = new Map((prev?.days || []).map((d) => [d.date, d]));
   const events = await kalshiEvents();
   log(`${events.length} ${SERIES} events; dates ${events.map((e) => eventDate(e.event_ticker)).filter(Boolean).sort()[0]} → ${events.map((e) => eventDate(e.event_ticker)).filter(Boolean).sort().at(-1)}`);
@@ -161,10 +163,13 @@ async function loadMarkets(prev) {
         if (slot === lastSlot) px[px.length - 1] = [slot * 5, yb, ya]; else px.push([slot * 5, yb, ya]);
         lastSlot = slot;
       }
+      // keep only changes (the price holds until the next row)
+      for (let i = px.length - 1; i > 0; i--) if (px[i][1] === px[i - 1][1] && px[i][2] === px[i - 1][2]) px.splice(i, 1);
       markets.push({ ticker: m.ticker, title: m.yes_sub_title, lo: b.lo, hi: b.hi, result: m.result, px });
     }
     if (markets.length) have.set(date, { date, event: e.event_ticker, markets }); else { skipped.noMarkets++; if (skipped.noMarkets < 4) log('  no usable markets', e.event_ticker, (e.markets || []).length, JSON.stringify((e.markets || [])[0] || {}).slice(0, 400)); }
     log(`  ${date}: ${markets.length} markets`);
+    if (++added % 150 === 0 && saveProgress) saveProgress({ series: SERIES, days: [...have.values()].sort((a, b) => a.date.localeCompare(b.date)) });
   }
   log('skipped', JSON.stringify(skipped));
   return { series: SERIES, note: 'px = [minutes after 05:00 UTC, yes bid ¢, yes ask ¢] every 5 min; lo/hi = winning highs, inclusive', days: [...have.values()].sort((a, b) => a.date.localeCompare(b.date)) };
@@ -175,7 +180,12 @@ async function main() {
   const read = (f) => { try { return JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8')); } catch { return null; } };
   const write = (f, d) => { fs.writeFileSync(path.join(DIR, f), JSON.stringify(d)); log(`wrote ${f}: ${(fs.statSync(path.join(DIR, f)).size / 1e6).toFixed(1)} MB`); };
   let failed = false;
-  try { const mk = await loadMarkets(read('weather-nyc-markets.json')); write('weather-nyc-markets.json', mk); } catch (e) { console.error('markets:', e.message); failed = true; }
+  // in GitHub Actions, commit progress as it goes so a long first run can't lose everything
+  const saveProgress = process.env.GITHUB_ACTIONS ? (doc) => {
+    write('weather-nyc-markets.json', { ...doc, note: 'partial' });
+    try { execSync('git add docs/data && git commit -qm "Weather history: progress" && git pull -q --rebase origin main && git push -q', { stdio: 'inherit' }); } catch (e) { console.error('progress push failed'); }
+  } : null;
+  try { const mk = await loadMarkets(read('weather-nyc-markets.json'), saveProgress); write('weather-nyc-markets.json', mk); } catch (e) { console.error('markets:', e.message); failed = true; }
   try { const obs = await loadObs(read('weather-nyc-obs.json')); write('weather-nyc-obs.json', obs); } catch (e) { console.error('obs:', e.message); failed = true; }
   if (failed) process.exitCode = 1;
 }
