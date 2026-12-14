@@ -30,7 +30,7 @@ jobs:
         with:
           node-version: '22'
       - name: Build weather history
-        run: node scripts/build-weather.mjs
+        run: node scripts/build-weather.mjs 2>&1 | tee docs/data/weather-build.log
       - name: Commit if changed
         if: always()
         run: |

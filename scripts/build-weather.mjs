@@ -80,6 +80,7 @@ async function kalshiEvents() {
   for (const status of ['settled', 'closed']) {
     let cursor = '';
     for (let page = 0; page < 40; page++) {
+      log(`  /events ${status} page ${page}`);
       const j = await get(`${KALSHI}/events?series_ticker=${SERIES}&status=${status}&limit=200&with_nested_markets=true${cursor ? `&cursor=${encodeURIComponent(cursor)}` : ''}`, { wait: 150 });
       out.push(...(j.events || []));
       cursor = j.cursor;
@@ -128,10 +129,12 @@ export function bracket(m) {
 async function loadMarkets(prev) {
   const have = new Map((prev?.days || []).map((d) => [d.date, d]));
   const events = await kalshiEvents();
-  log(`${events.length} ${SERIES} events`);
+  log(`${events.length} ${SERIES} events; dates ${events.map((e) => eventDate(e.event_ticker)).filter(Boolean).sort()[0]} → ${events.map((e) => eventDate(e.event_ticker)).filter(Boolean).sort().at(-1)}`);
+  const skipped = { noDate: 0, have: 0, noMarkets: 0 };
   for (const e of events) {
     const date = eventDate(e.event_ticker);
-    if (!date || have.has(date)) continue;
+    if (!date) { skipped.noDate++; continue; }
+    if (have.has(date)) { skipped.have++; continue; }
     const start = Date.parse(`${date}T10:00:00Z`); // 5am EST / 6am EDT on the day
     const end = Date.parse(`${date}T05:00:00Z`) + 86400000;
     const markets = [];
@@ -158,9 +161,10 @@ async function loadMarkets(prev) {
       }
       markets.push({ ticker: m.ticker, title: m.yes_sub_title, lo: b.lo, hi: b.hi, result: m.result, px });
     }
-    if (markets.length) have.set(date, { date, event: e.event_ticker, markets });
+    if (markets.length) have.set(date, { date, event: e.event_ticker, markets }); else { skipped.noMarkets++; if (skipped.noMarkets < 4) log('  no usable markets', e.event_ticker, (e.markets || []).length, JSON.stringify((e.markets || [])[0] || {}).slice(0, 400)); }
     log(`  ${date}: ${markets.length} markets`);
   }
+  log('skipped', JSON.stringify(skipped));
   return { series: SERIES, note: 'px = [minutes after 05:00 UTC, yes bid ¢, yes ask ¢] every 5 min; lo/hi = winning highs, inclusive', days: [...have.values()].sort((a, b) => a.date.localeCompare(b.date)) };
 }
 
