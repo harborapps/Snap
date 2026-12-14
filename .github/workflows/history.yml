@@ -1,0 +1,42 @@
+name: Season history
+
+# Rebuilds docs/data/history-<season>.json: nflverse play-by-play lined up with
+# Kalshi's 1-minute prices for every finished NFL game. The app's
+# "Train on past games" reads it. Runs every Tuesday after Monday Night Football.
+on:
+  schedule:
+    - cron: '17 14 * * 2'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/build-history.mjs'
+      - '.github/workflows/history.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: history
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build season history
+        run: node scripts/build-history.mjs
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Season history: $(date -u +%F)"
+          git pull --rebase origin main
+          git push

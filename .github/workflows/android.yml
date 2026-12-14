@@ -8,6 +8,7 @@ on:
     paths:
       - 'android/**'
       - 'docs/**'
+      - '!docs/data/**'
       - '.github/workflows/android.yml'
   pull_request:
     branches: [main]

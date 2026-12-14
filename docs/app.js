@@ -337,14 +337,15 @@ async function renderTest() {
   const out = $('#test-out');
   out.innerHTML = '<div class="card loading"><div class="spin"></div>Loading recorded games…</div>';
   let games;
-  try { games = (await api('/games')).games.filter((g) => g.ticks > 10); } catch (e) { out.innerHTML = errCard(e); return; }
+  try { games = (await api('/games')).games.filter((g) => g.ticks > 10); } catch (e) { out.innerHTML = trainCard() + errCard(e); bindTrain(); return; }
   const sel = store.get('btGame', 'all');
-  out.innerHTML = `<div class="card">
-      <h2>Backtest</h2>
-      <p class="muted small">Replays recorded games with your settings (${pct(config.minProb)}+ chance, ${config.minEdgeCents}¢+ edge, ${config.maxSpreadCents}¢ max spread) and shows what each holding time would have made after fees.</p>
+  out.innerHTML = trainCard() + `<div class="card">
+      <h2>Backtest your recordings</h2>
+      <p class="muted small">Replays games your recorder caught with your settings (${pct(config.minProb)}+ chance, ${config.minEdgeCents}¢+ edge, ${config.maxSpreadCents}¢ max spread) and shows what each holding time would have made after fees.</p>
       <div class="field"><select id="bt-game"><option value="all">All recorded games (${games.length})</option>${games.map((g) => `<option value="${esc(g.id)}" ${sel === g.id ? 'selected' : ''}>${esc(g.title)} · ${g.status}</option>`).join('')}</select></div>
       <button class="primary" id="bt-run" style="padding:10px 16px" ${games.length ? '' : 'disabled'}>Run</button>
     </div><div id="bt-out">${games.length ? '' : '<div class="card empty muted">Nothing recorded yet. Leave the recorder running through a game (Monday Night Football works) and come back.</div>'}</div>`;
+  bindTrain();
   $('#bt-run').onclick = async () => {
     const choice = $('#bt-game').value; store.set('btGame', choice);
     const list = choice === 'all' ? games : games.filter((g) => g.id === choice);
@@ -372,6 +373,76 @@ async function renderTest() {
   };
 }
 
+// ---------- training on past games ----------
+const DATA = 'https://raw.githubusercontent.com/harborapps/Snap/main/docs/data/';
+const hold = (h) => (h === 0 ? 'to the end' : h === 120 ? '2 min' : h === 300 ? '5 min' : `${h}s`);
+
+function trainCard() {
+  const tr = config.trained;
+  return `<div class="card">
+    <h2>Train on past games</h2>
+    <p class="muted small">Replays this season's NFL games: Kalshi's minute-by-minute prices lined up with every play. Snap tunes the model on the earlier weeks, then checks it on the later weeks it never saw, and looks for a threshold where trades really win ${pct(0.85)} of the time and still make money after fees.</p>
+    ${tr ? `<p class="small"><span class="pill good">In use</span> Trained ${new Date(tr.at).toLocaleDateString()} on ${tr.games} games · hold ${esc(hold(tr.horizon))} · ${pct(tr.threshold)}+ · checked ${pct(tr.testWin)} wins on unseen weeks</p>` : ''}
+    <div class="row"><button class="primary" id="tr-run" style="padding:10px 16px">Train</button><span id="tr-msg" class="small muted" style="align-self:center"></span></div>
+    <div id="tr-out"></div>
+  </div>`;
+}
+
+function bindTrain() {
+  const btn = $('#tr-run');
+  if (!btn) return;
+  btn.onclick = async () => {
+    const msg = $('#tr-msg'), res = $('#tr-out');
+    btn.disabled = true; msg.textContent = 'Loading past games…'; res.innerHTML = '';
+    let doc;
+    try {
+      const idx = await fetch(`${DATA}index.json`, { cache: 'no-cache' }).then((r) => r.json());
+      const season = Math.max(...idx.seasons);
+      doc = await fetch(`${DATA}history-${season}.json`, { cache: 'no-cache' }).then((r) => r.json());
+    } catch (e) { msg.innerHTML = '<span class="bad-t">No past-game data yet. It builds weekly on GitHub (Actions → "Season history").</span>'; btn.disabled = false; return; }
+    if (!doc.games?.length) { msg.textContent = 'No games in the data yet.'; btn.disabled = false; return; }
+    const w = new Worker(new URL('./train-worker.js', import.meta.url), { type: 'module' });
+    const phone = /Android|iPhone|iPad/i.test(navigator.userAgent);
+    w.postMessage({ games: doc.games, target: 0.85, sampleEvery: phone ? 2 : 1 });
+    w.onmessage = (e) => {
+      if (e.data.type === 'progress') { msg.textContent = `${Math.round(e.data.f * 100)}% · ${e.data.text}`; return; }
+      w.terminate(); btn.disabled = false;
+      if (e.data.type === 'error') { msg.innerHTML = `<span class="bad-t">${esc(e.data.message)}</span>`; return; }
+      msg.textContent = '';
+      showTraining(e.data.result, doc);
+    };
+  };
+}
+
+function showTraining(r, doc) {
+  const res = $('#tr-out');
+  const calTable = (rows) => `<table><tr><th>Snap said</th><th>Trades</th><th>Came true</th><th>¢ each</th></tr>${rows.filter((c) => c.n).map((c) => `<tr><td>${Math.round(c.lo * 100)}–${Math.round(c.hi * 100)}%</td><td>${c.n}</td><td class="${c.actual >= c.lo - 0.03 ? 'good-t' : 'bad-t'}">${pct(c.actual)}</td><td class="${c.avgCents > 0 ? 'good-t' : 'bad-t'}">${c.avgCents.toFixed(1)}</td></tr>`).join('')}</table>`;
+  const block = (x) => `<details ${r.best === x ? 'open' : ''}><summary>Hold ${esc(hold(x.horizon))}${r.best === x ? ' <span class="pill sig-pill">best</span>' : ''}</summary>
+      <p class="small muted">Tuned: trust in model ${Math.round(x.modelWeight * 100)}%, market catch-up ${x.catchUpSec}s, margin spread ${x.sigma}.</p>
+      ${x.pick ? `<p class="small">Earlier weeks, trading at ${pct(x.pick.threshold)}+: ${x.pick.n} trades, won <b>${pct(x.pick.winRate)}</b>, ${money(x.pick.dollars)}.<br>Unseen weeks, same settings: ${x.sim.trades} trades, won <b class="${x.sim.winRate >= 0.8 ? 'good-t' : 'bad-t'}">${pct(x.sim.winRate)}</b>, <b class="${x.sim.totalDollars > 0 ? 'good-t' : 'bad-t'}">${money(x.sim.totalDollars)}</b> at $${DEFAULT_CONFIG.stakeDollars} a trade.</p>`
+        : '<p class="small bad-t">No threshold reached 85% wins with a profit, even on the weeks it tuned on.</p>'}
+      <p class="small muted" style="margin-top:8px">Unseen weeks, after calibration:</p>${calTable(x.calibration)}
+    </details>`;
+  res.innerHTML = `
+    <p class="small" style="margin-top:10px">${r.games} games${doc.fake ? ' <span class="pill warn">TEST DATA</span>' : ''}: tuned on weeks 1–${r.cutWeek} (${r.trainGames}), checked on weeks ${r.cutWeek + 1}–${r.lastWeek} (${r.testGames}).</p>
+    ${r.best
+      ? `<div class="card signal" style="margin:10px 0"><b>Found one.</b> <p class="small">Hold ${esc(hold(r.best.horizon))}, trade at ${pct(r.best.pick.threshold)}+. On weeks it never saw: ${r.best.sim.trades} trades, ${pct(r.best.sim.winRate)} won, ${money(r.best.sim.totalDollars)}. Still a small sample: paper trade it before trusting it.</p>
+         <button class="primary" id="tr-use" style="padding:10px 16px">Use these settings</button></div>`
+      : `<div class="card banner" style="margin:10px 0"><b>No honest 85% setting yet.</b><p class="small muted">Nothing hit 85% wins and stayed profitable on the weeks it never saw. That usually means Kalshi's prices already reflect what the model knows. Snap stays on its current settings; try again as more weeks come in.</p></div>`}
+    ${r.results.map(block).join('')}
+    <p class="hint">Minute-by-minute prices can only test holds of 2 minutes or longer. Shorter holds get tested from your own recordings below.</p>`;
+  if ($('#tr-use')) $('#tr-use').onclick = async () => {
+    const b = r.best;
+    try {
+      config = await api('/config', { body: {
+        horizon: b.horizon, minProb: b.pick.threshold, catchUpSec: b.catchUpSec, modelWeight: b.modelWeight, calA: b.calA, calB: b.calB, sigma: { nfl: b.sigma },
+        trained: { at: Date.now(), games: r.games, season: doc.season, horizon: b.horizon, threshold: b.pick.threshold, testWin: b.sim.winRate, testDollars: b.sim.totalDollars },
+      } });
+      $('#tr-use').outerHTML = '<span class="good-t">Saved. Paper trading now uses these.</span>';
+    } catch (e) { alert(e.message); }
+  };
+}
+
 // ---------- settings ----------
 async function renderSettings() {
   const out = $('#settings-out');
@@ -393,6 +464,8 @@ async function renderSettings() {
       <div class="toggle"><span>College football</span><input type="checkbox" id="s-ncaaf" ${cfg.sports.ncaaf ? 'checked' : ''}></div>
       <div class="row"><button class="primary" id="s-save" style="padding:10px 16px">Save</button><span id="s-msg" class="small muted" style="align-self:center"></span></div>
     </div>
+
+    ${cfg.trained ? `<div class="card"><h2>Trained settings</h2><p class="small muted">From ${cfg.trained.games} past games (${new Date(cfg.trained.at).toLocaleDateString()}): trust in model ${Math.round((cfg.modelWeight ?? 1) * 100)}%, calibration on.</p><button class="ghost" id="s-untrain">Go back to the untrained model</button></div>` : ''}
 
     <div class="card"><h2>Real money</h2>
       ${cfg.unlocked
@@ -429,6 +502,7 @@ async function renderSettings() {
     try { config = await api('/config', { body: { unlockPassword: $('#s-pw').value } }); renderSettings(); }
     catch (e) { $('#s-pwmsg').innerHTML = `<span class="bad-t">${esc(e.status === 403 ? 'Wrong password' : e.message)}</span>`; }
   };
+  if ($('#s-untrain')) $('#s-untrain').onclick = async () => { config = await api('/config', { body: { resetTraining: true } }); renderSettings(); };
   if ($('#s-lock')) $('#s-lock').onclick = async () => { config = await api('/config', { body: { lock: true } }); renderSettings(); };
   bindSetup(out);
 }

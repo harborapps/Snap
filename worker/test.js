@@ -151,5 +151,25 @@ await t('recorder sleeps when no games are on', async () => {
   assert.ok(wait >= 2000 && wait <= 60000, String(wait));
 });
 
+await t('history: Kalshi events match nflverse games', async () => {
+  const { parseEventTicker, matchEvents, buildGame } = await import('../scripts/build-history.mjs');
+  assert.deepEqual(parseEventTicker('KXNFLGAME-26SEP13ARILAC'), { date: '2026-09-13', teams: 'ARILAC' });
+  const t0 = Date.UTC(2026, 8, 13, 20, 25);
+  const plays = Array.from({ length: 120 }, (_, i) => ({ t: t0 + i * 90000, sl: 3600 - i * 30, hp: i > 60 ? 7 : 0, ap: 0, pos: i % 2 ? 1 : -1, ytg: 50, down: 1 }));
+  const games = [{ id: '2026_01_LA_SF', week: 1, date: '2026-09-13', home: 'SF', away: 'LA', result: 7, plays }];
+  const pairs = matchEvents(games, [{ event_ticker: 'KXNFLGAME-26SEP13LARSF', markets: [{ ticker: 'KXNFLGAME-26SEP13LARSF-LAR' }, { ticker: 'KXNFLGAME-26SEP13LARSF-SF' }] }]);
+  assert.equal(pairs.length, 1); assert.equal(pairs[0].ticker, 'KXNFLGAME-26SEP13LARSF-SF');
+  const cs = Array.from({ length: 220 }, (_, i) => ({ ts: t0 - 20 * 60000 + i * 60000, yb: 55, ya: 57 }));
+  const g = buildGame(games[0], cs);
+  assert.ok(g.S > 0 && g.ticks.length > 100 && g.homeWon === 1);
+});
+
+await t('calibration fixes an overconfident model', async () => {
+  const { fitCalibration, calibrated } = await import('../docs/lib/model.js');
+  const s = []; for (let i = 0; i < 2000; i++) { const p = 0.5 + (i % 50) / 100; s.push({ p, win: (i * 7919) % 1000 < (0.5 + (p - 0.5) / 2) * 1000 }); }
+  const f = fitCalibration(s);
+  assert.ok(calibrated(0.95, f.a, f.b) < 0.85, JSON.stringify(f));
+});
+
 if (failed) { console.log(`\n${failed} failed`); process.exit(1); }
 console.log('\nall passed');

@@ -248,22 +248,42 @@ export function profitChance({ side, bid, ask, state, S, sigma, horizon, count =
   const meanLeadLater = state.lead + S * fStep + edgeNow * driveShare;
   const sdStep = Math.max(sigma * Math.sqrt(fStep), 0.25);
   let pHomeUp = 1 - phi((leadNeeded - meanLeadLater) / sdStep);
-  if (fLater <= 0) pHomeUp = meanLeadLater > leadNeeded ? 1 : 0;
   const p = side === 'yes' ? pHomeUp : 1 - pHomeUp;
   return { p: Math.max(0, Math.min(1, p)), needFair: needYesFair, costs, spread };
 }
 
 /** Full read of one moment: fair price, edge vs. market and profit chance for both sides. */
-export function evaluate({ state, market, S, sigma, horizon, count = 10, catchUpSec = CATCH_UP_SEC }) {
-  const fair = winProb({ lead: state.lead, secondsLeft: state.secondsLeft, S, edge: possessionEdge(state), sigma });
+export function evaluate({ state, market, S, sigma, horizon, count = 10, catchUpSec = CATCH_UP_SEC, modelWeight = 1 }) {
+  const raw = winProb({ lead: state.lead, secondsLeft: state.secondsLeft, S, edge: possessionEdge(state), sigma });
   const yesBid = market.yesBid, yesAsk = market.yesAsk;
+  // How much to trust the model over the market (training picks this). 1 = all model.
+  const mid = yesBid != null && yesAsk != null ? (yesBid + yesAsk) / 200 : raw;
+  const fair = modelWeight * raw + (1 - modelWeight) * mid;
   const noBid = yesAsk != null ? 100 - yesAsk : null, noAsk = yesBid != null ? 100 - yesBid : null;
   const yes = profitChance({ side: 'yes', bid: yesBid, ask: yesAsk, state, S, sigma, horizon, count, fair, catchUpSec });
   const no = profitChance({ side: 'no', bid: noBid, ask: noAsk, state, S, sigma, horizon, count, fair, catchUpSec });
   const fairC = fair * 100;
   return {
-    fair,
+    fair, rawFair: raw,
     yes: yes && { ...yes, ask: yesAsk, bid: yesBid, edgeCents: fairC - yesAsk - yes.costs },
     no: no && { ...no, ask: noAsk, bid: noBid, edgeCents: (100 - fairC) - noAsk - no.costs },
   };
+}
+
+// ---------- calibration ----------
+const logit = (p) => Math.log(Math.max(1e-6, Math.min(1 - 1e-6, p)) / (1 - Math.max(1e-6, Math.min(1 - 1e-6, p))));
+/** Map the model's raw chance onto what actually happened in past games: 1/(1+e^-(a·logit(p)+b)). */
+export const calibrated = (p, a = 1, b = 0) => (p === null || p === undefined ? p : 1 / (1 + Math.exp(-(a * logit(p) + b))));
+
+/** Fit a and b (Platt scaling) by gradient descent on [{p, win}] samples. */
+export function fitCalibration(samples, iters = 300, lr = 0.5) {
+  if (samples.length < 20) return { a: 1, b: 0 };
+  let a = 1, b = 0;
+  const xs = samples.map((s) => logit(s.p)), ys = samples.map((s) => (s.win ? 1 : 0));
+  for (let k = 0; k < iters; k++) {
+    let ga = 0, gb = 0;
+    for (let i = 0; i < xs.length; i++) { const q = 1 / (1 + Math.exp(-(a * xs[i] + b))); ga += (q - ys[i]) * xs[i]; gb += q - ys[i]; }
+    a -= (lr * ga) / xs.length; b -= (lr * gb) / xs.length;
+  }
+  return { a, b };
 }

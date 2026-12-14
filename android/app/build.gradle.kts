@@ -50,7 +50,7 @@ android {
 }
 
 val syncWeb by tasks.registering(Sync::class) {
-    from(rootProject.file("../docs")) { exclude("sw.js") }
+    from(rootProject.file("../docs")) { exclude("sw.js", "data/**") }
     into(layout.buildDirectory.dir("webassets/web"))
 }
 tasks.named("preBuild") { dependsOn(syncWeb) }

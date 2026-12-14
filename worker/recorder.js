@@ -172,7 +172,7 @@ export class RecorderCore {
     this.keepRaw(g.id, now, live, state);
     const homeTicker = this.resolveHome(g, state);
     const market = homeTicker ? marketPrices(mktByTicker.get(homeTicker)) : { yesBid: null, yesAsk: null };
-    const sigma = SPORTS[g.sport]?.sigma || 13.45;
+    const sigma = cfg.sigma?.[g.sport] || SPORTS[g.sport]?.sigma || 13.45;
     const mid = market.yesBid != null && market.yesAsk != null ? (market.yesBid + market.yesAsk) / 200 : null;
 
     // the home team's strength: keep reading it from the price until kickoff,
@@ -273,7 +273,7 @@ export class RecorderCore {
       const ticks = this.rows('SELECT ts, yb, ya, hp, ap, sl, poss, ytg, down, status, fair, py, pn FROM ticks WHERE game = ? AND ts > ? ORDER BY ts', g.id, since);
       const plays = this.rows('SELECT ts, text, hp, ap, yb, ya FROM plays WHERE game = ? AND ts > ? ORDER BY ts DESC LIMIT 300', g.id, since);
       const trades = this.rows('SELECT json FROM trades WHERE game = ? ORDER BY opened_at DESC LIMIT 200', g.id).map((r) => JSON.parse(r.json));
-      return { now, game: this.gameRow(g), sigma: SPORTS[g.sport]?.sigma, ticks, plays, trades };
+      return { now, game: this.gameRow(g), sigma: this.config().sigma?.[g.sport] || SPORTS[g.sport]?.sigma, ticks, plays, trades };
     }
     m = path.match(/^\/raw\/([^/]+)$/);
     if (method === 'GET' && m) {

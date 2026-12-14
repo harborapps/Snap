@@ -26,6 +26,19 @@ Home win chance = `Φ((lead + S·f + drive) / (σ·√f))`, the classic normal-m
 
 This is a starting model. The recorder keeps samples of Kalshi's raw feed (Game → "Show raw feed data") so the parser and model can be tightened against real games.
 
+## Train on past games (aiming for 85%)
+
+Backtest → **Train on past games** replays this season's NFL games. A GitHub Action (`.github/workflows/history.yml`) runs every Tuesday. It lines up Kalshi's 1-minute prices for every finished game with the free nflverse play-by-play and saves the result to `docs/data/history-<season>.json`.
+
+Training then:
+
+1. Tunes the model on the earlier ~70% of weeks: how much to trust the model over the market, how fast the market catches up, and how much final margins vary.
+2. **Calibrates** the chance of profit, so "85%" means trades like it actually won about 85% of the time in past games.
+3. Picks the lowest threshold where trading the earlier weeks won 85%+ **and** made money after fees.
+4. Checks that threshold on the later weeks it never saw. You only get a "Use these settings" button if it still wins about 85% (within 5 points) and makes money there too. Otherwise it says so plainly.
+
+Kalshi's public trades don't say who placed them, so this learns from the market's prices and the game results, not from following individual bettors. With minute prices, only holds of 2 minutes or longer can be trained this way. Shorter holds get tested on your own recordings.
+
 ## Set up the recorder
 
 You need a free Cloudflare account. About 5 minutes.

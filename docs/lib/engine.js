@@ -1,7 +1,7 @@
 // Snap's paper trader and backtester. Pure logic on plain objects; the
 // recorder (recorder.js) feeds it live ticks and stores what it returns.
 
-import { evaluate, takerFeeCents } from './model.js';
+import { evaluate, takerFeeCents, calibrated } from './model.js';
 
 export const HORIZONS = [
   { sec: 5, label: '5 sec' },
@@ -23,6 +23,10 @@ export const DEFAULT_CONFIG = {
   cooldownSec: 45,        // wait this long after a trade before another in the same game
   dailyLossCapDollars: 50,// stop paper trading for the day after losing this much
   catchUpSec: 180,        // how fast the market is assumed to close a gap with the model
+  modelWeight: 1,         // trust in the model vs. the market price (1 = all model); training sets it
+  sigma: { nfl: 13.45, ncaaf: 16 }, // spread of final margins; training can tune the NFL one
+  calA: 1, calB: 0,       // calibration from training: maps raw chance → chance that came true
+  trained: null,          // summary of the training run these came from
   sports: { nfl: true, ncaaf: false },
   realMoney: false,       // stays false until real trading ships (see README)
 };
@@ -30,7 +34,7 @@ export const DEFAULT_CONFIG = {
 export const REAL_TRADING_AVAILABLE = false;
 
 export function mergeConfig(base, input = {}) {
-  const c = { ...DEFAULT_CONFIG, ...base, sports: { ...DEFAULT_CONFIG.sports, ...(base?.sports || {}) } };
+  const c = { ...DEFAULT_CONFIG, ...base, sports: { ...DEFAULT_CONFIG.sports, ...(base?.sports || {}) }, sigma: { ...DEFAULT_CONFIG.sigma, ...(base?.sigma || {}) } };
   const n = (v, lo, hi) => (Number.isFinite(Number(v)) ? Math.min(hi, Math.max(lo, Number(v))) : undefined);
   const set = (k, v) => { if (v !== undefined) c[k] = v; };
   if (typeof input.paper === 'boolean') c.paper = input.paper;
@@ -42,6 +46,12 @@ export function mergeConfig(base, input = {}) {
   set('maxOpenPerGame', n(input.maxOpenPerGame, 1, 10));
   set('cooldownSec', n(input.cooldownSec, 0, 3600));
   set('catchUpSec', n(input.catchUpSec, 5, 3600));
+  set('modelWeight', n(input.modelWeight, 0, 1));
+  set('calA', n(input.calA, 0.05, 5));
+  set('calB', n(input.calB, -10, 10));
+  if (input.sigma && typeof input.sigma === 'object') for (const k of Object.keys(DEFAULT_CONFIG.sigma)) { const v = n(input.sigma[k], 5, 30); if (v !== undefined) c.sigma[k] = v; }
+  if (input.trained !== undefined) c.trained = input.trained && typeof input.trained === 'object' ? JSON.parse(JSON.stringify(input.trained).slice(0, 4000)) : null;
+  if (input.resetTraining === true) { c.modelWeight = 1; c.calA = 1; c.calB = 0; c.sigma = { ...DEFAULT_CONFIG.sigma }; c.catchUpSec = DEFAULT_CONFIG.catchUpSec; c.trained = null; }
   set('dailyLossCapDollars', n(input.dailyLossCapDollars, 1, 100000));
   if (input.sports && typeof input.sports === 'object') {
     for (const k of Object.keys(DEFAULT_CONFIG.sports)) if (typeof input.sports[k] === 'boolean') c.sports[k] = input.sports[k];
@@ -54,6 +64,15 @@ export function mergeConfig(base, input = {}) {
 
 /** Horizon used for the profit-chance math (hold-to-end uses the time left). */
 export const mathHorizon = (cfg, state) => (cfg.horizon > 0 ? cfg.horizon : Math.max(state.secondsLeft ?? 3600, 1));
+
+/** Replace raw profit chances with calibrated ones (what came true in training). */
+export function calibrateEval(ev, cfg) {
+  if (!ev) return ev;
+  const a = cfg.calA ?? 1, b = cfg.calB ?? 0;
+  if (a === 1 && b === 0) return ev;
+  const fix = (r) => r && { ...r, rawP: r.p, p: calibrated(r.p, a, b) };
+  return { ...ev, yes: fix(ev.yes), no: fix(ev.no) };
+}
 
 /** Is this moment tradeable at all? */
 export function tradeable(state, market, cfg) {
@@ -125,7 +144,7 @@ export function step({ game, state, market, S, sigma, cfg, positions, lastOpenAt
     if (c) closed.push(c);
   }
   const ev = state.secondsLeft != null && market.yesBid != null && market.yesAsk != null
-    ? evaluate({ state, market, S, sigma, horizon: mathHorizon(cfg, state), catchUpSec: cfg.catchUpSec })
+    ? calibrateEval(evaluate({ state, market, S, sigma, horizon: mathHorizon(cfg, state), catchUpSec: cfg.catchUpSec, modelWeight: cfg.modelWeight ?? 1 }), cfg)
     : null;
   let signal = null, opened = null;
   if (ev && tradeable(state, market, cfg)) {
