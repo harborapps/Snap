@@ -104,8 +104,10 @@ async function kalshiEvents() {
     log(`  historical ${series}: ${byEvent.size} events`);
     out.push(...byEvent.values());
   }
-  const seen = new Set();
-  return out.filter((e) => !seen.has(e.event_ticker) && seen.add(e.event_ticker));
+  // keep the copy that actually lists its markets (archived days come back empty from /events)
+  const best = new Map();
+  for (const e of out) { const cur = best.get(e.event_ticker); if (!cur || (e.markets || []).length > (cur.markets || []).length) best.set(e.event_ticker, e); }
+  return [...best.values()];
 }
 
 const MON = { JAN: '01', FEB: '02', MAR: '03', APR: '04', MAY: '05', JUN: '06', JUL: '07', AUG: '08', SEP: '09', OCT: '10', NOV: '11', DEC: '12' };
