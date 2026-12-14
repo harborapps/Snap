@@ -1,5 +1,5 @@
 {
- "built": 1797260174461,
+ "built": 1797260421888,
  "stake": {
   "base": 10,
   "step": 2,
@@ -347,31 +347,31 @@
     {
      "n": 90,
      "winRate": 0.7777777777777778,
-     "dollars": 8.3
+     "dollars": 7.23
     },
     {
-     "n": 83,
-     "winRate": 0.7108433734939759,
-     "dollars": 30.67
+     "n": 84,
+     "winRate": 0.7023809523809523,
+     "dollars": 26.28
     }
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 311,
+   "marketDays": 312,
    "testRange": [
-    "2026-08-09",
-    "2026-12-12"
+    "2026-08-10",
+    "2026-12-13"
    ],
    "train": {
-    "n": 329,
-    "winRate": 0.7872340425531915,
-    "dollars": 126.82,
+    "n": 330,
+    "winRate": 0.7878787878787878,
+    "dollars": 131.22,
     "worstDollars": -10.67
    },
    "test": {
-    "n": 173,
-    "winRate": 0.7456647398843931,
-    "dollars": 38.97,
+    "n": 174,
+    "winRate": 0.7413793103448276,
+    "dollars": 33.51,
     "worstDollars": -10.67,
     "days": 96
    },
@@ -384,10 +384,10 @@
     "minAsk": 3,
     "side": "no",
     "maxPerDay": 3,
-    "calA": 0.7058441324940367,
-    "calB": -0.3003918114139967
+    "calA": 0.704765829087894,
+    "calB": -0.30174454904197034
    },
-   "perTradeCents": 22.5
+   "perTradeCents": 19.3
   },
   {
    "series": "KXLOWTDEN",
@@ -1145,17 +1145,17 @@
      "dollars": -13.68
     },
     {
-     "n": 20,
-     "winRate": 0.8,
-     "dollars": -9.42
+     "n": 21,
+     "winRate": 0.8095238095238095,
+     "dollars": -8.29
     }
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 253,
+   "marketDays": 254,
    "testRange": [
-    "2026-09-01",
-    "2026-12-12"
+    "2026-09-02",
+    "2026-12-13"
    ],
    "train": {
     "n": 60,
@@ -1164,11 +1164,11 @@
     "worstDollars": -10.14
    },
    "test": {
-    "n": 39,
-    "winRate": 0.7948717948717948,
-    "dollars": -23.1,
+    "n": 40,
+    "winRate": 0.8,
+    "dollars": -21.97,
     "worstDollars": -10.04,
-    "days": 18
+    "days": 19
    },
    "rules": {
     "w": 0.75,
@@ -1179,10 +1179,10 @@
     "minAsk": 40,
     "side": "no",
     "maxPerDay": 3,
-    "calA": 0.9079298293064251,
-    "calB": -0.06780332785877435
+    "calA": 0.9086275327708416,
+    "calB": -0.06724180843416487
    },
-   "perTradeCents": -59.2
+   "perTradeCents": -54.9
   },
   {
    "series": "KXLOWTMIN",
