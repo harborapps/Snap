@@ -1,0 +1,16 @@
+# Snap recorder on Cloudflare Workers (free plan). See README.md → "Set up the recorder".
+name = "snap"
+main = "worker/index.js"
+compatibility_date = "2026-12-01"
+
+[triggers]
+crons = ["* * * * *"]
+
+[[durable_objects.bindings]]
+name = "RECORDER"
+class_name = "Recorder"
+
+# SQLite-backed Durable Object (available on the free plan)
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Recorder"]

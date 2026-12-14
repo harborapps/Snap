@@ -1,0 +1,9 @@
+{
+  "name": "snap",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Live football win-chance model vs. Kalshi prices, with a recorder, paper trading and a backtest.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --no-warnings worker/test.js" }
+}

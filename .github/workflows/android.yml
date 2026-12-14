@@ -1,0 +1,85 @@
+name: Snap Android app
+
+# Builds the Snap APK (android/ wraps the web app in docs/). On main it publishes a release;
+# on a pull request it is the check that has to pass before merging.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'android/**'
+      - 'docs/**'
+      - '.github/workflows/android.yml'
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write   # create the release
+
+concurrency:
+  group: android-build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: android
+    env:
+      VERSION_CODE: ${{ github.run_number }}
+      VERSION_NAME: 1.0.${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Load signing key
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+        run: |
+          if [ -n "$KEYSTORE_B64" ]; then
+            echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/release.jks"
+            echo "KEYSTORE_PATH=$RUNNER_TEMP/release.jks" >> "$GITHUB_ENV"
+          else
+            # No key yet: still build (as a check), but never publish a release signed with a throwaway key,
+            # because updating to a properly signed one later would mean uninstalling Snap and losing its data.
+            echo "::warning::No signing secrets (ANDROID_KEYSTORE_B64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD). Building only; no release is published until they are added."
+            echo "NO_RELEASE=1" >> "$GITHUB_ENV"
+          fi
+
+      - name: Build APK
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon assembleRelease
+          cp app/build/outputs/apk/release/app-release.apk "Snap-$VERSION_NAME.apk"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Snap-${{ env.VERSION_NAME }}
+          path: android/Snap-*.apk
+
+      - name: Publish release
+        if: github.event_name != 'pull_request' && env.NO_RELEASE != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="v$VERSION_NAME"
+          # Snap.apk is the same file under a fixed name, so
+          # https://github.com/harborapps/Snap/releases/latest/download/Snap.apk always gets the newest.
+          cp "Snap-$VERSION_NAME.apk" Snap.apk
+          gh release create "$tag" "Snap-$VERSION_NAME.apk" Snap.apk \
+            --latest \
+            --target "$GITHUB_SHA" \
+            --title "Snap $VERSION_NAME (Android)" \
+            --notes "Snap for Android: Live football win chance vs. Kalshi prices, recorder, paper trading and backtest. Connect it to your own recorder Worker in Settings. Download the APK on your phone and open it to install (allow installs from your browser if asked). Updates install over the previous version."

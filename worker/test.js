@@ -1,0 +1,155 @@
+// node worker/test.js — checks the model, the paper trader and the recorder
+// against a fake Kalshi (no network).
+import { DatabaseSync } from 'node:sqlite';
+import assert from 'node:assert/strict';
+import { phi, phiInv, takerFeeCents, winProb, strengthFromPrice, parseDownDistance, parseFootball, evaluate, profitChance } from '../docs/lib/model.js';
+import { DEFAULT_CONFIG, backtestGame, mergeConfig } from '../docs/lib/engine.js';
+import { RecorderCore, marketPrices } from './recorder.js';
+
+let failed = 0;
+async function t(name, fn) {
+  try { await fn(); console.log('ok  ', name); } catch (e) { failed++; console.log('FAIL', name, '\n   ', e.message); }
+}
+
+await t('normal distribution', () => {
+  assert.ok(Math.abs(phi(0) - 0.5) < 1e-7);
+  assert.ok(Math.abs(phi(1.96) - 0.975) < 1e-3);
+  for (const p of [0.01, 0.2, 0.5, 0.9, 0.999]) assert.ok(Math.abs(phi(phiInv(p)) - p) < 1e-5);
+});
+
+await t('Kalshi taker fee', () => {
+  assert.equal(takerFeeCents(50, 1), 2);    // 1.75¢ rounds up
+  assert.equal(takerFeeCents(50, 100), 175);
+  assert.equal(takerFeeCents(90, 10), 7);   // 0.07*10*0.9*0.1 = 0.063 → 7¢
+  assert.equal(takerFeeCents(0, 10), 0);
+});
+
+await t('win chance behaves', () => {
+  assert.ok(Math.abs(winProb({ lead: 0, secondsLeft: 3600, S: 0 }) - 0.5) < 1e-6);
+  assert.ok(winProb({ lead: 7, secondsLeft: 120, S: 0 }) > 0.95);
+  assert.ok(winProb({ lead: 7, secondsLeft: 3000, S: 0 }) < 0.8);
+  assert.equal(winProb({ lead: 3, secondsLeft: 0 }), 1);
+  const S = strengthFromPrice(0.7);
+  assert.ok(Math.abs(winProb({ lead: 0, secondsLeft: 3600, S }) - 0.7) < 0.005, `S=${S}`);
+  assert.ok(S > 5 && S < 9, `S=${S}`);
+});
+
+await t('reads down & distance text', () => {
+  assert.deepEqual(parseDownDistance('3rd & 4 at NYG 22'), { down: 3, toGo: 4, goal: false, side: 'NYG', yard: 22 });
+  assert.equal(parseDownDistance('1st and Goal on the KC 3').goal, true);
+  assert.equal(parseDownDistance('Kickoff'), null);
+});
+
+await t('parses a live football entry', () => {
+  const s = parseFootball({ details: { status: 'live', round: 3, sub_title: 'Q3 5:12', home_points: 17, away_points: 10, possession: 'away', last_play: '2nd & 7 at KC 40', home_abbreviation: 'KC', away_abbreviation: 'BUF', home_name: 'Kansas City', away_name: 'Buffalo' } });
+  assert.equal(s.period, 3); assert.equal(s.clock, 312); assert.equal(s.secondsLeft, 900 + 312);
+  assert.equal(s.lead, 7); assert.equal(s.possession, 'away'); assert.equal(s.down, 2);
+  assert.equal(s.yardsToGoal, 40); // Buffalo has it at the KC 40 → 40 to go
+});
+
+await t('5-second trades almost never clear costs', () => {
+  const state = { status: 'live', lead: 0, secondsLeft: 1800, possession: null, home: { pts: 0 }, away: { pts: 0 } };
+  const r = profitChance({ side: 'yes', bid: 49, ask: 51, state, S: 0, sigma: 13.45, horizon: 5 });
+  assert.ok(r.p < 0.05, `p=${r.p}`);
+  const long = profitChance({ side: 'yes', bid: 49, ask: 51, state, S: 0, sigma: 13.45, horizon: 300 });
+  assert.ok(long.p > r.p);
+});
+
+await t('mispriced market gives a signal', () => {
+  const state = { status: 'live', lead: 10, secondsLeft: 200, possession: 'home', yardsToGoal: 60, down: 1, home: { pts: 20 }, away: { pts: 10 } };
+  const ev = evaluate({ state, market: { yesBid: 80, yesAsk: 82 }, S: 0, sigma: 13.45, horizon: 3600 });
+  assert.ok(ev.fair > 0.97);
+  assert.ok(ev.yes.edgeCents > 10 && ev.yes.p > 0.8, JSON.stringify(ev.yes));
+});
+
+await t('config limits', () => {
+  const c = mergeConfig(DEFAULT_CONFIG, { minProb: 5, horizon: -3, realMoney: true });
+  assert.equal(c.minProb, 0.99); assert.equal(c.horizon, 0); assert.equal(c.realMoney, false);
+});
+
+await t('market prices from dollars or cents', () => {
+  assert.deepEqual(marketPrices({ yes_bid_dollars: '0.5600', yes_ask_dollars: '0.5800', last_price_dollars: '0.57' }).yesBid, 56);
+  assert.equal(marketPrices({ yes_bid: 0, yes_ask: 100 }).yesBid, null);
+});
+
+// ---------- recorder against a fake Kalshi ----------
+function fakeKalshi(clock) {
+  const start = Date.UTC(2026, 11, 15, 1, 15);
+  let script = { status: 'none', hp: 0, ap: 0, round: null, clock: null, play: '', poss: null, yb: 60, ya: 62 };
+  const calls = [];
+  const fetchImpl = async (url) => {
+    calls.push(url);
+    const u = new URL(url);
+    const p = u.pathname.replace('/trade-api/v2', '');
+    let body;
+    if (p === '/milestones') body = { milestones: u.searchParams.get('competition') === 'Pro Football' ? [{ id: 'm1', type: 'football_game', title: 'Bills at Chiefs', start_date: new Date(start).toISOString(), primary_event_tickers: ['KXNFLGAME-26DEC14BUFKC'], related_event_tickers: [] }] : [] };
+    else if (p === '/markets' && u.searchParams.get('event_ticker')) body = { markets: [{ ticker: 'KXNFLGAME-26DEC14BUFKC-BUF', yes_sub_title: 'Buffalo' }, { ticker: 'KXNFLGAME-26DEC14BUFKC-KC', yes_sub_title: 'Kansas City' }] };
+    else if (p === '/markets') body = { markets: [{ ticker: 'KXNFLGAME-26DEC14BUFKC-KC', yes_bid_dollars: (script.yb / 100).toFixed(4), yes_ask_dollars: (script.ya / 100).toFixed(4), status: 'active' }, { ticker: 'KXNFLGAME-26DEC14BUFKC-BUF', yes_bid_dollars: ((100 - script.ya) / 100).toFixed(4), yes_ask_dollars: ((100 - script.yb) / 100).toFixed(4) }] };
+    else if (p === '/live_data/batch') body = { live_datas: [{ type: 'football_game', milestone_id: 'm1', details: { status: script.status, round: script.round, sub_title: script.clock ? `Q${script.round} ${script.clock}` : '', home_points: script.hp, away_points: script.ap, possession: script.poss, last_play: script.play, home_abbreviation: 'KC', away_abbreviation: 'BUF', home_name: 'Kansas City', away_name: 'Buffalo', winner: script.winner } }] };
+    else return new Response('nope', { status: 404 });
+    return new Response(JSON.stringify(body), { status: 200 });
+  };
+  return { fetchImpl, calls, start, set: (s) => { script = { ...script, ...s }; } };
+}
+
+await t('recorder: finds the game, records, paper trades, settles', async () => {
+  const db = new DatabaseSync(':memory:');
+  const sql = (q, ...p) => { const st = db.prepare(q); return /^\s*(SELECT|PRAGMA)/i.test(q) ? st.all(...p) : (st.run(...p), []); };
+  let now = Date.UTC(2026, 11, 15, 1, 0);
+  const k = fakeKalshi();
+  const core = new RecorderCore({ sql, now: () => now, fetchImpl: k.fetchImpl, api: 'https://x.test/trade-api/v2' });
+  await core.handle('POST', '/config', new URLSearchParams(), { horizon: 0, minProb: 0.6, minEdgeCents: 1 });
+
+  // pregame
+  let wait = await core.tick();
+  assert.equal(wait, 2000);
+  let g = (await core.handle('GET', '/games', new URLSearchParams())).games[0];
+  assert.equal(g.title, 'Bills at Chiefs');
+  assert.ok(g.S > 0, 'home favourite from a 61¢ price');
+
+  // kickoff, then KC goes up 21-0 late while the market lags at 60/62
+  now += 20 * 60000;
+  k.set({ status: 'live', round: 4, clock: '2:00', hp: 21, ap: 0, play: '1st & 10 at KC 30', poss: 'home', yb: 60, ya: 62 });
+  await core.tick();
+  let trades = await core.handle('GET', '/trades', new URLSearchParams());
+  assert.equal(trades.open, 1, 'opened a paper trade on the mispriced side');
+  assert.equal(trades.trades[0].side, 'yes');
+
+  // game ends, KC wins → settles at 100
+  now += 10 * 60000;
+  k.set({ status: 'finished', round: 4, clock: '0:00', winner: 'Kansas City', yb: 99, ya: 100 });
+  await core.tick();
+  trades = await core.handle('GET', '/trades', new URLSearchParams());
+  assert.equal(trades.open, 0);
+  assert.equal(trades.trades[0].exit, 100);
+  assert.ok(trades.trades[0].pnlCents > 0);
+
+  const game = await core.handle('GET', '/game/m1', new URLSearchParams());
+  assert.ok(game.ticks.length >= 3);
+  assert.ok(game.plays.length >= 1);
+  const raw = await core.handle('GET', '/raw/m1', new URLSearchParams());
+  assert.ok(raw.raw.length >= 1);
+
+  // backtest on what was recorded
+  const ticks = game.ticks.map((x) => ({ ts: x.ts, yb: x.yb, ya: x.ya, st: { status: x.status, lead: x.hp - x.ap, secondsLeft: x.sl, possession: x.poss, yardsToGoal: x.ytg, down: x.down, home: { pts: x.hp }, away: { pts: x.ap } } }));
+  const bt = backtestGame(ticks, { S: game.game.S, sigma: game.sigma, homeWon: true }, { ...DEFAULT_CONFIG, minProb: 0.6 });
+  assert.ok(bt[0].trades >= 1);
+
+  // the password
+  const bad = await core.handle('POST', '/config', new URLSearchParams(), { unlockPassword: 'guess' });
+  assert.equal(bad.status, 403);
+  const cfg = await core.handle('GET', '/config', new URLSearchParams());
+  assert.equal(cfg.unlocked, false); assert.equal(cfg.realMoney, false);
+});
+
+await t('recorder sleeps when no games are on', async () => {
+  const db = new DatabaseSync(':memory:');
+  const sql = (q, ...p) => { const st = db.prepare(q); return /^\s*SELECT/i.test(q) ? st.all(...p) : (st.run(...p), []); };
+  const k = fakeKalshi();
+  const core = new RecorderCore({ sql, now: () => Date.UTC(2026, 11, 14, 12), fetchImpl: k.fetchImpl, api: 'https://x.test/trade-api/v2' });
+  const wait = await core.tick();
+  assert.ok(wait >= 2000 && wait <= 60000, String(wait));
+});
+
+if (failed) { console.log(`\n${failed} failed`); process.exit(1); }
+console.log('\nall passed');
