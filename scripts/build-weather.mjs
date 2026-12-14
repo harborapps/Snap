@@ -131,7 +131,9 @@ export function bracket(m) {
 
 async function loadMarkets(prev, saveProgress) {
   let added = 0;
-  const have = new Map((prev?.days || []).map((d) => [d.date, d]));
+  // a day only counts as done if it has real quotes (an earlier version missed the archive's field names)
+  const hasQuotes = (d) => d.markets.some((x) => x.px.some((p) => p[1] !== null || p[2] !== null));
+  const have = new Map((prev?.days || []).filter(hasQuotes).map((d) => [d.date, d]));
   const events = await kalshiEvents();
   log(`${events.length} ${SERIES} events; dates ${events.map((e) => eventDate(e.event_ticker)).filter(Boolean).sort()[0]} → ${events.map((e) => eventDate(e.event_ticker)).filter(Boolean).sort().at(-1)}`);
   const skipped = { noDate: 0, have: 0, noMarkets: 0 };
@@ -157,7 +159,7 @@ async function loadMarkets(prev, saveProgress) {
       for (const k of j.candlesticks || []) {
         const ms = k.end_period_ts * 1000;
         const slot = Math.floor((ms - base) / 300000);
-        let yb = c(k.yes_bid?.close_dollars), ya = c(k.yes_ask?.close_dollars);
+        let yb = c(k.yes_bid?.close_dollars ?? k.yes_bid?.close), ya = c(k.yes_ask?.close_dollars ?? k.yes_ask?.close); // archive uses `close`
         if (yb !== null && yb <= 0) yb = null;
         if (ya !== null && ya >= 100) ya = null;
         if (slot === lastSlot) px[px.length - 1] = [slot * 5, yb, ya]; else px.push([slot * 5, yb, ya]);
