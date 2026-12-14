@@ -34,7 +34,21 @@ for (const s of series) {
   const cli = m ? m[1].toUpperCase() : null;
   cities.push({ series: t, kind, title: s.title, cli, asos: cli, offset: cli ? STD_OFFSET[cli] ?? null : null, sources: (s.settlement_sources || []).map((x) => x.url).slice(0, 2), frequency: s.frequency });
 }
+// fill in the station from each series' details and a recent market's rules
+for (const c of cities) {
+  if (c.frequency !== 'daily' || /°C|one_off|margin|inflation|United States|KPI/i.test(`${c.title} ${c.frequency}`)) { c.skip = true; continue; }
+  try {
+    const d = (await get(`${KALSHI}/series/${c.series}`)).series || {};
+    const urls = (d.settlement_sources || []).map((x) => x.url || '');
+    c.sources = urls;
+    const m = urls.join(' ').match(/issuedby=([A-Z]{3})/i) || urls.join(' ').match(/station(?:id)?=K?([A-Z]{3})/i);
+    if (m) { c.cli = m[1].toUpperCase(); c.asos = c.cli; c.offset = STD_OFFSET[c.cli] ?? null; }
+    const mk = (await get(`${KALSHI}/markets?series_ticker=${c.series}&limit=1`)).markets?.[0];
+    c.rules = mk ? String(mk.rules_primary || '').slice(0, 400) : null;
+    c.lastMarket = mk ? { ticker: mk.ticker, close: mk.close_time } : null;
+  } catch (e) { c.error = e.message; }
+}
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
 fs.writeFileSync(OUT, JSON.stringify({ built: Date.now(), cities }, null, 1));
 console.log(`${cities.length} temperature series; ${cities.filter((c) => c.cli && c.offset).length} with a known station and time zone`);
-for (const c of cities) console.log(c.series, c.kind, c.cli, c.offset, c.frequency, c.title);
+for (const c of cities.filter((x) => !x.skip)) console.log([c.series, c.kind, c.cli, c.offset, c.title, c.lastMarket?.close, (c.sources || []).join(' '), c.rules].join(' | '));
