@@ -345,7 +345,7 @@ async function renderWeather() {
     <div class="card"><h2>Which cities pass</h2>
       ${S ? `${P ? `<p class="small">Passing cities together, on days training never saw (${esc(P.from)} → ${esc(P.to)}): <b>${P.trades} trades, ${pct(P.winRate)} won</b>. At a flat $10: <b class="${P.flatDollars > 0 ? 'good-t' : 'bad-t'}">${money(P.flatDollars)}</b>. With the growing bet: <b class="${P.grownDollars > 0 ? 'good-t' : 'bad-t'}">${money(P.grownDollars)}</b>, ending at $${P.finalStake} a bet, worst dip ${money(-P.maxDropDollars)}.</p>` : '<p class="small warn-t">No city has passed yet.</p>'}
         <table><tr><th>Market</th><th>Trades</th><th>Won</th><th>¢/trade</th></tr>${S.cities.map((c) => `<tr><td class="t">${c.passed ? '<span class="pill good">pass</span> ' : ''}${esc(c.title)}</td><td>${c.test?.n ?? '–'}</td><td>${c.test ? pct(c.test.winRate) : '–'}</td><td class="${c.perTradeCents > 0 ? 'good-t' : c.perTradeCents < 0 ? 'bad-t' : ''}">${c.perTradeCents ?? '–'}</td></tr>`).join('')}</table>
-        <p class="hint">Each market is tuned on its earlier days and judged on its later days. "Pass" = won ${pct(0.75)}+ and made money on those later days. Retrained every morning on GitHub.</p>`
+        <p class="hint">Each market is tuned on its earlier days and judged on its later days, split in two halves. "Pass" = <b>both</b> halves won ${pct(0.75)}+ and made money. One good stretch isn't enough: markets picked on one stretch lost money on the next when checked. Retrained every morning on GitHub.</p>`
         : '<p class="muted small">Results appear after the first training run finishes on GitHub.</p>'}
     </div>
 
