@@ -8,6 +8,7 @@
 import { SPORTS, parseFootball, strengthFromPrice, possessionEdge } from '../docs/lib/model.js';
 import { DEFAULT_CONFIG, mergeConfig, step, summarize, REAL_TRADING_AVAILABLE, mathHorizon } from '../docs/lib/engine.js';
 import { checkUnlock } from './unlock.js';
+import { WeatherLive } from './weather-live.js';
 
 export const KALSHI_API = 'https://api.elections.kalshi.com/trade-api/v2';
 export const VERSION = 1;
@@ -51,6 +52,7 @@ export class RecorderCore {
     this.sql = sql; this.now = now; this.fetch = fetchImpl; this.api = api;
     for (const s of SCHEMA) this.sql(s);
     this.last = new Map(); // game → last stored tick / play text, in memory
+    this.weather = new WeatherLive(this);
   }
 
   // ---------- small helpers ----------
@@ -137,6 +139,11 @@ export class RecorderCore {
     try {
       if (now - (this.get('lastRefresh', 0) || 0) >= REFRESH_MS) await this.refreshGames();
     } catch (e) { this.note(e); }
+
+    if (now - (this.get('wxTick', 0) || 0) >= 60000) {
+      this.put('wxTick', now);
+      try { await this.weather.tick(now); } catch (e) { this.note(new Error(`weather: ${e.message}`)); }
+    }
 
     const games = this.activeGames(now);
     if (!games.length) {
@@ -289,6 +296,7 @@ export class RecorderCore {
         open: all.filter((t) => t.status === 'open').length,
       };
     }
+    if (method === 'GET' && path === '/weather') return this.weather.view(query);
     if (method === 'GET' && path === '/config') return this.publicConfig();
     if (method === 'POST' && path === '/config') {
       const cur = this.config();

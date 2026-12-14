@@ -206,5 +206,49 @@ await t('weather: brackets, features, model and training run end to end', async 
   assert.ok(r.best && r.passed, JSON.stringify({ best: r.best?.test, top: r.top }));
 });
 
+await t('weather live: reads brackets + readings, paper trades, settles next day', async () => {
+  const W = await import('../docs/lib/weather.js');
+  const { eventTicker, climateDay } = await import('./weather-live.js');
+  assert.equal(eventTicker('2026-12-14'), 'KXHIGHNY-26DEC14');
+  // model from fake history where the official high = max reading
+  const days = [];
+  for (let i = 0; i < 300; i++) {
+    const date = new Date(Date.UTC(2025, 0, 1) + i * 864e5).toISOString().slice(0, 10);
+    const obs = []; for (let m = 51; m < 1440; m += 60) obs.push([m, 40 + 10 * Math.max(0, Math.sin(((m - 360) / 900) * Math.PI))]);
+    days.push({ date, high: 50, obs });
+  }
+  const model = { ...W.buildTable(days), passed: true, rules: { minProb: 0.8, minEdge: 2, fromHour: 13, maxAsk: 97, maxPerDay: 3 }, cal: { a: 1, b: 0 } };
+  let now = Date.UTC(2026, 11, 14, 22, 0); // 5pm EST
+  const date = climateDay(now);
+  let settled = false;
+  const fetchImpl = async (url) => {
+    const u = String(url);
+    const J = (x) => new Response(JSON.stringify(x), { status: 200 });
+    if (u.includes('weather-nyc-model.json')) return J(model);
+    if (u.includes('api.weather.gov')) return J({ features: [[600, 8.9], [900, 10.0], [1080, 9.4]].map(([m, c]) => ({ properties: { timestamp: new Date(Date.parse(`${date}T05:00:00Z`) + m * 60000).toISOString(), temperature: { value: c } } })) });
+    if (u.includes('/events/KXHIGHNY-')) return J({ event: { markets: [
+      { ticker: 'B48.5', yes_sub_title: '48° to 49°', strike_type: 'between', floor_strike: 48, cap_strike: 49, yes_bid_dollars: '0.30', yes_ask_dollars: '0.33' },
+      { ticker: 'B50.5', yes_sub_title: '50° to 51°', strike_type: 'between', floor_strike: 50, cap_strike: 51, yes_bid_dollars: '0.40', yes_ask_dollars: '0.45' },
+      { ticker: 'T51', yes_sub_title: '52° or above', strike_type: 'greater', floor_strike: 51, yes_bid_dollars: '0.10', yes_ask_dollars: '0.12' } ] } });
+    if (u.includes('/markets/B50.5')) return J({ market: { result: settled ? 'yes' : '' } });
+    if (u.includes('/markets/')) return J({ market: { result: settled ? 'no' : '' } });
+    if (u.includes('/milestones')) return J({ milestones: [] });
+    return new Response('{}', { status: 404 });
+  };
+  const db = new DatabaseSync(':memory:');
+  const sql = (q, ...p) => { const st = db.prepare(q); return /^\s*SELECT/i.test(q) ? st.all(...p) : (st.run(...p), []); };
+  const core = new RecorderCore({ sql, now: () => now, fetchImpl, api: 'https://x.test/trade-api/v2' });
+  await core.tick();
+  const v = await core.handle('GET', '/weather', new URLSearchParams());
+  assert.equal(v.last.hiSoFar, 50, JSON.stringify(v.last));
+  assert.ok(v.last.brackets.find((b) => b.ticker === 'B50.5').p > 0.8);
+  assert.ok(v.trades.some((x) => x.ticker === 'B50.5' && x.side === 'yes'), JSON.stringify(v.trades));
+  now += 86400000; settled = true;
+  core.put('wxTick', 0);
+  await core.tick();
+  const tr = (await core.handle('GET', '/weather', new URLSearchParams())).trades.find((x) => x.ticker === 'B50.5' && x.side === 'yes');
+  assert.equal(tr.status, 'closed'); assert.ok(tr.pnlCents > 0);
+});
+
 if (failed) { console.log(`\n${failed} failed`); process.exit(1); }
 console.log('\nall passed');

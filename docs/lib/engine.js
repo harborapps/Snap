@@ -28,13 +28,14 @@ export const DEFAULT_CONFIG = {
   calA: 1, calB: 0,       // calibration from training: maps raw chance → chance that came true
   trained: null,          // summary of the training run these came from
   sports: { nfl: true, ncaaf: false },
+  weather: { enabled: true, paper: true, stakeDollars: 10 }, // NYC high-temperature paper trading
   realMoney: false,       // stays false until real trading ships (see README)
 };
 
 export const REAL_TRADING_AVAILABLE = false;
 
 export function mergeConfig(base, input = {}) {
-  const c = { ...DEFAULT_CONFIG, ...base, sports: { ...DEFAULT_CONFIG.sports, ...(base?.sports || {}) }, sigma: { ...DEFAULT_CONFIG.sigma, ...(base?.sigma || {}) } };
+  const c = { ...DEFAULT_CONFIG, ...base, sports: { ...DEFAULT_CONFIG.sports, ...(base?.sports || {}) }, sigma: { ...DEFAULT_CONFIG.sigma, ...(base?.sigma || {}) }, weather: { ...DEFAULT_CONFIG.weather, ...(base?.weather || {}) } };
   const n = (v, lo, hi) => (Number.isFinite(Number(v)) ? Math.min(hi, Math.max(lo, Number(v))) : undefined);
   const set = (k, v) => { if (v !== undefined) c[k] = v; };
   if (typeof input.paper === 'boolean') c.paper = input.paper;
@@ -53,6 +54,11 @@ export function mergeConfig(base, input = {}) {
   if (input.trained !== undefined) c.trained = input.trained && typeof input.trained === 'object' ? JSON.parse(JSON.stringify(input.trained).slice(0, 4000)) : null;
   if (input.resetTraining === true) { c.modelWeight = 1; c.calA = 1; c.calB = 0; c.sigma = { ...DEFAULT_CONFIG.sigma }; c.catchUpSec = DEFAULT_CONFIG.catchUpSec; c.trained = null; }
   set('dailyLossCapDollars', n(input.dailyLossCapDollars, 1, 100000));
+  if (input.weather && typeof input.weather === 'object') {
+    if (typeof input.weather.enabled === 'boolean') c.weather.enabled = input.weather.enabled;
+    if (typeof input.weather.paper === 'boolean') c.weather.paper = input.weather.paper;
+    const st = n(input.weather.stakeDollars, 1, 10000); if (st !== undefined) c.weather.stakeDollars = st;
+  }
   if (input.sports && typeof input.sports === 'object') {
     for (const k of Object.keys(DEFAULT_CONFIG.sports)) if (typeof input.sports[k] === 'boolean') c.sports[k] = input.sports[k];
   }

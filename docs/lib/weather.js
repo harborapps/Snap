@@ -82,8 +82,8 @@ export function priceAt(px, t) {
 }
 
 /** Every candidate trade at one moment: both sides of every bracket with its chance and cost. */
-export function candidates(model, day, obsDay, t, { calA = 1, calB = 0, count = 10 } = {}) {
-  const f = featuresAt(obsDay.obs, t, day.date);
+export function candidates(model, day, obsDay, t, { calA = 1, calB = 0, count = 10, lag = OBS_LAG_MIN } = {}) {
+  const f = featuresAt(obsDay.obs, t, day.date, lag);
   if (!f || f.stale) return [];
   const out = [];
   for (const m of day.markets) {
