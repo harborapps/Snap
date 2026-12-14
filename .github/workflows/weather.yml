@@ -29,6 +29,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Git identity (the collector commits progress as it goes)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
       - name: Build weather history
         run: node scripts/build-weather.mjs 2>&1 | tee docs/data/weather-build.log
       - name: Train

@@ -80,14 +80,14 @@ export class WeatherLive {
     for (const o of obs) this.core.sql('INSERT OR IGNORE INTO wx_obs (date, t, f) VALUES (?, ?, ?)', date, o[0], o[1]);
     const rules = model.passed ? model.rules : model.paperRules;
     const day = { date, markets: mkts.map((m) => ({ ...m, px: [[t, m.yb, m.ya]] })) };
-    const cs = candidates(model, day, { obs }, t, { calA: model.cal?.a ?? 1, calB: model.cal?.b ?? 0, lag: 0 });
+    const cs = candidates(model, day, { obs }, t, { calA: model.cal?.a ?? 1, calB: model.cal?.b ?? 0, lag: 0, w: rules.w ?? 1 });
     const pYes = new Map(cs.filter((c) => c.side === 'yes').map((c) => [c.m.ticker, c.p]));
     // store a snapshot every 5 minutes for the chart and later checks
     if (t % 5 === 0 || !this.core.get('wxLast')) {
       for (const m of mkts) this.core.sql('INSERT OR REPLACE INTO wx (date, t, ticker, yb, ya, p) VALUES (?, ?, ?, ?, ?, ?)', date, t, m.ticker, m.yb, m.ya, pYes.has(m.ticker) ? Math.round(pYes.get(m.ticker) * 1000) / 1000 : null);
     }
     const hiSoFar = obs.length ? Math.max(...obs.map((o) => o[1])) : null;
-    const signals = cs.filter((c) => c.p >= rules.minProb && c.edge >= rules.minEdge && c.ask <= rules.maxAsk && c.ask >= 3 && t >= rules.fromHour * 60)
+    const signals = cs.filter((c) => c.p >= rules.minProb && c.edge >= rules.minEdge && c.ask <= rules.maxAsk && c.ask >= (rules.minAsk ?? 3) && (!rules.side || rules.side === 'both' || c.side === rules.side) && t >= rules.fromHour * 60)
       .sort((a, b) => b.edge - a.edge);
     // paper trades: one per bracket per day, at most maxPerDay
     const todays = this.core.rows('SELECT json FROM trades WHERE game = ?', `wx-${date}`).map((r) => JSON.parse(r.json));

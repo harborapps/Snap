@@ -23,7 +23,7 @@ const full = buildTable(obs.days);
 const rules = r.best ? r.best.rules : null;
 // paper trading always runs, so live evidence builds up: the proven rules if any, otherwise the best on the earlier days
 const top = r.top?.[0];
-const paperRules = rules || (top ? { minProb: top.minProb, minEdge: top.minEdge, fromHour: top.fromHour, maxAsk: top.maxAsk, maxPerDay: top.maxPerDay } : { minProb: 0.85, minEdge: 3, fromHour: 13, maxAsk: 97, maxPerDay: 3 });
+const paperRules = rules || (top ? { w: top.w, minProb: top.minProb, minEdge: top.minEdge, fromHour: top.fromHour, maxAsk: top.maxAsk, minAsk: top.minAsk, side: top.side, maxPerDay: top.maxPerDay } : { minProb: 0.85, minEdge: 3, fromHour: 13, maxAsk: 97, maxPerDay: 3 });
 const model = { built: Date.now(), target, passed: r.passed, rules, paperRules, cal: r.cal, lag: full.lag, from: full.from, to: full.to, table: full.table };
 fs.writeFileSync(path.join(DIR, 'weather-nyc-model.json'), JSON.stringify(model));
 fs.writeFileSync(path.join(DIR, 'weather-nyc-report.json'), JSON.stringify({ built: Date.now(), ...r }, null, 1));

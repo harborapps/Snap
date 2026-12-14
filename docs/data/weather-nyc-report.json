@@ -1,5 +1,5 @@
 {
- "built": 1797233737219,
+ "built": 1797233926063,
  "target": 0.75,
  "marketDays": 1687,
  "trainDays": 1012,
@@ -73,28 +73,44 @@
  ],
  "best": {
   "rules": {
+   "w": 1,
    "minProb": 0.95,
    "minEdge": 1,
    "fromHour": 10,
    "maxAsk": 90,
+   "minAsk": 40,
+   "side": "both",
    "maxPerDay": 3,
    "calA": 0.8232346426682011,
    "calB": -0.07820172426711919
   },
   "train": {
-   "n": 340,
-   "winRate": 0.7705882352941177,
-   "dollars": 116.56,
-   "worstDollars": -10.67
+   "n": 334,
+   "winRate": 0.7844311377245509,
+   "dollars": 155.6,
+   "worstDollars": -10.42
   },
   "test": {
-   "n": 306,
-   "winRate": 0.738562091503268,
-   "dollars": 33.66,
-   "worstDollars": -10.65,
-   "days": 219
+   "n": 293,
+   "winRate": 0.7781569965870307,
+   "dollars": 71.01,
+   "worstDollars": -10.35,
+   "days": 210
   },
   "sampleTrades": [
+   {
+    "date": "2026-10-25",
+    "t": 660,
+    "ticker": "KXHIGHNY-26OCT25-B66.5",
+    "title": "66° to 67°",
+    "side": "no",
+    "ask": 63,
+    "p": 0.959,
+    "count": 15,
+    "fee": 25,
+    "won": true,
+    "pnlCents": 530
+   },
    {
     "date": "2026-10-26",
     "t": 660,
@@ -146,19 +162,6 @@
     "fee": 32,
     "won": true,
     "pnlCents": 778
-   },
-   {
-    "date": "2026-11-13",
-    "t": 660,
-    "ticker": "KXHIGHNY-26NOV13-B52.5",
-    "title": "52° to 53°",
-    "side": "no",
-    "ask": 27,
-    "p": 0.992,
-    "count": 37,
-    "fee": 52,
-    "won": true,
-    "pnlCents": 2649
    },
    {
     "date": "2026-11-19",
@@ -253,67 +256,82 @@
    }
   ]
  },
- "passed": false,
+ "passed": true,
  "top": [
   {
-   "minProb": 0.95,
+   "w": 0.75,
+   "minProb": 0.9,
    "minEdge": 1,
    "fromHour": 10,
-   "maxAsk": 90,
+   "maxAsk": 80,
+   "minAsk": 40,
+   "side": "both",
    "maxPerDay": 3,
    "calA": 0.8232346426682011,
    "calB": -0.07820172426711919,
-   "n": 340,
-   "winRate": 0.7705882352941177,
-   "dollars": 116.56
+   "n": 242,
+   "winRate": 0.7396694214876033,
+   "dollars": 200.05
   },
   {
-   "minProb": 0.95,
+   "w": 0.75,
+   "minProb": 0.9,
    "minEdge": 3,
    "fromHour": 10,
-   "maxAsk": 90,
+   "maxAsk": 80,
+   "minAsk": 40,
+   "side": "both",
    "maxPerDay": 3,
    "calA": 0.8232346426682011,
    "calB": -0.07820172426711919,
-   "n": 340,
-   "winRate": 0.7705882352941177,
-   "dollars": 116.56
+   "n": 242,
+   "winRate": 0.7396694214876033,
+   "dollars": 200.05
   },
   {
-   "minProb": 0.95,
+   "w": 0.75,
+   "minProb": 0.9,
    "minEdge": 6,
    "fromHour": 10,
-   "maxAsk": 90,
+   "maxAsk": 80,
+   "minAsk": 40,
+   "side": "both",
    "maxPerDay": 3,
    "calA": 0.8232346426682011,
    "calB": -0.07820172426711919,
-   "n": 324,
-   "winRate": 0.7623456790123457,
-   "dollars": 115.07
+   "n": 242,
+   "winRate": 0.7396694214876033,
+   "dollars": 200.05
   },
   {
-   "minProb": 0.95,
-   "minEdge": 6,
+   "w": 0.75,
+   "minProb": 0.9,
+   "minEdge": 1,
    "fromHour": 10,
-   "maxAsk": 97,
+   "maxAsk": 80,
+   "minAsk": 40,
+   "side": "no",
    "maxPerDay": 3,
    "calA": 0.8232346426682011,
    "calB": -0.07820172426711919,
-   "n": 329,
-   "winRate": 0.7629179331306991,
-   "dollars": 105.17
+   "n": 238,
+   "winRate": 0.7394957983193278,
+   "dollars": 196.46
   },
   {
-   "minProb": 0.95,
+   "w": 0.75,
+   "minProb": 0.9,
    "minEdge": 3,
    "fromHour": 10,
-   "maxAsk": 97,
+   "maxAsk": 80,
+   "minAsk": 40,
+   "side": "no",
    "maxPerDay": 3,
    "calA": 0.8232346426682011,
    "calB": -0.07820172426711919,
-   "n": 399,
-   "winRate": 0.7919799498746867,
-   "dollars": 91.18
+   "n": 238,
+   "winRate": 0.7394957983193278,
+   "dollars": 196.46
   }
  ]
 }

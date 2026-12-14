@@ -366,7 +366,7 @@ function wxReportHtml(r) {
     : b
       ? `<p><span class="pill warn">Not passed</span> The best rules on the earlier days (${pct(b.train.winRate)} won, ${money(b.train.dollars)}) did ${pct(b.test.winRate)} and ${money(b.test.dollars)} on the later days it never saw. Paper trading keeps testing them live.</p>`
       : `<p><span class="pill warn">Not passed</span> No rules won ${pct(r.target)}+ and made money even on the earlier days. Paper trading runs on the closest candidate to keep gathering evidence.</p>`;
-  return `${head}<p class="small muted">${r.marketDays} days of Kalshi prices: rules picked on ${r.trainRange[0]} → ${r.trainRange[1]}, judged on ${r.testRange[0]} → ${r.testRange[1]}.${b ? ` Rules: from ${b.rules.fromHour}:00, ${pct(b.rules.minProb)}+ chance, ${b.rules.minEdge}¢+ edge, price ≤ ${b.rules.maxAsk}¢, up to ${b.rules.maxPerDay} a day.` : ''}</p>
+  return `${head}<p class="small muted">${r.marketDays} days of Kalshi prices: rules picked on ${r.trainRange[0]} → ${r.trainRange[1]}, judged on ${r.testRange[0]} → ${r.testRange[1]}.${b ? ` Rules: from ${b.rules.fromHour}:00, ${pct(b.rules.minProb)}+ chance, ${b.rules.minEdge}¢+ edge, price ${b.rules.minAsk ?? 3}–${b.rules.maxAsk}¢, ${b.rules.side && b.rules.side !== 'both' ? `${b.rules.side.toUpperCase()} only, ` : ''}up to ${b.rules.maxPerDay} a day, model trust ${Math.round((b.rules.w ?? 1) * 100)}%.` : ''}</p>
     <details><summary>Does "Snap's chance" come true?</summary><table><tr><th>Snap said</th><th>Cases</th><th>Came true</th></tr>${r.calibrationTest.filter((c) => c.n).map((c) => `<tr><td>${Math.round(c.lo * 100)}–${Math.round(c.hi * 100)}%</td><td>${c.n}</td><td>${pct(c.actual)}</td></tr>`).join('')}</table></details>`;
 }
 

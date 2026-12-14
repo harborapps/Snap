@@ -12,6 +12,11 @@
 
 import { takerFeeCents, calibrated, fitCalibration } from './model.js';
 
+const logit = (p) => Math.log(Math.min(0.999, Math.max(0.001, p)) / (1 - Math.min(0.999, Math.max(0.001, p))));
+const sigmoid = (x) => 1 / (1 + Math.exp(-x));
+/** Blend the model with the market's own price (w = trust in the model, 1 = model only). */
+export const blend = (pModel, pMarket, w) => (pMarket === null || w >= 1 ? pModel : sigmoid(w * logit(pModel) + (1 - w) * logit(pMarket)));
+
 export const OBS_LAG_MIN = 15;      // readings reach the public a few minutes late; assume 15
 const D_MIN = -6, D_MAX = 30;       // range of "official high minus highest reading so far"
 const MIN_COUNT = 40;               // back off to a coarser group below this many past cases
@@ -82,7 +87,7 @@ export function priceAt(px, t) {
 }
 
 /** Every candidate trade at one moment: both sides of every bracket with its chance and cost. */
-export function candidates(model, day, obsDay, t, { calA = 1, calB = 0, count = 10, lag = OBS_LAG_MIN } = {}) {
+export function candidates(model, day, obsDay, t, { calA = 1, calB = 0, count = 10, lag = OBS_LAG_MIN, w = 1 } = {}) {
   const f = featuresAt(obsDay.obs, t, day.date, lag);
   if (!f || f.stale) return [];
   const out = [];
@@ -91,7 +96,8 @@ export function candidates(model, day, obsDay, t, { calA = 1, calB = 0, count = 
     if (!pr) continue;
     const raw = bracketProb(model, f, m.lo, m.hi);
     if (raw === null) continue;
-    const pYes = calibrated(raw, calA, calB);
+    const mid = pr.yb != null && pr.ya != null ? (pr.yb + pr.ya) / 200 : null;
+    const pYes = blend(calibrated(raw, calA, calB), mid, w);
     if (pr.ya != null) { const fee = takerFeeCents(pr.ya, count) / count; out.push({ m, side: 'yes', ask: pr.ya, p: pYes, raw, fee, edge: pYes * 100 - pr.ya - fee }); }
     if (pr.yb != null) { const ask = 100 - pr.yb; const fee = takerFeeCents(ask, count) / count; out.push({ m, side: 'no', ask, p: 1 - pYes, raw: 1 - raw, fee, edge: (1 - pYes) * 100 - ask - fee }); }
   }
@@ -101,14 +107,14 @@ export function candidates(model, day, obsDay, t, { calA = 1, calB = 0, count = 
 const won = (c) => (c.side === 'yes') === (c.m.result === 'yes');
 
 /** Work out every candidate trade for every 5 minutes of every day once, so many rule sets can be tried fast. */
-export function prepare(model, marketDays, obsByDate, { calA = 1, calB = 0, fromHour = 9 } = {}) {
+export function prepare(model, marketDays, obsByDate, { calA = 1, calB = 0, fromHour = 9, w = 1 } = {}) {
   const out = [];
   for (const day of marketDays) {
     const obsDay = obsByDate.get(day.date);
     if (!obsDay) continue;
     const slots = [];
     for (let t = fromHour * 60; t < 1435; t += 5) {
-      const cs = candidates(model, day, obsDay, t, { calA, calB }).filter((c) => c.edge > 0);
+      const cs = candidates(model, day, obsDay, t, { calA, calB, w }).filter((c) => c.edge > 0);
       if (cs.length) slots.push({ t, cs: cs.sort((a, b) => b.edge - a.edge) });
     }
     out.push({ date: day.date, slots });
@@ -121,7 +127,7 @@ export function prepare(model, marketDays, obsByDate, { calA = 1, calB = 0, from
  * per day, held to settlement (settlement is free).
  */
 export function simulate(prepared, rules) {
-  const { minProb = 0.85, minEdge = 2, fromHour = 13, maxPerDay = 3, stakeDollars = 10, maxAsk = 97 } = rules;
+  const { minProb = 0.85, minEdge = 2, fromHour = 13, maxPerDay = 3, stakeDollars = 10, maxAsk = 97, minAsk = 3, side = 'both' } = rules;
   const trades = [];
   for (const day of prepared) {
     const taken = new Set();
@@ -131,7 +137,7 @@ export function simulate(prepared, rules) {
       if (n >= maxPerDay) break;
       for (const c of cs) {
         if (n >= maxPerDay) break;
-        if (taken.has(c.m.ticker) || c.p < minProb || c.edge < minEdge || c.ask > maxAsk || c.ask < 3) continue;
+        if (taken.has(c.m.ticker) || c.p < minProb || c.edge < minEdge || c.ask > maxAsk || c.ask < minAsk || (side !== 'both' && c.side !== side)) continue;
         const count = Math.max(1, Math.floor((stakeDollars * 100) / c.ask));
         const fee = takerFeeCents(c.ask, count);
         const w = won(c);
@@ -191,17 +197,20 @@ export function trainWeather(obsDoc, marketsDoc, { target = 0.75, testShare = 0.
   const model = buildTable(obsDoc.days.filter((d) => d.date < testStart));
   progress(0.2, 'Calibrating');
   const cal = fitCalibration(calSamples(model, train, obsByDate), 200);
-  progress(0.3, 'Lining up prices and readings');
-  const prepTrain = prepare(model, train, obsByDate, { calA: cal.a, calB: cal.b });
-  const prepTest = prepare(model, test, obsByDate, { calA: cal.a, calB: cal.b });
-  const grid = [];
-  for (const minProb of [0.75, 0.8, 0.85, 0.9, 0.95]) for (const minEdge of [1, 3, 6]) for (const fromHour of [10, 13, 15, 17, 19]) for (const maxAsk of [90, 97]) grid.push({ minProb, minEdge, fromHour, maxAsk, maxPerDay: 3, calA: cal.a, calB: cal.b });
+  const W = [0.25, 0.5, 0.75, 1];
   let best = null; const tried = [];
-  grid.forEach((r, i) => {
-    if (i % 10 === 0) progress(0.4 + 0.5 * (i / grid.length), `Testing rules on ${train.length} earlier days: ${i}/${grid.length}`);
-    const s = simulate(prepTrain, r);
-    tried.push({ ...r, n: s.n, winRate: s.winRate, dollars: s.dollars });
-    if (s.n >= 25 && s.winRate >= target && s.dollars > 0 && (!best || s.dollars > best.train.dollars)) best = { rules: r, train: { n: s.n, winRate: s.winRate, dollars: s.dollars, worstDollars: s.worstDollars } };
+  const prepTest = {};
+  W.forEach((w, wi) => {
+    progress(0.3 + 0.6 * (wi / W.length), `Trust in model ${Math.round(w * 100)}%: lining up prices and readings`);
+    const prepTrain = prepare(model, train, obsByDate, { calA: cal.a, calB: cal.b, w });
+    prepTest[w] = () => prepare(model, test, obsByDate, { calA: cal.a, calB: cal.b, w });
+    for (const minProb of [0.75, 0.8, 0.85, 0.9, 0.95, 0.98]) for (const minEdge of [1, 3, 6]) for (const fromHour of [10, 13, 15, 17]) for (const maxAsk of [80, 90, 97]) for (const minAsk of [3, 40]) for (const side of ['both', 'no', 'yes']) {
+      const r = { w, minProb, minEdge, fromHour, maxAsk, minAsk, side, maxPerDay: 3, calA: cal.a, calB: cal.b };
+      const s = simulate(prepTrain, r);
+      tried.push({ ...r, n: s.n, winRate: s.winRate, dollars: s.dollars });
+      // a little margin over the target on the days it's tuned on, and enough trades to mean something
+      if (s.n >= 60 && s.winRate >= target + 0.02 && s.dollars > 0 && (!best || s.dollars > best.train.dollars)) best = { rules: r, train: { n: s.n, winRate: s.winRate, dollars: s.dollars, worstDollars: s.worstDollars } };
+    }
   });
   progress(0.9, `Checking on ${test.length} later days`);
   const result = {
@@ -212,7 +221,7 @@ export function trainWeather(obsDoc, marketsDoc, { target = 0.75, testShare = 0.
     best: null, passed: false,
   };
   if (best) {
-    const t = simulate(prepTest, best.rules);
+    const t = simulate(prepTest[best.rules.w](), best.rules);
     result.best = { ...best, test: { n: t.n, winRate: t.winRate, dollars: t.dollars, worstDollars: t.worstDollars, days: t.days }, sampleTrades: t.trades.slice(-12) };
     result.passed = t.n >= 15 && t.winRate >= target && t.dollars > 0;
   }
