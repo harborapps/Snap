@@ -1,318 +1,59 @@
 {
- "built": 1797253764957,
+ "built": 1797253923104,
  "cities": [
   {
-   "series": "KXHIGHTZSPD",
-   "kind": "high",
-   "title": "Daily high temp Shanghai",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTOKC",
-   "kind": "high",
-   "title": "Oklahoma City Maximum High Temperature",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTDEN",
+   "series": "KXLOWA",
    "kind": "low",
-   "title": "Lowest temperature in Denver",
+   "title": "Lowe's Annual KPI",
    "cli": null,
    "asos": null,
    "offset": null,
    "sources": [
-    "https://weather.com/kalshi"
+    "https://fiscal.ai"
    ],
-   "frequency": "daily"
+   "frequency": "one_off",
+   "skip": true
   },
   {
-   "series": "KXHIGHCEHAM",
-   "kind": "high",
-   "title": "Amsterdam daily high temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTEGLL",
+   "series": "KXLOWCRJTT",
    "kind": "low",
-   "title": "Daily low temp London",
+   "title": "Tokyo daily low temperature (°C)",
    "cli": null,
    "asos": null,
    "offset": null,
    "sources": [
     "https://weather.com/kalshi"
    ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "skip": true
   },
   {
-   "series": "KXLOWTMMMX",
+   "series": "KXLOWTZBAA",
    "kind": "low",
-   "title": "Daily low temp Mexico City",
+   "title": "Beijing Daily Low Temperature",
    "cli": null,
    "asos": null,
    "offset": null,
    "sources": [
     "https://weather.com/kalshi"
    ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
   },
   {
-   "series": "KXHIGHPHIL",
-   "kind": "high",
-   "title": "Highest temperature in Philadelphia",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHMOVKH",
-   "kind": "high",
-   "title": "Highest margin of victory for Harris",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://www.congress.gov/"
-   ],
-   "frequency": "custom"
-  },
-  {
-   "series": "KXLOWNY",
+   "series": "KXLOWTCYYZ",
    "kind": "low",
-   "title": "Lowest Temperature in NYC",
+   "title": "Daily low temp Toronto",
    "cli": null,
    "asos": null,
    "offset": null,
    "sources": [
     "https://weather.com/kalshi"
    ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTPHX",
-   "kind": "low",
-   "title": "Low Temperature Phoenix",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHCRKSI",
-   "kind": "high",
-   "title": "Seoul daily high temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTVABB",
-   "kind": "high",
-   "title": "Daily high temp Mumbai",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHNY0",
-   "kind": "high",
-   "title": "NYC high temperature",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://www.weather.gov"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTMIN",
-   "kind": "high",
-   "title": "Minneapolis Daily High Temperature",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTRJTT",
-   "kind": "high",
-   "title": "Daily high temp Tokyo",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTTTN",
-   "kind": "low",
-   "title": "Trenton Daily low temp ",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTATL",
-   "kind": "high",
-   "title": "Atlanta Max Temperature",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTRKSI",
-   "kind": "high",
-   "title": "Daily high temp Seoul",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "HIGHNY0",
-   "kind": "high",
-   "title": "NYC high temperature",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://www.weather.gov"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHCEBBR",
-   "kind": "high",
-   "title": "Brussels daily high temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTMMMX",
-   "kind": "high",
-   "title": "Daily high temp Mexico City",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTLSSG",
-   "kind": "low",
-   "title": "Daily low temp Geneva",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://www.weather.gov",
-    "https://kalshi.com"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHCSBGR",
-   "kind": "high",
-   "title": "São Paulo daily high temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTEDDF",
-   "kind": "high",
-   "title": "Daily high temp Frankfurt",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTATL",
-   "kind": "low",
-   "title": "Low Temperature Atlanta",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTRJTT",
-   "kind": "low",
-   "title": "Daily low temp Tokyo",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
   },
   {
    "series": "KXLOWNYC",
@@ -324,67 +65,9 @@
    "sources": [
     "https://www.weather.gov/srh/nwsoffices"
    ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTLSGG",
-   "kind": "low",
-   "title": "Daily low temperature Geneva",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWCLSGG",
-   "kind": "low",
-   "title": "Geneva daily low temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTSEA",
-   "kind": "low",
-   "title": "Low Temperature Seattle",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWCVHHH",
-   "kind": "low",
-   "title": "Hong Kong daily low temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHCEDDB",
-   "kind": "high",
-   "title": "Berlin daily high temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
   },
   {
    "series": "KXLOWTSDF",
@@ -396,7 +79,561 @@
    "sources": [
     "https://weather.com/kalshi"
    ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at Louisville (CLISDF) for Dec 15, 2026, is greater than 33° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTSDF-26DEC15-T33",
+    "close": "2026-12-16T04:59:00Z"
+   }
+  },
+  {
+   "series": "KXLOWTEDDB",
+   "kind": "low",
+   "title": "Daily Low Temp Berlin ",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXLOWTCHI",
+   "kind": "low",
+   "title": "Lowest Temperature Chicago",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at Chicago (CLIMDW) for Dec 15, 2026, is greater than 24° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTCHI-26DEC15-T24",
+    "close": "2026-12-16T05:59:00Z"
+   }
+  },
+  {
+   "series": "KXLOWTAUS",
+   "kind": "low",
+   "title": "Lowest temperature in Austin",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at Austin (CLIAUS) for Dec 15, 2026, is greater than 33° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTAUS-26DEC15-T33",
+    "close": "2026-12-16T05:59:00Z"
+   }
+  },
+  {
+   "series": "KXLOWTEWR",
+   "kind": "low",
+   "title": "Newark, NJ (EWR) Daily Low Temp",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at Newark (CLIEWR) for Dec 15, 2026, is greater than 57° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTEWR-26DEC15-T57",
+    "close": "2026-12-16T04:59:00Z"
+   }
+  },
+  {
+   "series": "KXHIGHTVHHH",
+   "kind": "high",
+   "title": "Daily high temp Hong Kong",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at VHHH in Hong Kong for Aug 19, 2026 is at least 33° Degrees Celsius according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTVHHH-26AUG19-T33",
+    "close": "2026-08-20T16:00:00Z"
+   }
+  },
+  {
+   "series": "KXLOWCLSGG",
+   "kind": "low",
+   "title": "Geneva daily low temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "skip": true
+  },
+  {
+   "series": "KXLOWERSAXONY",
+   "kind": "low",
+   "title": "Lower Saxony state election winner",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://landeswahlleiter.niedersachsen.de/"
+   ],
+   "frequency": "one_off",
+   "skip": true
+  },
+  {
+   "series": "KXLOWCSBGR",
+   "kind": "low",
+   "title": "São Paulo daily low temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "skip": true
+  },
+  {
+   "series": "KXLOWTPHIL",
+   "kind": "low",
+   "title": "Lowest temperature in Philadelphia",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at Philadelphia (CLIPHL) for Dec 15, 2026, is greater than 54° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTPHIL-26DEC15-T54",
+    "close": "2026-12-16T04:59:00Z"
+   }
+  },
+  {
+   "series": "KXHIGHUS",
+   "kind": "high",
+   "title": "High temp in United States",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=nathilo&version=0&fmt=reg"
+   ],
+   "frequency": "daily",
+   "skip": true
+  },
+  {
+   "series": "KXLOWTEDDF",
+   "kind": "low",
+   "title": "Daily low temp Frankfurt",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXLOWTOKC",
+   "kind": "low",
+   "title": "Low Temperature Oklahoma City",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at Oklahoma City (CLIOKC) for Dec 15, 2026, is greater than 27° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTOKC-26DEC15-T27",
+    "close": "2026-12-16T05:59:00Z"
+   }
+  },
+  {
+   "series": "KXLOWTMIA",
+   "kind": "low",
+   "title": "Lowest temperature in Miami",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at Miami (CLIMIA) for Dec 15, 2026, is greater than 72° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTMIA-26DEC15-T72",
+    "close": "2026-12-16T04:59:00Z"
+   }
+  },
+  {
+   "series": "KXHIGHCVHHH",
+   "kind": "high",
+   "title": "Hong Kong daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "skip": true
+  },
+  {
+   "series": "KXHIGHOU",
+   "kind": "high",
+   "title": "Highest temperature in Houston",
+   "cli": "HOU",
+   "asos": "HOU",
+   "offset": 6,
+   "sources": [
+    "https://forecast.weather.gov/product.php?site=HGX&product=CLI&issuedby=HOU"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXHIGHPHIL",
+   "kind": "high",
+   "title": "Highest temperature in Philadelphia",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at Philadelphia (CLIPHL) for Dec 15, 2026, is greater than 71° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHPHIL-26DEC15-T71",
+    "close": "2026-12-16T04:59:00Z"
+   }
+  },
+  {
+   "series": "KXHIGHHOU",
+   "kind": "high",
+   "title": "Highest temperature in Houston",
+   "cli": "HOU",
+   "asos": "HOU",
+   "offset": 6,
+   "sources": [
+    "https://forecast.weather.gov/product.php?site=HGX&product=CLI&issuedby=HOU"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXLOWTDEN",
+   "kind": "low",
+   "title": "Lowest temperature in Denver",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at Denver (CLIDEN) for Dec 15, 2026, is greater than 25° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTDEN-26DEC15-T25",
+    "close": "2026-12-16T06:59:00Z"
+   }
+  },
+  {
+   "series": "KXHIGHTOMDB",
+   "kind": "high",
+   "title": "Daily high temp Dubai",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXLOWESTRATE",
+   "kind": "low",
+   "title": "Fed funds lowest rate",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+   ],
+   "frequency": "annual",
+   "skip": true
+  },
+  {
+   "series": "KXLOWTYSSY",
+   "kind": "low",
+   "title": "Daily low temp Sydney",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXHIGHTLSGG",
+   "kind": "high",
+   "title": "Daily high temp Geneva",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXHIGHCRJTT",
+   "kind": "high",
+   "title": "Tokyo daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "skip": true
+  },
+  {
+   "series": "KXLOWTBOS",
+   "kind": "low",
+   "title": "Low Temperature Boston",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at Boston (CLIBOS) for Dec 15, 2026, is greater than 63° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTBOS-26DEC15-T63",
+    "close": "2026-12-16T04:59:00Z"
+   }
+  },
+  {
+   "series": "KXHIGHCRKSI",
+   "kind": "high",
+   "title": "Seoul daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "skip": true
+  },
+  {
+   "series": "KXLOWTOMDB",
+   "kind": "low",
+   "title": "Daily low temp Dubai",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXLOWTSBGR",
+   "kind": "low",
+   "title": "Daily low temp Sao Paulo ",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXLOWPHIL",
+   "kind": "low",
+   "title": "Lowest temperature in Philadelphia",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.weather.gov/srh/nwsoffices"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXHIGHTATL",
+   "kind": "high",
+   "title": "Atlanta Max Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at Atlanta (CLIATL) for Dec 15, 2026, is greater than 65° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTATL-26DEC15-T65",
+    "close": "2026-12-16T04:59:00Z"
+   }
+  },
+  {
+   "series": "KXHIGHNY",
+   "kind": "high",
+   "title": "Highest temperature in NYC",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at New York City (CLINYC) for Dec 15, 2026, is greater than 71° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHNY-26DEC15-T71",
+    "close": "2026-12-16T04:59:00Z"
+   }
+  },
+  {
+   "series": "KXLOWTPHX",
+   "kind": "low",
+   "title": "Low Temperature Phoenix",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at Phoenix (CLIPHX) for Dec 15, 2026, is greater than 43° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTPHX-26DEC15-T43",
+    "close": "2026-12-16T06:59:00Z"
+   }
+  },
+  {
+   "series": "KXLOWAUS",
+   "kind": "low",
+   "title": "Lowest temperature in Austin",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.weather.gov/srh/nwsoffices"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXLOWTTTN",
+   "kind": "low",
+   "title": "Trenton Daily low temp ",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at Trenton (CLITTN) for Dec 15, 2026, is greater than 53° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTTTN-26DEC15-T53",
+    "close": "2026-12-16T04:59:00Z"
+   }
+  },
+  {
+   "series": "KXHIGHCEHAM",
+   "kind": "high",
+   "title": "Amsterdam daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "skip": true
+  },
+  {
+   "series": "KXLOWCVHHH",
+   "kind": "low",
+   "title": "Hong Kong daily low temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "skip": true
+  },
+  {
+   "series": "KXLOWTMMMX",
+   "kind": "low",
+   "title": "Daily low temp Mexico City",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXHIGHCEDDB",
+   "kind": "high",
+   "title": "Berlin daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "skip": true
   },
   {
    "series": "KXLOWMIA",
@@ -408,7 +645,180 @@
    "sources": [
     "https://www.weather.gov/srh/nwsoffices"
    ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXHIGHTZSPD",
+   "kind": "high",
+   "title": "Daily high temp Shanghai",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at ZSPD in Shanghai for Aug 19, 2026 is at least 33° Degrees Celsius according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTZSPD-26AUG19-T33",
+    "close": "2026-08-20T16:00:00Z"
+   }
+  },
+  {
+   "series": "KXHIGHMIA",
+   "kind": "high",
+   "title": "Highest temperature in Miami",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at Miami (CLIMIA) for Dec 15, 2026, is greater than 86° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHMIA-26DEC15-T86",
+    "close": "2026-12-16T04:59:00Z"
+   }
+  },
+  {
+   "series": "KXLOWTSAN",
+   "kind": "low",
+   "title": "Low Temperature San Diego",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at San Diego (CLISAN) for Dec 15, 2026, is greater than 53° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTSAN-26DEC15-T53",
+    "close": "2026-12-16T07:59:00Z"
+   }
+  },
+  {
+   "series": "KXHIGHCHI",
+   "kind": "high",
+   "title": "Highest temperature in Chicago",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at Chicago (CLIMDW) for Dec 15, 2026, is greater than 38° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHCHI-26DEC15-T38",
+    "close": "2026-12-16T05:59:00Z"
+   }
+  },
+  {
+   "series": "HIGHMIA",
+   "kind": "high",
+   "title": "Highest temperature in Miami",
+   "cli": "MIA",
+   "asos": "MIA",
+   "offset": 5,
+   "sources": [
+    "https://forecast.weather.gov/product.php?site=MFL&product=CLI&issuedby=MIA"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXHIGHTLFPG",
+   "kind": "high",
+   "title": "Daily high temp Paris",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at LFPG in Paris for Aug 20, 2026 is at least 27° Degrees Celsius according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTLFPG-26AUG20-T27",
+    "close": "2026-08-20T22:00:00Z"
+   }
+  },
+  {
+   "series": "KXHIGHTLTFM",
+   "kind": "high",
+   "title": "Daily high temp Istanbul",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXHIGHCLTFM",
+   "kind": "high",
+   "title": "Istanbul daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "skip": true
+  },
+  {
+   "series": "KXLOWTZSPD",
+   "kind": "low",
+   "title": "Daily low temp Shanghai",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXHIGHTDC",
+   "kind": "high",
+   "title": "Washington DC Daily Max Temp",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at Washington DC (CLIDCA) for Dec 15, 2026, is greater than 71° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTDC-26DEC15-T71",
+    "close": "2026-12-16T04:59:00Z"
+   }
+  },
+  {
+   "series": "KXLOWTEGLL",
+   "kind": "low",
+   "title": "Daily low temp London",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
   },
   {
    "series": "KXHIGHTPHX",
@@ -420,19 +830,12 @@
    "sources": [
     "https://weather.com/kalshi"
    ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTTTN",
-   "kind": "high",
-   "title": "Trenton, NJ Daily Max Temp",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at Phoenix (CLIPHX) for Dec 15, 2026, is greater than 72° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTPHX-26DEC15-T72",
+    "close": "2026-12-16T06:59:00Z"
+   }
   },
   {
    "series": "KXHIGHINFLATION",
@@ -445,907 +848,23 @@
     "https://www.bls.gov/news.release/empsit.nr0.htm",
     "https://www.bls.gov/news.release/cpi.nr0.htm"
    ],
-   "frequency": "one_off"
+   "frequency": "one_off",
+   "skip": true
   },
   {
-   "series": "KXLOWLAX",
+   "series": "KXLOWTLSSG",
    "kind": "low",
-   "title": "Lowest temperature in Los Angeles",
+   "title": "Daily low temp Geneva",
    "cli": null,
    "asos": null,
    "offset": null,
    "sources": [
-    "https://www.weather.gov/srh/nwsoffices"
+    "https://www.weather.gov",
+    "https://kalshi.com"
    ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTHOU",
-   "kind": "high",
-   "title": "Daily High Temperature Houston",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWCHI",
-   "kind": "low",
-   "title": "Lowest temperature in Chicago",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://www.weather.gov/srh/nwsoffices"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTSDF",
-   "kind": "high",
-   "title": "HIGHEST Temperature Louisville",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "HIGHNY",
-   "kind": "high",
-   "title": "Highest temperature in NYC",
-   "cli": "NYC",
-   "asos": "NYC",
-   "offset": 5,
-   "sources": [
-    "https://forecast.weather.gov/product.php?site=OKX&product=CLI&issuedby=NYC"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTLTFM",
-   "kind": "low",
-   "title": "Daily low temp Istanbul",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWCSBGR",
-   "kind": "low",
-   "title": "São Paulo daily low temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHCRJTT",
-   "kind": "high",
-   "title": "Tokyo daily high temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTLV",
-   "kind": "low",
-   "title": "Las Vegas Daily Low Temperature",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTEWR",
-   "kind": "high",
-   "title": "Newark, NJ (EWR) Daily Max Temp",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHCMMMX",
-   "kind": "high",
-   "title": "Mexico City daily high temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTLTFM",
-   "kind": "high",
-   "title": "Daily high temp Istanbul",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTSAN",
-   "kind": "high",
-   "title": "High Temperature San Diego",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHUS",
-   "kind": "high",
-   "title": "High temp in United States",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=nathilo&version=0&fmt=reg"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTZBAA",
-   "kind": "high",
-   "title": "Beijing Daily High Temperature",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHAUS",
-   "kind": "high",
-   "title": "Highest temperature in Austin",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWA",
-   "kind": "low",
-   "title": "Lowe's Annual KPI",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://fiscal.ai"
-   ],
-   "frequency": "one_off"
-  },
-  {
-   "series": "KXHIGHTLV",
-   "kind": "high",
-   "title": "Las Vegas Max Daily Temperature",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTNOLA",
-   "kind": "high",
-   "title": "New Orleans Max temp Daily",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTEBBR",
-   "kind": "low",
-   "title": "Daily low temp Brussels",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTLFPG",
-   "kind": "high",
-   "title": "Daily high temp Paris",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTLSGG",
-   "kind": "high",
-   "title": "Daily high temp Geneva",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTKSAN",
-   "kind": "low",
-   "title": "Low Temperature San Diego",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTRKSI",
-   "kind": "low",
-   "title": "Daily low temp Seoul",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "HIGHCHI",
-   "kind": "high",
-   "title": "Highest temperature in Chicago",
-   "cli": "MDW",
-   "asos": "MDW",
-   "offset": 6,
-   "sources": [
-    "https://forecast.weather.gov/product.php?site=LOT&product=CLI&issuedby=MDW"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOW",
-   "kind": "low",
-   "title": "Lowes KPI",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://fiscal.ai"
-   ],
-   "frequency": "one_off"
-  },
-  {
-   "series": "KXHIGHDEN",
-   "kind": "high",
-   "title": "Highest temperature in Denver",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTDC",
-   "kind": "high",
-   "title": "Washington DC Daily Max Temp",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTDAL",
-   "kind": "high",
-   "title": "Dallas Maximum Temperature",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTBOS",
-   "kind": "low",
-   "title": "Low Temperature Boston",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHCVHHH",
-   "kind": "high",
-   "title": "Hong Kong daily high temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHLAX",
-   "kind": "high",
-   "title": "Highest temperature in Los Angeles",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTWSSS",
-   "kind": "high",
-   "title": "Daily high temp Singapore",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTCYYZ",
-   "kind": "high",
-   "title": "Daily high temp Toronto",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTEHAM",
-   "kind": "low",
-   "title": "Amsterdam Daily Low Temperature",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "LOWESTRATE",
-   "kind": "low",
-   "title": "Fed funds lowest rate",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
-   ],
-   "frequency": "annual"
-  },
-  {
-   "series": "KXLOWDEN",
-   "kind": "low",
-   "title": "Lowest temperature in Denver",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://www.weather.gov/srh/nwsoffices"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTVHHH",
-   "kind": "high",
-   "title": "Daily high temp Hong Kong",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTVABB",
-   "kind": "low",
-   "title": "Daily low temp Mumbai",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTPHIL",
-   "kind": "low",
-   "title": "Lowest temperature in Philadelphia",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "HIGHMIA",
-   "kind": "high",
-   "title": "Highest temperature in Miami",
-   "cli": "MIA",
-   "asos": "MIA",
-   "offset": 5,
-   "sources": [
-    "https://forecast.weather.gov/product.php?site=MFL&product=CLI&issuedby=MIA"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTYSSY",
-   "kind": "low",
-   "title": "Daily low temp Sydney",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTLFPG",
-   "kind": "low",
-   "title": "Daily low temp Paris ",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWCLTFM",
-   "kind": "low",
-   "title": "Istanbul daily low temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTSAN",
-   "kind": "low",
-   "title": "Low Temperature San Diego",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWCRKSI",
-   "kind": "low",
-   "title": "Seoul daily low temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWCEHAM",
-   "kind": "low",
-   "title": "Amsterdam daily low temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHMIA",
-   "kind": "high",
-   "title": "Highest temperature in Miami",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTBOS",
-   "kind": "high",
-   "title": "Boston Maximum Daily Temperature",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTEGLL",
-   "kind": "high",
-   "title": "Daily high temp London ",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTEHAM",
-   "kind": "high",
-   "title": "Amsterdam Daily High Temperature",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWCC",
-   "kind": "low",
-   "title": "Lowe's Credit Card Spend",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://www.carbonarc.co/prisms?prism=b753816e-6aaf-425e-acbc-3eea9df2b3fe&entity=Lowe's+Companies"
-   ],
-   "frequency": "one_off"
-  },
-  {
-   "series": "KXLOWTLAX",
-   "kind": "low",
-   "title": "Lowest Temperature in LA",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWCRJTT",
-   "kind": "low",
-   "title": "Tokyo daily low temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTZBAA",
-   "kind": "low",
-   "title": "Beijing Daily Low Temperature",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWCEGLL",
-   "kind": "low",
-   "title": "London daily low temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTSFO",
-   "kind": "low",
-   "title": "Lowest Temperature San Francisco",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTMIA",
-   "kind": "low",
-   "title": "Lowest temperature in Miami",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTZSPD",
-   "kind": "low",
-   "title": "Daily low temp Shanghai",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTEDDF",
-   "kind": "low",
-   "title": "Daily low temp Frankfurt",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTDAL",
-   "kind": "low",
-   "title": "Lowest temperature Dallas",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTNOLA",
-   "kind": "low",
-   "title": "NOLA Low Temperature",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTEBBR",
-   "kind": "high",
-   "title": "Daily high temp Brussels",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTSBGR",
-   "kind": "low",
-   "title": "Daily low temp Sao Paulo ",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWCEDDB",
-   "kind": "low",
-   "title": "Berlin daily low temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTKSAN",
-   "kind": "high",
-   "title": "Daily High Temperature San Diego",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHNYD",
-   "kind": "high",
-   "title": "Hourly Directional NYC Temperature",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "hourly"
-  },
-  {
-   "series": "KXLOWCMMMX",
-   "kind": "low",
-   "title": "Mexico City daily low temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTYSSY",
-   "kind": "high",
-   "title": "Daily high temp Sydney",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHCLTFM",
-   "kind": "high",
-   "title": "Istanbul daily high temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHMOVDJT",
-   "kind": "high",
-   "title": "Highest margin of victory. forTrump",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://www.congress.gov/"
-   ],
-   "frequency": "custom"
-  },
-  {
-   "series": "KXHIGHTSEA",
-   "kind": "high",
-   "title": "Seattle Maximum Temperature Daily",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTEMPDEN",
-   "kind": "high",
-   "title": "High temperature denver",
-   "cli": "DEN",
-   "asos": "DEN",
-   "offset": 7,
-   "sources": [
-    "https://forecast.weather.gov/product.php?site=BOU&product=CLI&issuedby=DEN"
-   ],
-   "frequency": "custom"
-  },
-  {
-   "series": "KXHIGHOU",
-   "kind": "high",
-   "title": "Highest temperature in Houston",
-   "cli": "HOU",
-   "asos": "HOU",
-   "offset": 6,
-   "sources": [
-    "https://forecast.weather.gov/product.php?site=HGX&product=CLI&issuedby=HOU"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHCEGLL",
-   "kind": "high",
-   "title": "London daily high temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
   },
   {
    "series": "KXLOWTNYC",
@@ -1357,175 +876,46 @@
    "sources": [
     "https://weather.com/kalshi"
    ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at New York City (CLINYC) for Dec 15, 2026, is greater than 57° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTNYC-26DEC15-T57",
+    "close": "2026-12-16T04:59:00Z"
+   }
   },
   {
-   "series": "KXHIGHTOMDB",
+   "series": "KXHIGHTBOS",
    "kind": "high",
-   "title": "Daily high temp Dubai",
+   "title": "Boston Maximum Daily Temperature",
    "cli": null,
    "asos": null,
    "offset": null,
    "sources": [
     "https://weather.com/kalshi"
    ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at Boston (CLIBOS) for Dec 15, 2026, is greater than 71° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTBOS-26DEC15-T71",
+    "close": "2026-12-16T04:59:00Z"
+   }
   },
   {
-   "series": "KXLOWTEDDB",
+   "series": "KXLOWTLV",
    "kind": "low",
-   "title": "Daily Low Temp Berlin ",
+   "title": "Las Vegas Daily Low Temperature",
    "cli": null,
    "asos": null,
    "offset": null,
    "sources": [
     "https://weather.com/kalshi"
    ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTMIN",
-   "kind": "low",
-   "title": "Low temperature Minneapolis",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "HIGHUS",
-   "kind": "high",
-   "title": "High temp in United States",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=nathilo&version=0&fmt=reg"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTSATX",
-   "kind": "high",
-   "title": "San Antonio Daily Maximum Temperature",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWCEBBR",
-   "kind": "low",
-   "title": "Brussels daily low temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWTCYYZ",
-   "kind": "low",
-   "title": "Daily low temp Toronto",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "HIGHAUS",
-   "kind": "high",
-   "title": "Highest temperature in Austin",
-   "cli": "AUS",
-   "asos": "AUS",
-   "offset": 6,
-   "sources": [
-    "https://forecast.weather.gov/product.php?site=EWX&product=CLI&issuedby=AUS"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTSFO",
-   "kind": "high",
-   "title": "San Francisco High Temperature Daily",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHHOU",
-   "kind": "high",
-   "title": "Highest temperature in Houston",
-   "cli": "HOU",
-   "asos": "HOU",
-   "offset": 6,
-   "sources": [
-    "https://forecast.weather.gov/product.php?site=HGX&product=CLI&issuedby=HOU"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWESTRATE",
-   "kind": "low",
-   "title": "Fed funds lowest rate",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
-   ],
-   "frequency": "annual"
-  },
-  {
-   "series": "KXHIGHCLSGG",
-   "kind": "high",
-   "title": "Geneva daily high temperature (°C)",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHCHI",
-   "kind": "high",
-   "title": "Highest temperature in Chicago",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHTSBGR",
-   "kind": "high",
-   "title": "Daly high temp Sao Paulo",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at Las Vegas (CLILAS) for Dec 15, 2026, is greater than 42° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTLV-26DEC15-T42",
+    "close": "2026-12-16T07:59:00Z"
+   }
   },
   {
    "series": "KXHIGHTEDDB",
@@ -1537,79 +927,101 @@
    "sources": [
     "https://weather.com/kalshi"
    ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
   },
   {
-   "series": "KXLOWTDC",
+   "series": "KXLOWTSEA",
    "kind": "low",
-   "title": "Lowest Temperature DC ",
+   "title": "Low Temperature Seattle",
    "cli": null,
    "asos": null,
    "offset": null,
    "sources": [
     "https://weather.com/kalshi"
    ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at Seattle (CLISEA) for Dec 15, 2026, is greater than 42° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTSEA-26DEC15-T42",
+    "close": "2026-12-16T07:59:00Z"
+   }
   },
   {
-   "series": "KXLOWTVHHH",
-   "kind": "low",
-   "title": "Daily low temp Hong Kong",
+   "series": "KXHIGHDEN",
+   "kind": "high",
+   "title": "Highest temperature in Denver",
    "cli": null,
    "asos": null,
    "offset": null,
    "sources": [
     "https://weather.com/kalshi"
    ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at Denver (CLIDEN) for Dec 15, 2026, is greater than 55° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHDEN-26DEC15-T55",
+    "close": "2026-12-16T06:59:00Z"
+   }
   },
   {
-   "series": "KXLOWTEWR",
+   "series": "KXLOWTLTFM",
    "kind": "low",
-   "title": "Newark, NJ (EWR) Daily Low Temp",
+   "title": "Daily low temp Istanbul",
    "cli": null,
    "asos": null,
    "offset": null,
    "sources": [
     "https://weather.com/kalshi"
    ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
   },
   {
-   "series": "KXLOWTWSSS",
+   "series": "KXLOWTLSGG",
    "kind": "low",
-   "title": "Daily low temp Singapore",
+   "title": "Daily low temperature Geneva",
    "cli": null,
    "asos": null,
    "offset": null,
    "sources": [
     "https://weather.com/kalshi"
    ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
   },
   {
-   "series": "KXLOWTAUS",
-   "kind": "low",
-   "title": "Lowest temperature in Austin",
+   "series": "KXHIGHTSFO",
+   "kind": "high",
+   "title": "San Francisco High Temperature Daily",
    "cli": null,
    "asos": null,
    "offset": null,
    "sources": [
     "https://weather.com/kalshi"
    ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at San Francisco (CLISFO) for Dec 15, 2026, is greater than 64° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTSFO-26DEC15-T64",
+    "close": "2026-12-16T07:59:00Z"
+   }
   },
   {
-   "series": "KXLOWTOMDB",
+   "series": "KXLOWCMMMX",
    "kind": "low",
-   "title": "Daily low temp Dubai",
+   "title": "Mexico City daily low temperature (°C)",
    "cli": null,
    "asos": null,
    "offset": null,
    "sources": [
     "https://weather.com/kalshi"
    ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "skip": true
   },
   {
    "series": "KXLOWTHOU",
@@ -1621,79 +1033,209 @@
    "sources": [
     "https://weather.com/kalshi"
    ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at Houston (CLIHOU) for Dec 15, 2026, is greater than 36° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTHOU-26DEC15-T36",
+    "close": "2026-12-16T05:59:00Z"
+   }
   },
   {
-   "series": "KXLOWTCHI",
+   "series": "KXLOWCHI",
    "kind": "low",
-   "title": "Lowest Temperature Chicago",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://weather.com/kalshi"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXLOWPHIL",
-   "kind": "low",
-   "title": "Lowest temperature in Philadelphia",
+   "title": "Lowest temperature in Chicago",
    "cli": null,
    "asos": null,
    "offset": null,
    "sources": [
     "https://www.weather.gov/srh/nwsoffices"
    ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
   },
   {
-   "series": "KXLOWAUS",
-   "kind": "low",
-   "title": "Lowest temperature in Austin",
-   "cli": null,
-   "asos": null,
-   "offset": null,
-   "sources": [
-    "https://www.weather.gov/srh/nwsoffices"
-   ],
-   "frequency": "daily"
-  },
-  {
-   "series": "KXHIGHNY",
+   "series": "KXHIGHTOKC",
    "kind": "high",
-   "title": "Highest temperature in NYC",
+   "title": "Oklahoma City Maximum High Temperature",
    "cli": null,
    "asos": null,
    "offset": null,
    "sources": [
     "https://weather.com/kalshi"
    ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at Oklahoma City (CLIOKC) for Dec 15, 2026, is greater than 56° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTOKC-26DEC15-T56",
+    "close": "2026-12-16T05:59:00Z"
+   }
   },
   {
-   "series": "KXLOWTSATX",
+   "series": "KXLOWCEDDB",
    "kind": "low",
-   "title": "Lowest Temperature SATX",
+   "title": "Berlin daily low temperature (°C)",
    "cli": null,
    "asos": null,
    "offset": null,
    "sources": [
     "https://weather.com/kalshi"
    ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "skip": true
   },
   {
-   "series": "KXLOWERSAXONY",
-   "kind": "low",
-   "title": "Lower Saxony state election winner",
+   "series": "KXHIGHTEGLL",
+   "kind": "high",
+   "title": "Daily high temp London ",
    "cli": null,
    "asos": null,
    "offset": null,
    "sources": [
-    "https://landeswahlleiter.niedersachsen.de/"
+    "https://weather.com/kalshi"
    ],
-   "frequency": "one_off"
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at EGLL in London for Aug 19, 2026 is at least 26° Degrees Celsius according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTEGLL-26AUG19-T26",
+    "close": "2026-08-19T23:00:00Z"
+   }
+  },
+  {
+   "series": "KXHIGHCLSGG",
+   "kind": "high",
+   "title": "Geneva daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "skip": true
+  },
+  {
+   "series": "KXHIGHLAX",
+   "kind": "high",
+   "title": "Highest temperature in Los Angeles",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at Los Angeles (CLILAX) for Dec 15, 2026, is greater than 79° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHLAX-26DEC15-T79",
+    "close": "2026-12-16T07:59:00Z"
+   }
+  },
+  {
+   "series": "KXLOWLAX",
+   "kind": "low",
+   "title": "Lowest temperature in Los Angeles",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.weather.gov/srh/nwsoffices"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXLOWCLTFM",
+   "kind": "low",
+   "title": "Istanbul daily low temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "skip": true
+  },
+  {
+   "series": "KXHIGHTSBGR",
+   "kind": "high",
+   "title": "Daly high temp Sao Paulo",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXLOWTATL",
+   "kind": "low",
+   "title": "Low Temperature Atlanta",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at Atlanta (CLIATL) for Dec 15, 2026, is greater than 40° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTATL-26DEC15-T40",
+    "close": "2026-12-16T04:59:00Z"
+   }
+  },
+  {
+   "series": "KXHIGHTWSSS",
+   "kind": "high",
+   "title": "Daily high temp Singapore",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXHIGHTMIN",
+   "kind": "high",
+   "title": "Minneapolis Daily High Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at Minneapolis (CLIMSP) for Dec 15, 2026, is greater than 28° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTMIN-26DEC15-T28",
+    "close": "2026-12-16T05:59:00Z"
+   }
+  },
+  {
+   "series": "KXHIGHTSATX",
+   "kind": "high",
+   "title": "San Antonio Daily Maximum Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at San Antonio (CLISAT) for Dec 15, 2026, is greater than 64° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTSATX-26DEC15-T64",
+    "close": "2026-12-16T05:59:00Z"
+   }
   },
   {
    "series": "KXLOWTPERIOD",
@@ -1706,19 +1248,633 @@
     "https://weather.com/kalshi",
     "https://www.weather.gov"
    ],
-   "frequency": "custom"
+   "frequency": "custom",
+   "skip": true
   },
   {
-   "series": "KXLOWTOKC",
-   "kind": "low",
-   "title": "Low Temperature Oklahoma City",
+   "series": "KXHIGHTSEA",
+   "kind": "high",
+   "title": "Seattle Maximum Temperature Daily",
    "cli": null,
    "asos": null,
    "offset": null,
    "sources": [
     "https://weather.com/kalshi"
    ],
-   "frequency": "daily"
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at Seattle (CLISEA) for Dec 15, 2026, is greater than 54° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTSEA-26DEC15-T54",
+    "close": "2026-12-16T07:59:00Z"
+   }
+  },
+  {
+   "series": "KXLOWNY",
+   "kind": "low",
+   "title": "Lowest Temperature in NYC",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "HIGHCHI",
+   "kind": "high",
+   "title": "Highest temperature in Chicago",
+   "cli": "MDW",
+   "asos": "MDW",
+   "offset": 6,
+   "sources": [
+    "https://forecast.weather.gov/product.php?site=LOT&product=CLI&issuedby=MDW"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXLOWTVHHH",
+   "kind": "low",
+   "title": "Daily low temp Hong Kong",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXLOWCEHAM",
+   "kind": "low",
+   "title": "Amsterdam daily low temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "skip": true
+  },
+  {
+   "series": "KXHIGHCMMMX",
+   "kind": "high",
+   "title": "Mexico City daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "skip": true
+  },
+  {
+   "series": "KXLOWTNOLA",
+   "kind": "low",
+   "title": "NOLA Low Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at New Orleans (CLIMSY) for Dec 15, 2026, is greater than 41° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTNOLA-26DEC15-T41",
+    "close": "2026-12-16T05:59:00Z"
+   }
+  },
+  {
+   "series": "KXLOWDEN",
+   "kind": "low",
+   "title": "Lowest temperature in Denver",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.weather.gov/srh/nwsoffices"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXHIGHTNOLA",
+   "kind": "high",
+   "title": "New Orleans Max temp Daily",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at New Orleans (CLIMSY) for Dec 15, 2026, is greater than 57° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTNOLA-26DEC15-T57",
+    "close": "2026-12-16T05:59:00Z"
+   }
+  },
+  {
+   "series": "KXHIGHCSBGR",
+   "kind": "high",
+   "title": "São Paulo daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "skip": true
+  },
+  {
+   "series": "KXHIGHMOVDJT",
+   "kind": "high",
+   "title": "Highest margin of victory. forTrump",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.congress.gov/"
+   ],
+   "frequency": "custom",
+   "skip": true
+  },
+  {
+   "series": "KXHIGHCEGLL",
+   "kind": "high",
+   "title": "London daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "skip": true
+  },
+  {
+   "series": "KXHIGHTEHAM",
+   "kind": "high",
+   "title": "Amsterdam Daily High Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at EHAM in Amsterdam for Aug 20, 2026 is at least 22° Degrees Celsius according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTEHAM-26AUG20-T22",
+    "close": "2026-08-20T22:00:00Z"
+   }
+  },
+  {
+   "series": "KXLOWTRKSI",
+   "kind": "low",
+   "title": "Daily low temp Seoul",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXLOWTEHAM",
+   "kind": "low",
+   "title": "Amsterdam Daily Low Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXHIGHMOVKH",
+   "kind": "high",
+   "title": "Highest margin of victory for Harris",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.congress.gov/"
+   ],
+   "frequency": "custom",
+   "skip": true
+  },
+  {
+   "series": "KXHIGHNYD",
+   "kind": "high",
+   "title": "Hourly Directional NYC Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "hourly",
+   "skip": true
+  },
+  {
+   "series": "KXHIGHTVABB",
+   "kind": "high",
+   "title": "Daily high temp Mumbai",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXHIGHTKSAN",
+   "kind": "high",
+   "title": "Daily High Temperature San Diego",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXLOW",
+   "kind": "low",
+   "title": "Lowes KPI",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://fiscal.ai"
+   ],
+   "frequency": "one_off",
+   "skip": true
+  },
+  {
+   "series": "KXHIGHTRJTT",
+   "kind": "high",
+   "title": "Daily high temp Tokyo",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "HIGHNY",
+   "kind": "high",
+   "title": "Highest temperature in NYC",
+   "cli": "NYC",
+   "asos": "NYC",
+   "offset": 5,
+   "sources": [
+    "https://forecast.weather.gov/product.php?site=OKX&product=CLI&issuedby=NYC"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXLOWTDAL",
+   "kind": "low",
+   "title": "Lowest temperature Dallas",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at Dallas (CLIDFW) for Dec 15, 2026, is greater than 34° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTDAL-26DEC15-T34",
+    "close": "2026-12-16T05:59:00Z"
+   }
+  },
+  {
+   "series": "KXHIGHTCYYZ",
+   "kind": "high",
+   "title": "Daily high temp Toronto",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXHIGHTDAL",
+   "kind": "high",
+   "title": "Dallas Maximum Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at Dallas (CLIDFW) for Dec 15, 2026, is greater than 61° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTDAL-26DEC15-T61",
+    "close": "2026-12-16T05:59:00Z"
+   }
+  },
+  {
+   "series": "KXLOWTWSSS",
+   "kind": "low",
+   "title": "Daily low temp Singapore",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXHIGHTMMMX",
+   "kind": "high",
+   "title": "Daily high temp Mexico City",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "HIGHNY0",
+   "kind": "high",
+   "title": "NYC high temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.weather.gov"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXHIGHTZBAA",
+   "kind": "high",
+   "title": "Beijing Daily High Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXHIGHTTTN",
+   "kind": "high",
+   "title": "Trenton, NJ Daily Max Temp",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at Trenton (CLITTN) for Dec 15, 2026, is greater than 71° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTTTN-26DEC15-T71",
+    "close": "2026-12-16T04:59:00Z"
+   }
+  },
+  {
+   "series": "KXLOWTSFO",
+   "kind": "low",
+   "title": "Lowest Temperature San Francisco",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at San Francisco (CLISFO) for Dec 15, 2026, is greater than 50° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTSFO-26DEC15-T50",
+    "close": "2026-12-16T07:59:00Z"
+   }
+  },
+  {
+   "series": "KXHIGHAUS",
+   "kind": "high",
+   "title": "Highest temperature in Austin",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at Austin (CLIAUS) for Dec 15, 2026, is greater than 63° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHAUS-26DEC15-T63",
+    "close": "2026-12-16T05:59:00Z"
+   }
+  },
+  {
+   "series": "KXLOWTLFPG",
+   "kind": "low",
+   "title": "Daily low temp Paris ",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXHIGHTEWR",
+   "kind": "high",
+   "title": "Newark, NJ (EWR) Daily Max Temp",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at Newark (CLIEWR) for Dec 15, 2026, is greater than 72° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTEWR-26DEC15-T72",
+    "close": "2026-12-16T04:59:00Z"
+   }
+  },
+  {
+   "series": "KXLOWTKSAN",
+   "kind": "low",
+   "title": "Low Temperature San Diego",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "LOWESTRATE",
+   "kind": "low",
+   "title": "Fed funds lowest rate",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+   ],
+   "frequency": "annual",
+   "skip": true
+  },
+  {
+   "series": "KXHIGHNY0",
+   "kind": "high",
+   "title": "NYC high temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.weather.gov"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXLOWCEBBR",
+   "kind": "low",
+   "title": "Brussels daily low temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "skip": true
+  },
+  {
+   "series": "KXHIGHTYSSY",
+   "kind": "high",
+   "title": "Daily high temp Sydney",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXHIGHTEBBR",
+   "kind": "high",
+   "title": "Daily high temp Brussels",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "HIGHAUS",
+   "kind": "high",
+   "title": "Highest temperature in Austin",
+   "cli": "AUS",
+   "asos": "AUS",
+   "offset": 6,
+   "sources": [
+    "https://forecast.weather.gov/product.php?site=EWX&product=CLI&issuedby=AUS"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXHIGHTEDDF",
+   "kind": "high",
+   "title": "Daily high temp Frankfurt",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXHIGHTHOU",
+   "kind": "high",
+   "title": "Daily High Temperature Houston",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at Houston (CLIHOU) for Dec 15, 2026, is greater than 60° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTHOU-26DEC15-T60",
+    "close": "2026-12-16T05:59:00Z"
+   }
   },
   {
    "series": "KXLOWFT",
@@ -1730,7 +1886,261 @@
    "sources": [
     "https://www.carbonarc.ai/prisms?prism=13e1ba12-6825-4ea4-afcd-c00433c2deb6&entity=Lowe%27s+Companies"
    ],
-   "frequency": "one_off"
+   "frequency": "one_off",
+   "skip": true
+  },
+  {
+   "series": "KXLOWTVABB",
+   "kind": "low",
+   "title": "Daily low temp Mumbai",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXLOWTRJTT",
+   "kind": "low",
+   "title": "Daily low temp Tokyo",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXLOWTDC",
+   "kind": "low",
+   "title": "Lowest Temperature DC ",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at Washington DC (CLIDCA) for Dec 15, 2026, is greater than 49° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTDC-26DEC15-T49",
+    "close": "2026-12-16T04:59:00Z"
+   }
+  },
+  {
+   "series": "KXHIGHTEMPDEN",
+   "kind": "high",
+   "title": "High temperature denver",
+   "cli": "DEN",
+   "asos": "DEN",
+   "offset": 7,
+   "sources": [
+    "https://forecast.weather.gov/product.php?site=BOU&product=CLI&issuedby=DEN"
+   ],
+   "frequency": "custom",
+   "skip": true
+  },
+  {
+   "series": "KXLOWTSATX",
+   "kind": "low",
+   "title": "Lowest Temperature SATX",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at San Antonio (CLISAT) for Dec 15, 2026, is greater than 33° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTSATX-26DEC15-T33",
+    "close": "2026-12-16T05:59:00Z"
+   }
+  },
+  {
+   "series": "KXLOWCC",
+   "kind": "low",
+   "title": "Lowe's Credit Card Spend",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.carbonarc.co/prisms?prism=b753816e-6aaf-425e-acbc-3eea9df2b3fe&entity=Lowe's+Companies"
+   ],
+   "frequency": "one_off",
+   "skip": true
+  },
+  {
+   "series": "KXLOWTEBBR",
+   "kind": "low",
+   "title": "Daily low temp Brussels",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXLOWCRKSI",
+   "kind": "low",
+   "title": "Seoul daily low temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "skip": true
+  },
+  {
+   "series": "KXHIGHCEBBR",
+   "kind": "high",
+   "title": "Brussels daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "skip": true
+  },
+  {
+   "series": "KXLOWTMIN",
+   "kind": "low",
+   "title": "Low temperature Minneapolis",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at Minneapolis (CLIMSP) for Dec 15, 2026, is less than 5° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTMIN-26DEC15-T5",
+    "close": "2026-12-16T05:59:00Z"
+   }
+  },
+  {
+   "series": "KXLOWCEGLL",
+   "kind": "low",
+   "title": "London daily low temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "skip": true
+  },
+  {
+   "series": "KXHIGHTRKSI",
+   "kind": "high",
+   "title": "Daily high temp Seoul",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": null,
+   "lastMarket": null
+  },
+  {
+   "series": "KXLOWTLAX",
+   "kind": "low",
+   "title": "Lowest Temperature in LA",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the minimum temperature recorded at Los Angeles (CLILAX) for Dec 15, 2026, is greater than 53° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXLOWTLAX-26DEC15-T53",
+    "close": "2026-12-16T07:59:00Z"
+   }
+  },
+  {
+   "series": "KXHIGHTLV",
+   "kind": "high",
+   "title": "Las Vegas Max Daily Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at Las Vegas (CLILAS) for Dec 15, 2026, is greater than 64° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTLV-26DEC15-T64",
+    "close": "2026-12-16T07:59:00Z"
+   }
+  },
+  {
+   "series": "HIGHUS",
+   "kind": "high",
+   "title": "High temp in United States",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=nathilo&version=0&fmt=reg"
+   ],
+   "frequency": "daily",
+   "skip": true
+  },
+  {
+   "series": "KXHIGHTSDF",
+   "kind": "high",
+   "title": "HIGHEST Temperature Louisville",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at Louisville (CLISDF) for Dec 15, 2026, is greater than 46° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTSDF-26DEC15-T46",
+    "close": "2026-12-16T04:59:00Z"
+   }
+  },
+  {
+   "series": "KXHIGHTSAN",
+   "kind": "high",
+   "title": "High Temperature San Diego",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily",
+   "rules": "If the maximum temperature recorded at San Diego (CLISAN) for Dec 15, 2026, is greater than 79° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "lastMarket": {
+    "ticker": "KXHIGHTSAN-26DEC15-T79",
+    "close": "2026-12-16T07:59:00Z"
+   }
   }
  ]
 }

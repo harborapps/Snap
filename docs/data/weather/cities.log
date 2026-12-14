@@ -1,145 +1,108 @@
 144 temperature series; 7 with a known station and time zone
-KXHIGHTZSPD high null null daily Daily high temp Shanghai
-KXHIGHTOKC high null null daily Oklahoma City Maximum High Temperature
-KXLOWTDEN low null null daily Lowest temperature in Denver
-KXHIGHCEHAM high null null daily Amsterdam daily high temperature (°C)
-KXLOWTEGLL low null null daily Daily low temp London
-KXLOWTMMMX low null null daily Daily low temp Mexico City
-KXHIGHPHIL high null null daily Highest temperature in Philadelphia
-KXHIGHMOVKH high null null custom Highest margin of victory for Harris
-KXLOWNY low null null daily Lowest Temperature in NYC
-KXLOWTPHX low null null daily Low Temperature Phoenix
-KXHIGHCRKSI high null null daily Seoul daily high temperature (°C)
-KXHIGHTVABB high null null daily Daily high temp Mumbai
-KXHIGHNY0 high null null daily NYC high temperature
-KXHIGHTMIN high null null daily Minneapolis Daily High Temperature
-KXHIGHTRJTT high null null daily Daily high temp Tokyo
-KXLOWTTTN low null null daily Trenton Daily low temp 
-KXHIGHTATL high null null daily Atlanta Max Temperature
-KXHIGHTRKSI high null null daily Daily high temp Seoul
-HIGHNY0 high null null daily NYC high temperature
-KXHIGHCEBBR high null null daily Brussels daily high temperature (°C)
-KXHIGHTMMMX high null null daily Daily high temp Mexico City
-KXLOWTLSSG low null null daily Daily low temp Geneva
-KXHIGHCSBGR high null null daily São Paulo daily high temperature (°C)
-KXHIGHTEDDF high null null daily Daily high temp Frankfurt
-KXLOWTATL low null null daily Low Temperature Atlanta
-KXLOWTRJTT low null null daily Daily low temp Tokyo
-KXLOWNYC low null null daily Lowest temperature in New York
-KXLOWTLSGG low null null daily Daily low temperature Geneva
-KXLOWCLSGG low null null daily Geneva daily low temperature (°C)
-KXLOWTSEA low null null daily Low Temperature Seattle
-KXLOWCVHHH low null null daily Hong Kong daily low temperature (°C)
-KXHIGHCEDDB high null null daily Berlin daily high temperature (°C)
-KXLOWTSDF low null null daily Lowest Temperature SDF
-KXLOWMIA low null null daily Lowest temperature in Miami
-KXHIGHTPHX high null null daily Phoenix High Temperature Daily
-KXHIGHTTTN high null null daily Trenton, NJ Daily Max Temp
-KXHIGHINFLATION high null null one_off Highest Inflation
-KXLOWLAX low null null daily Lowest temperature in Los Angeles
-KXHIGHTHOU high null null daily Daily High Temperature Houston
-KXLOWCHI low null null daily Lowest temperature in Chicago
-KXHIGHTSDF high null null daily HIGHEST Temperature Louisville
-HIGHNY high NYC 5 daily Highest temperature in NYC
-KXLOWTLTFM low null null daily Daily low temp Istanbul
-KXLOWCSBGR low null null daily São Paulo daily low temperature (°C)
-KXHIGHCRJTT high null null daily Tokyo daily high temperature (°C)
-KXLOWTLV low null null daily Las Vegas Daily Low Temperature
-KXHIGHTEWR high null null daily Newark, NJ (EWR) Daily Max Temp
-KXHIGHCMMMX high null null daily Mexico City daily high temperature (°C)
-KXHIGHTLTFM high null null daily Daily high temp Istanbul
-KXHIGHTSAN high null null daily High Temperature San Diego
-KXHIGHUS high null null daily High temp in United States
-KXHIGHTZBAA high null null daily Beijing Daily High Temperature
-KXHIGHAUS high null null daily Highest temperature in Austin
-KXLOWA low null null one_off Lowe's Annual KPI
-KXHIGHTLV high null null daily Las Vegas Max Daily Temperature
-KXHIGHTNOLA high null null daily New Orleans Max temp Daily
-KXLOWTEBBR low null null daily Daily low temp Brussels
-KXHIGHTLFPG high null null daily Daily high temp Paris
-KXHIGHTLSGG high null null daily Daily high temp Geneva
-KXLOWTKSAN low null null daily Low Temperature San Diego
-KXLOWTRKSI low null null daily Daily low temp Seoul
-HIGHCHI high MDW 6 daily Highest temperature in Chicago
-KXLOW low null null one_off Lowes KPI
-KXHIGHDEN high null null daily Highest temperature in Denver
-KXHIGHTDC high null null daily Washington DC Daily Max Temp
-KXHIGHTDAL high null null daily Dallas Maximum Temperature
-KXLOWTBOS low null null daily Low Temperature Boston
-KXHIGHCVHHH high null null daily Hong Kong daily high temperature (°C)
-KXHIGHLAX high null null daily Highest temperature in Los Angeles
-KXHIGHTWSSS high null null daily Daily high temp Singapore
-KXHIGHTCYYZ high null null daily Daily high temp Toronto
-KXLOWTEHAM low null null daily Amsterdam Daily Low Temperature
-LOWESTRATE low null null annual Fed funds lowest rate
-KXLOWDEN low null null daily Lowest temperature in Denver
-KXHIGHTVHHH high null null daily Daily high temp Hong Kong
-KXLOWTVABB low null null daily Daily low temp Mumbai
-KXLOWTPHIL low null null daily Lowest temperature in Philadelphia
-HIGHMIA high MIA 5 daily Highest temperature in Miami
-KXLOWTYSSY low null null daily Daily low temp Sydney
-KXLOWTLFPG low null null daily Daily low temp Paris 
-KXLOWCLTFM low null null daily Istanbul daily low temperature (°C)
-KXLOWTSAN low null null daily Low Temperature San Diego
-KXLOWCRKSI low null null daily Seoul daily low temperature (°C)
-KXLOWCEHAM low null null daily Amsterdam daily low temperature (°C)
-KXHIGHMIA high null null daily Highest temperature in Miami
-KXHIGHTBOS high null null daily Boston Maximum Daily Temperature
-KXHIGHTEGLL high null null daily Daily high temp London 
-KXHIGHTEHAM high null null daily Amsterdam Daily High Temperature
-KXLOWCC low null null one_off Lowe's Credit Card Spend
-KXLOWTLAX low null null daily Lowest Temperature in LA
-KXLOWCRJTT low null null daily Tokyo daily low temperature (°C)
-KXLOWTZBAA low null null daily Beijing Daily Low Temperature
-KXLOWCEGLL low null null daily London daily low temperature (°C)
-KXLOWTSFO low null null daily Lowest Temperature San Francisco
-KXLOWTMIA low null null daily Lowest temperature in Miami
-KXLOWTZSPD low null null daily Daily low temp Shanghai
-KXLOWTEDDF low null null daily Daily low temp Frankfurt
-KXLOWTDAL low null null daily Lowest temperature Dallas
-KXLOWTNOLA low null null daily NOLA Low Temperature
-KXHIGHTEBBR high null null daily Daily high temp Brussels
-KXLOWTSBGR low null null daily Daily low temp Sao Paulo 
-KXLOWCEDDB low null null daily Berlin daily low temperature (°C)
-KXHIGHTKSAN high null null daily Daily High Temperature San Diego
-KXHIGHNYD high null null hourly Hourly Directional NYC Temperature
-KXLOWCMMMX low null null daily Mexico City daily low temperature (°C)
-KXHIGHTYSSY high null null daily Daily high temp Sydney
-KXHIGHCLTFM high null null daily Istanbul daily high temperature (°C)
-KXHIGHMOVDJT high null null custom Highest margin of victory. forTrump
-KXHIGHTSEA high null null daily Seattle Maximum Temperature Daily
-KXHIGHTEMPDEN high DEN 7 custom High temperature denver
-KXHIGHOU high HOU 6 daily Highest temperature in Houston
-KXHIGHCEGLL high null null daily London daily high temperature (°C)
-KXLOWTNYC low null null daily Lowest temperature in NYC
-KXHIGHTOMDB high null null daily Daily high temp Dubai
-KXLOWTEDDB low null null daily Daily Low Temp Berlin 
-KXLOWTMIN low null null daily Low temperature Minneapolis
-HIGHUS high null null daily High temp in United States
-KXHIGHTSATX high null null daily San Antonio Daily Maximum Temperature
-KXLOWCEBBR low null null daily Brussels daily low temperature (°C)
-KXLOWTCYYZ low null null daily Daily low temp Toronto
-HIGHAUS high AUS 6 daily Highest temperature in Austin
-KXHIGHTSFO high null null daily San Francisco High Temperature Daily
-KXHIGHHOU high HOU 6 daily Highest temperature in Houston
-KXLOWESTRATE low null null annual Fed funds lowest rate
-KXHIGHCLSGG high null null daily Geneva daily high temperature (°C)
-KXHIGHCHI high null null daily Highest temperature in Chicago
-KXHIGHTSBGR high null null daily Daly high temp Sao Paulo
-KXHIGHTEDDB high null null daily Daily high temp Berlin
-KXLOWTDC low null null daily Lowest Temperature DC 
-KXLOWTVHHH low null null daily Daily low temp Hong Kong
-KXLOWTEWR low null null daily Newark, NJ (EWR) Daily Low Temp
-KXLOWTWSSS low null null daily Daily low temp Singapore
-KXLOWTAUS low null null daily Lowest temperature in Austin
-KXLOWTOMDB low null null daily Daily low temp Dubai
-KXLOWTHOU low null null daily Low Temperature Houston
-KXLOWTCHI low null null daily Lowest Temperature Chicago
-KXLOWPHIL low null null daily Lowest temperature in Philadelphia
-KXLOWAUS low null null daily Lowest temperature in Austin
-KXHIGHNY high null null daily Highest temperature in NYC
-KXLOWTSATX low null null daily Lowest Temperature SATX
-KXLOWERSAXONY low null null one_off Lower Saxony state election winner
-KXLOWTPERIOD low null null custom Lowest temperature over a period
-KXLOWTOKC low null null daily Low Temperature Oklahoma City
-KXLOWFT low null null one_off Lowe's Foot Traffic
+KXLOWTZBAA | low |  |  | Beijing Daily Low Temperature |  | https://weather.com/kalshi | 
+KXLOWTCYYZ | low |  |  | Daily low temp Toronto |  | https://weather.com/kalshi | 
+KXLOWNYC | low |  |  | Lowest temperature in New York |  | https://www.weather.gov/srh/nwsoffices | 
+KXLOWTSDF | low |  |  | Lowest Temperature SDF | 2026-12-16T04:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at Louisville (CLISDF) for Dec 15, 2026, is greater than 33° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWTEDDB | low |  |  | Daily Low Temp Berlin  |  | https://weather.com/kalshi | 
+KXLOWTCHI | low |  |  | Lowest Temperature Chicago | 2026-12-16T05:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at Chicago (CLIMDW) for Dec 15, 2026, is greater than 24° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWTAUS | low |  |  | Lowest temperature in Austin | 2026-12-16T05:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at Austin (CLIAUS) for Dec 15, 2026, is greater than 33° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWTEWR | low |  |  | Newark, NJ (EWR) Daily Low Temp | 2026-12-16T04:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at Newark (CLIEWR) for Dec 15, 2026, is greater than 57° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXHIGHTVHHH | high |  |  | Daily high temp Hong Kong | 2026-08-20T16:00:00Z | https://weather.com/kalshi | If the maximum temperature recorded at VHHH in Hong Kong for Aug 19, 2026 is at least 33° Degrees Celsius according to The Weather Company, then the market resolves to Yes.
+KXLOWTPHIL | low |  |  | Lowest temperature in Philadelphia | 2026-12-16T04:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at Philadelphia (CLIPHL) for Dec 15, 2026, is greater than 54° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWTEDDF | low |  |  | Daily low temp Frankfurt |  | https://weather.com/kalshi | 
+KXLOWTOKC | low |  |  | Low Temperature Oklahoma City | 2026-12-16T05:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at Oklahoma City (CLIOKC) for Dec 15, 2026, is greater than 27° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWTMIA | low |  |  | Lowest temperature in Miami | 2026-12-16T04:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at Miami (CLIMIA) for Dec 15, 2026, is greater than 72° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXHIGHOU | high | HOU | 6 | Highest temperature in Houston |  | https://forecast.weather.gov/product.php?site=HGX&product=CLI&issuedby=HOU | 
+KXHIGHPHIL | high |  |  | Highest temperature in Philadelphia | 2026-12-16T04:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at Philadelphia (CLIPHL) for Dec 15, 2026, is greater than 71° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXHIGHHOU | high | HOU | 6 | Highest temperature in Houston |  | https://forecast.weather.gov/product.php?site=HGX&product=CLI&issuedby=HOU | 
+KXLOWTDEN | low |  |  | Lowest temperature in Denver | 2026-12-16T06:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at Denver (CLIDEN) for Dec 15, 2026, is greater than 25° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXHIGHTOMDB | high |  |  | Daily high temp Dubai |  | https://weather.com/kalshi | 
+KXLOWTYSSY | low |  |  | Daily low temp Sydney |  | https://weather.com/kalshi | 
+KXHIGHTLSGG | high |  |  | Daily high temp Geneva |  | https://weather.com/kalshi | 
+KXLOWTBOS | low |  |  | Low Temperature Boston | 2026-12-16T04:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at Boston (CLIBOS) for Dec 15, 2026, is greater than 63° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWTOMDB | low |  |  | Daily low temp Dubai |  | https://weather.com/kalshi | 
+KXLOWTSBGR | low |  |  | Daily low temp Sao Paulo  |  | https://weather.com/kalshi | 
+KXLOWPHIL | low |  |  | Lowest temperature in Philadelphia |  | https://www.weather.gov/srh/nwsoffices | 
+KXHIGHTATL | high |  |  | Atlanta Max Temperature | 2026-12-16T04:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at Atlanta (CLIATL) for Dec 15, 2026, is greater than 65° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXHIGHNY | high |  |  | Highest temperature in NYC | 2026-12-16T04:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at New York City (CLINYC) for Dec 15, 2026, is greater than 71° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWTPHX | low |  |  | Low Temperature Phoenix | 2026-12-16T06:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at Phoenix (CLIPHX) for Dec 15, 2026, is greater than 43° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWAUS | low |  |  | Lowest temperature in Austin |  | https://www.weather.gov/srh/nwsoffices | 
+KXLOWTTTN | low |  |  | Trenton Daily low temp  | 2026-12-16T04:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at Trenton (CLITTN) for Dec 15, 2026, is greater than 53° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWTMMMX | low |  |  | Daily low temp Mexico City |  | https://weather.com/kalshi | 
+KXLOWMIA | low |  |  | Lowest temperature in Miami |  | https://www.weather.gov/srh/nwsoffices | 
+KXHIGHTZSPD | high |  |  | Daily high temp Shanghai | 2026-08-20T16:00:00Z | https://weather.com/kalshi | If the maximum temperature recorded at ZSPD in Shanghai for Aug 19, 2026 is at least 33° Degrees Celsius according to The Weather Company, then the market resolves to Yes.
+KXHIGHMIA | high |  |  | Highest temperature in Miami | 2026-12-16T04:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at Miami (CLIMIA) for Dec 15, 2026, is greater than 86° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWTSAN | low |  |  | Low Temperature San Diego | 2026-12-16T07:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at San Diego (CLISAN) for Dec 15, 2026, is greater than 53° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXHIGHCHI | high |  |  | Highest temperature in Chicago | 2026-12-16T05:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at Chicago (CLIMDW) for Dec 15, 2026, is greater than 38° fahrenheit according to The Weather Company, then the market resolves to Yes.
+HIGHMIA | high | MIA | 5 | Highest temperature in Miami |  | https://forecast.weather.gov/product.php?site=MFL&product=CLI&issuedby=MIA | 
+KXHIGHTLFPG | high |  |  | Daily high temp Paris | 2026-08-20T22:00:00Z | https://weather.com/kalshi | If the maximum temperature recorded at LFPG in Paris for Aug 20, 2026 is at least 27° Degrees Celsius according to The Weather Company, then the market resolves to Yes.
+KXHIGHTLTFM | high |  |  | Daily high temp Istanbul |  | https://weather.com/kalshi | 
+KXLOWTZSPD | low |  |  | Daily low temp Shanghai |  | https://weather.com/kalshi | 
+KXHIGHTDC | high |  |  | Washington DC Daily Max Temp | 2026-12-16T04:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at Washington DC (CLIDCA) for Dec 15, 2026, is greater than 71° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWTEGLL | low |  |  | Daily low temp London |  | https://weather.com/kalshi | 
+KXHIGHTPHX | high |  |  | Phoenix High Temperature Daily | 2026-12-16T06:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at Phoenix (CLIPHX) for Dec 15, 2026, is greater than 72° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWTLSSG | low |  |  | Daily low temp Geneva |  | https://www.weather.gov https://kalshi.com | 
+KXLOWTNYC | low |  |  | Lowest temperature in NYC | 2026-12-16T04:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at New York City (CLINYC) for Dec 15, 2026, is greater than 57° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXHIGHTBOS | high |  |  | Boston Maximum Daily Temperature | 2026-12-16T04:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at Boston (CLIBOS) for Dec 15, 2026, is greater than 71° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWTLV | low |  |  | Las Vegas Daily Low Temperature | 2026-12-16T07:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at Las Vegas (CLILAS) for Dec 15, 2026, is greater than 42° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXHIGHTEDDB | high |  |  | Daily high temp Berlin |  | https://weather.com/kalshi | 
+KXLOWTSEA | low |  |  | Low Temperature Seattle | 2026-12-16T07:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at Seattle (CLISEA) for Dec 15, 2026, is greater than 42° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXHIGHDEN | high |  |  | Highest temperature in Denver | 2026-12-16T06:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at Denver (CLIDEN) for Dec 15, 2026, is greater than 55° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWTLTFM | low |  |  | Daily low temp Istanbul |  | https://weather.com/kalshi | 
+KXLOWTLSGG | low |  |  | Daily low temperature Geneva |  | https://weather.com/kalshi | 
+KXHIGHTSFO | high |  |  | San Francisco High Temperature Daily | 2026-12-16T07:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at San Francisco (CLISFO) for Dec 15, 2026, is greater than 64° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWTHOU | low |  |  | Low Temperature Houston | 2026-12-16T05:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at Houston (CLIHOU) for Dec 15, 2026, is greater than 36° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWCHI | low |  |  | Lowest temperature in Chicago |  | https://www.weather.gov/srh/nwsoffices | 
+KXHIGHTOKC | high |  |  | Oklahoma City Maximum High Temperature | 2026-12-16T05:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at Oklahoma City (CLIOKC) for Dec 15, 2026, is greater than 56° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXHIGHTEGLL | high |  |  | Daily high temp London  | 2026-08-19T23:00:00Z | https://weather.com/kalshi | If the maximum temperature recorded at EGLL in London for Aug 19, 2026 is at least 26° Degrees Celsius according to The Weather Company, then the market resolves to Yes.
+KXHIGHLAX | high |  |  | Highest temperature in Los Angeles | 2026-12-16T07:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at Los Angeles (CLILAX) for Dec 15, 2026, is greater than 79° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWLAX | low |  |  | Lowest temperature in Los Angeles |  | https://www.weather.gov/srh/nwsoffices | 
+KXHIGHTSBGR | high |  |  | Daly high temp Sao Paulo |  | https://weather.com/kalshi | 
+KXLOWTATL | low |  |  | Low Temperature Atlanta | 2026-12-16T04:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at Atlanta (CLIATL) for Dec 15, 2026, is greater than 40° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXHIGHTWSSS | high |  |  | Daily high temp Singapore |  | https://weather.com/kalshi | 
+KXHIGHTMIN | high |  |  | Minneapolis Daily High Temperature | 2026-12-16T05:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at Minneapolis (CLIMSP) for Dec 15, 2026, is greater than 28° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXHIGHTSATX | high |  |  | San Antonio Daily Maximum Temperature | 2026-12-16T05:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at San Antonio (CLISAT) for Dec 15, 2026, is greater than 64° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXHIGHTSEA | high |  |  | Seattle Maximum Temperature Daily | 2026-12-16T07:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at Seattle (CLISEA) for Dec 15, 2026, is greater than 54° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWNY | low |  |  | Lowest Temperature in NYC |  | https://weather.com/kalshi | 
+HIGHCHI | high | MDW | 6 | Highest temperature in Chicago |  | https://forecast.weather.gov/product.php?site=LOT&product=CLI&issuedby=MDW | 
+KXLOWTVHHH | low |  |  | Daily low temp Hong Kong |  | https://weather.com/kalshi | 
+KXLOWTNOLA | low |  |  | NOLA Low Temperature | 2026-12-16T05:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at New Orleans (CLIMSY) for Dec 15, 2026, is greater than 41° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWDEN | low |  |  | Lowest temperature in Denver |  | https://www.weather.gov/srh/nwsoffices | 
+KXHIGHTNOLA | high |  |  | New Orleans Max temp Daily | 2026-12-16T05:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at New Orleans (CLIMSY) for Dec 15, 2026, is greater than 57° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXHIGHTEHAM | high |  |  | Amsterdam Daily High Temperature | 2026-08-20T22:00:00Z | https://weather.com/kalshi | If the maximum temperature recorded at EHAM in Amsterdam for Aug 20, 2026 is at least 22° Degrees Celsius according to The Weather Company, then the market resolves to Yes.
+KXLOWTRKSI | low |  |  | Daily low temp Seoul |  | https://weather.com/kalshi | 
+KXLOWTEHAM | low |  |  | Amsterdam Daily Low Temperature |  | https://weather.com/kalshi | 
+KXHIGHTVABB | high |  |  | Daily high temp Mumbai |  | https://weather.com/kalshi | 
+KXHIGHTKSAN | high |  |  | Daily High Temperature San Diego |  | https://weather.com/kalshi | 
+KXHIGHTRJTT | high |  |  | Daily high temp Tokyo |  | https://weather.com/kalshi | 
+HIGHNY | high | NYC | 5 | Highest temperature in NYC |  | https://forecast.weather.gov/product.php?site=OKX&product=CLI&issuedby=NYC | 
+KXLOWTDAL | low |  |  | Lowest temperature Dallas | 2026-12-16T05:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at Dallas (CLIDFW) for Dec 15, 2026, is greater than 34° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXHIGHTCYYZ | high |  |  | Daily high temp Toronto |  | https://weather.com/kalshi | 
+KXHIGHTDAL | high |  |  | Dallas Maximum Temperature | 2026-12-16T05:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at Dallas (CLIDFW) for Dec 15, 2026, is greater than 61° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWTWSSS | low |  |  | Daily low temp Singapore |  | https://weather.com/kalshi | 
+KXHIGHTMMMX | high |  |  | Daily high temp Mexico City |  | https://weather.com/kalshi | 
+HIGHNY0 | high |  |  | NYC high temperature |  | https://www.weather.gov | 
+KXHIGHTZBAA | high |  |  | Beijing Daily High Temperature |  | https://weather.com/kalshi | 
+KXHIGHTTTN | high |  |  | Trenton, NJ Daily Max Temp | 2026-12-16T04:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at Trenton (CLITTN) for Dec 15, 2026, is greater than 71° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWTSFO | low |  |  | Lowest Temperature San Francisco | 2026-12-16T07:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at San Francisco (CLISFO) for Dec 15, 2026, is greater than 50° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXHIGHAUS | high |  |  | Highest temperature in Austin | 2026-12-16T05:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at Austin (CLIAUS) for Dec 15, 2026, is greater than 63° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWTLFPG | low |  |  | Daily low temp Paris  |  | https://weather.com/kalshi | 
+KXHIGHTEWR | high |  |  | Newark, NJ (EWR) Daily Max Temp | 2026-12-16T04:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at Newark (CLIEWR) for Dec 15, 2026, is greater than 72° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWTKSAN | low |  |  | Low Temperature San Diego |  | https://weather.com/kalshi | 
+KXHIGHNY0 | high |  |  | NYC high temperature |  | https://www.weather.gov | 
+KXHIGHTYSSY | high |  |  | Daily high temp Sydney |  | https://weather.com/kalshi | 
+KXHIGHTEBBR | high |  |  | Daily high temp Brussels |  | https://weather.com/kalshi | 
+HIGHAUS | high | AUS | 6 | Highest temperature in Austin |  | https://forecast.weather.gov/product.php?site=EWX&product=CLI&issuedby=AUS | 
+KXHIGHTEDDF | high |  |  | Daily high temp Frankfurt |  | https://weather.com/kalshi | 
+KXHIGHTHOU | high |  |  | Daily High Temperature Houston | 2026-12-16T05:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at Houston (CLIHOU) for Dec 15, 2026, is greater than 60° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWTVABB | low |  |  | Daily low temp Mumbai |  | https://weather.com/kalshi | 
+KXLOWTRJTT | low |  |  | Daily low temp Tokyo |  | https://weather.com/kalshi | 
+KXLOWTDC | low |  |  | Lowest Temperature DC  | 2026-12-16T04:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at Washington DC (CLIDCA) for Dec 15, 2026, is greater than 49° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWTSATX | low |  |  | Lowest Temperature SATX | 2026-12-16T05:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at San Antonio (CLISAT) for Dec 15, 2026, is greater than 33° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXLOWTEBBR | low |  |  | Daily low temp Brussels |  | https://weather.com/kalshi | 
+KXLOWTMIN | low |  |  | Low temperature Minneapolis | 2026-12-16T05:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at Minneapolis (CLIMSP) for Dec 15, 2026, is less than 5° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXHIGHTRKSI | high |  |  | Daily high temp Seoul |  | https://weather.com/kalshi | 
+KXLOWTLAX | low |  |  | Lowest Temperature in LA | 2026-12-16T07:59:00Z | https://weather.com/kalshi | If the minimum temperature recorded at Los Angeles (CLILAX) for Dec 15, 2026, is greater than 53° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXHIGHTLV | high |  |  | Las Vegas Max Daily Temperature | 2026-12-16T07:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at Las Vegas (CLILAS) for Dec 15, 2026, is greater than 64° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXHIGHTSDF | high |  |  | HIGHEST Temperature Louisville | 2026-12-16T04:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at Louisville (CLISDF) for Dec 15, 2026, is greater than 46° fahrenheit according to The Weather Company, then the market resolves to Yes.
+KXHIGHTSAN | high |  |  | High Temperature San Diego | 2026-12-16T07:59:00Z | https://weather.com/kalshi | If the maximum temperature recorded at San Diego (CLISAN) for Dec 15, 2026, is greater than 79° fahrenheit according to The Weather Company, then the market resolves to Yes.
