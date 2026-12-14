@@ -1,0 +1,1736 @@
+{
+ "built": 1797253764957,
+ "cities": [
+  {
+   "series": "KXHIGHTZSPD",
+   "kind": "high",
+   "title": "Daily high temp Shanghai",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTOKC",
+   "kind": "high",
+   "title": "Oklahoma City Maximum High Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTDEN",
+   "kind": "low",
+   "title": "Lowest temperature in Denver",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHCEHAM",
+   "kind": "high",
+   "title": "Amsterdam daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTEGLL",
+   "kind": "low",
+   "title": "Daily low temp London",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTMMMX",
+   "kind": "low",
+   "title": "Daily low temp Mexico City",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHPHIL",
+   "kind": "high",
+   "title": "Highest temperature in Philadelphia",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHMOVKH",
+   "kind": "high",
+   "title": "Highest margin of victory for Harris",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.congress.gov/"
+   ],
+   "frequency": "custom"
+  },
+  {
+   "series": "KXLOWNY",
+   "kind": "low",
+   "title": "Lowest Temperature in NYC",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTPHX",
+   "kind": "low",
+   "title": "Low Temperature Phoenix",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHCRKSI",
+   "kind": "high",
+   "title": "Seoul daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTVABB",
+   "kind": "high",
+   "title": "Daily high temp Mumbai",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHNY0",
+   "kind": "high",
+   "title": "NYC high temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.weather.gov"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTMIN",
+   "kind": "high",
+   "title": "Minneapolis Daily High Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTRJTT",
+   "kind": "high",
+   "title": "Daily high temp Tokyo",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTTTN",
+   "kind": "low",
+   "title": "Trenton Daily low temp ",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTATL",
+   "kind": "high",
+   "title": "Atlanta Max Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTRKSI",
+   "kind": "high",
+   "title": "Daily high temp Seoul",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "HIGHNY0",
+   "kind": "high",
+   "title": "NYC high temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.weather.gov"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHCEBBR",
+   "kind": "high",
+   "title": "Brussels daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTMMMX",
+   "kind": "high",
+   "title": "Daily high temp Mexico City",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTLSSG",
+   "kind": "low",
+   "title": "Daily low temp Geneva",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.weather.gov",
+    "https://kalshi.com"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHCSBGR",
+   "kind": "high",
+   "title": "São Paulo daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTEDDF",
+   "kind": "high",
+   "title": "Daily high temp Frankfurt",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTATL",
+   "kind": "low",
+   "title": "Low Temperature Atlanta",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTRJTT",
+   "kind": "low",
+   "title": "Daily low temp Tokyo",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWNYC",
+   "kind": "low",
+   "title": "Lowest temperature in New York",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.weather.gov/srh/nwsoffices"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTLSGG",
+   "kind": "low",
+   "title": "Daily low temperature Geneva",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWCLSGG",
+   "kind": "low",
+   "title": "Geneva daily low temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTSEA",
+   "kind": "low",
+   "title": "Low Temperature Seattle",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWCVHHH",
+   "kind": "low",
+   "title": "Hong Kong daily low temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHCEDDB",
+   "kind": "high",
+   "title": "Berlin daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTSDF",
+   "kind": "low",
+   "title": "Lowest Temperature SDF",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWMIA",
+   "kind": "low",
+   "title": "Lowest temperature in Miami",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.weather.gov/srh/nwsoffices"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTPHX",
+   "kind": "high",
+   "title": "Phoenix High Temperature Daily",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTTTN",
+   "kind": "high",
+   "title": "Trenton, NJ Daily Max Temp",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHINFLATION",
+   "kind": "high",
+   "title": "Highest Inflation",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.bls.gov/news.release/empsit.nr0.htm",
+    "https://www.bls.gov/news.release/cpi.nr0.htm"
+   ],
+   "frequency": "one_off"
+  },
+  {
+   "series": "KXLOWLAX",
+   "kind": "low",
+   "title": "Lowest temperature in Los Angeles",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.weather.gov/srh/nwsoffices"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTHOU",
+   "kind": "high",
+   "title": "Daily High Temperature Houston",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWCHI",
+   "kind": "low",
+   "title": "Lowest temperature in Chicago",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.weather.gov/srh/nwsoffices"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTSDF",
+   "kind": "high",
+   "title": "HIGHEST Temperature Louisville",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "HIGHNY",
+   "kind": "high",
+   "title": "Highest temperature in NYC",
+   "cli": "NYC",
+   "asos": "NYC",
+   "offset": 5,
+   "sources": [
+    "https://forecast.weather.gov/product.php?site=OKX&product=CLI&issuedby=NYC"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTLTFM",
+   "kind": "low",
+   "title": "Daily low temp Istanbul",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWCSBGR",
+   "kind": "low",
+   "title": "São Paulo daily low temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHCRJTT",
+   "kind": "high",
+   "title": "Tokyo daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTLV",
+   "kind": "low",
+   "title": "Las Vegas Daily Low Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTEWR",
+   "kind": "high",
+   "title": "Newark, NJ (EWR) Daily Max Temp",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHCMMMX",
+   "kind": "high",
+   "title": "Mexico City daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTLTFM",
+   "kind": "high",
+   "title": "Daily high temp Istanbul",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTSAN",
+   "kind": "high",
+   "title": "High Temperature San Diego",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHUS",
+   "kind": "high",
+   "title": "High temp in United States",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=nathilo&version=0&fmt=reg"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTZBAA",
+   "kind": "high",
+   "title": "Beijing Daily High Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHAUS",
+   "kind": "high",
+   "title": "Highest temperature in Austin",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWA",
+   "kind": "low",
+   "title": "Lowe's Annual KPI",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://fiscal.ai"
+   ],
+   "frequency": "one_off"
+  },
+  {
+   "series": "KXHIGHTLV",
+   "kind": "high",
+   "title": "Las Vegas Max Daily Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTNOLA",
+   "kind": "high",
+   "title": "New Orleans Max temp Daily",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTEBBR",
+   "kind": "low",
+   "title": "Daily low temp Brussels",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTLFPG",
+   "kind": "high",
+   "title": "Daily high temp Paris",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTLSGG",
+   "kind": "high",
+   "title": "Daily high temp Geneva",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTKSAN",
+   "kind": "low",
+   "title": "Low Temperature San Diego",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTRKSI",
+   "kind": "low",
+   "title": "Daily low temp Seoul",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "HIGHCHI",
+   "kind": "high",
+   "title": "Highest temperature in Chicago",
+   "cli": "MDW",
+   "asos": "MDW",
+   "offset": 6,
+   "sources": [
+    "https://forecast.weather.gov/product.php?site=LOT&product=CLI&issuedby=MDW"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOW",
+   "kind": "low",
+   "title": "Lowes KPI",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://fiscal.ai"
+   ],
+   "frequency": "one_off"
+  },
+  {
+   "series": "KXHIGHDEN",
+   "kind": "high",
+   "title": "Highest temperature in Denver",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTDC",
+   "kind": "high",
+   "title": "Washington DC Daily Max Temp",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTDAL",
+   "kind": "high",
+   "title": "Dallas Maximum Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTBOS",
+   "kind": "low",
+   "title": "Low Temperature Boston",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHCVHHH",
+   "kind": "high",
+   "title": "Hong Kong daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHLAX",
+   "kind": "high",
+   "title": "Highest temperature in Los Angeles",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTWSSS",
+   "kind": "high",
+   "title": "Daily high temp Singapore",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTCYYZ",
+   "kind": "high",
+   "title": "Daily high temp Toronto",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTEHAM",
+   "kind": "low",
+   "title": "Amsterdam Daily Low Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "LOWESTRATE",
+   "kind": "low",
+   "title": "Fed funds lowest rate",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+   ],
+   "frequency": "annual"
+  },
+  {
+   "series": "KXLOWDEN",
+   "kind": "low",
+   "title": "Lowest temperature in Denver",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.weather.gov/srh/nwsoffices"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTVHHH",
+   "kind": "high",
+   "title": "Daily high temp Hong Kong",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTVABB",
+   "kind": "low",
+   "title": "Daily low temp Mumbai",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTPHIL",
+   "kind": "low",
+   "title": "Lowest temperature in Philadelphia",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "HIGHMIA",
+   "kind": "high",
+   "title": "Highest temperature in Miami",
+   "cli": "MIA",
+   "asos": "MIA",
+   "offset": 5,
+   "sources": [
+    "https://forecast.weather.gov/product.php?site=MFL&product=CLI&issuedby=MIA"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTYSSY",
+   "kind": "low",
+   "title": "Daily low temp Sydney",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTLFPG",
+   "kind": "low",
+   "title": "Daily low temp Paris ",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWCLTFM",
+   "kind": "low",
+   "title": "Istanbul daily low temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTSAN",
+   "kind": "low",
+   "title": "Low Temperature San Diego",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWCRKSI",
+   "kind": "low",
+   "title": "Seoul daily low temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWCEHAM",
+   "kind": "low",
+   "title": "Amsterdam daily low temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHMIA",
+   "kind": "high",
+   "title": "Highest temperature in Miami",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTBOS",
+   "kind": "high",
+   "title": "Boston Maximum Daily Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTEGLL",
+   "kind": "high",
+   "title": "Daily high temp London ",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTEHAM",
+   "kind": "high",
+   "title": "Amsterdam Daily High Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWCC",
+   "kind": "low",
+   "title": "Lowe's Credit Card Spend",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.carbonarc.co/prisms?prism=b753816e-6aaf-425e-acbc-3eea9df2b3fe&entity=Lowe's+Companies"
+   ],
+   "frequency": "one_off"
+  },
+  {
+   "series": "KXLOWTLAX",
+   "kind": "low",
+   "title": "Lowest Temperature in LA",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWCRJTT",
+   "kind": "low",
+   "title": "Tokyo daily low temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTZBAA",
+   "kind": "low",
+   "title": "Beijing Daily Low Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWCEGLL",
+   "kind": "low",
+   "title": "London daily low temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTSFO",
+   "kind": "low",
+   "title": "Lowest Temperature San Francisco",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTMIA",
+   "kind": "low",
+   "title": "Lowest temperature in Miami",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTZSPD",
+   "kind": "low",
+   "title": "Daily low temp Shanghai",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTEDDF",
+   "kind": "low",
+   "title": "Daily low temp Frankfurt",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTDAL",
+   "kind": "low",
+   "title": "Lowest temperature Dallas",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTNOLA",
+   "kind": "low",
+   "title": "NOLA Low Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTEBBR",
+   "kind": "high",
+   "title": "Daily high temp Brussels",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTSBGR",
+   "kind": "low",
+   "title": "Daily low temp Sao Paulo ",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWCEDDB",
+   "kind": "low",
+   "title": "Berlin daily low temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTKSAN",
+   "kind": "high",
+   "title": "Daily High Temperature San Diego",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHNYD",
+   "kind": "high",
+   "title": "Hourly Directional NYC Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "hourly"
+  },
+  {
+   "series": "KXLOWCMMMX",
+   "kind": "low",
+   "title": "Mexico City daily low temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTYSSY",
+   "kind": "high",
+   "title": "Daily high temp Sydney",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHCLTFM",
+   "kind": "high",
+   "title": "Istanbul daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHMOVDJT",
+   "kind": "high",
+   "title": "Highest margin of victory. forTrump",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.congress.gov/"
+   ],
+   "frequency": "custom"
+  },
+  {
+   "series": "KXHIGHTSEA",
+   "kind": "high",
+   "title": "Seattle Maximum Temperature Daily",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTEMPDEN",
+   "kind": "high",
+   "title": "High temperature denver",
+   "cli": "DEN",
+   "asos": "DEN",
+   "offset": 7,
+   "sources": [
+    "https://forecast.weather.gov/product.php?site=BOU&product=CLI&issuedby=DEN"
+   ],
+   "frequency": "custom"
+  },
+  {
+   "series": "KXHIGHOU",
+   "kind": "high",
+   "title": "Highest temperature in Houston",
+   "cli": "HOU",
+   "asos": "HOU",
+   "offset": 6,
+   "sources": [
+    "https://forecast.weather.gov/product.php?site=HGX&product=CLI&issuedby=HOU"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHCEGLL",
+   "kind": "high",
+   "title": "London daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTNYC",
+   "kind": "low",
+   "title": "Lowest temperature in NYC",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTOMDB",
+   "kind": "high",
+   "title": "Daily high temp Dubai",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTEDDB",
+   "kind": "low",
+   "title": "Daily Low Temp Berlin ",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTMIN",
+   "kind": "low",
+   "title": "Low temperature Minneapolis",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "HIGHUS",
+   "kind": "high",
+   "title": "High temp in United States",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=nathilo&version=0&fmt=reg"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTSATX",
+   "kind": "high",
+   "title": "San Antonio Daily Maximum Temperature",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWCEBBR",
+   "kind": "low",
+   "title": "Brussels daily low temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTCYYZ",
+   "kind": "low",
+   "title": "Daily low temp Toronto",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "HIGHAUS",
+   "kind": "high",
+   "title": "Highest temperature in Austin",
+   "cli": "AUS",
+   "asos": "AUS",
+   "offset": 6,
+   "sources": [
+    "https://forecast.weather.gov/product.php?site=EWX&product=CLI&issuedby=AUS"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTSFO",
+   "kind": "high",
+   "title": "San Francisco High Temperature Daily",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHHOU",
+   "kind": "high",
+   "title": "Highest temperature in Houston",
+   "cli": "HOU",
+   "asos": "HOU",
+   "offset": 6,
+   "sources": [
+    "https://forecast.weather.gov/product.php?site=HGX&product=CLI&issuedby=HOU"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWESTRATE",
+   "kind": "low",
+   "title": "Fed funds lowest rate",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+   ],
+   "frequency": "annual"
+  },
+  {
+   "series": "KXHIGHCLSGG",
+   "kind": "high",
+   "title": "Geneva daily high temperature (°C)",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHCHI",
+   "kind": "high",
+   "title": "Highest temperature in Chicago",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTSBGR",
+   "kind": "high",
+   "title": "Daly high temp Sao Paulo",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHTEDDB",
+   "kind": "high",
+   "title": "Daily high temp Berlin",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTDC",
+   "kind": "low",
+   "title": "Lowest Temperature DC ",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTVHHH",
+   "kind": "low",
+   "title": "Daily low temp Hong Kong",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTEWR",
+   "kind": "low",
+   "title": "Newark, NJ (EWR) Daily Low Temp",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTWSSS",
+   "kind": "low",
+   "title": "Daily low temp Singapore",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTAUS",
+   "kind": "low",
+   "title": "Lowest temperature in Austin",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTOMDB",
+   "kind": "low",
+   "title": "Daily low temp Dubai",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTHOU",
+   "kind": "low",
+   "title": "Low Temperature Houston",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTCHI",
+   "kind": "low",
+   "title": "Lowest Temperature Chicago",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWPHIL",
+   "kind": "low",
+   "title": "Lowest temperature in Philadelphia",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.weather.gov/srh/nwsoffices"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWAUS",
+   "kind": "low",
+   "title": "Lowest temperature in Austin",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.weather.gov/srh/nwsoffices"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXHIGHNY",
+   "kind": "high",
+   "title": "Highest temperature in NYC",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWTSATX",
+   "kind": "low",
+   "title": "Lowest Temperature SATX",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWERSAXONY",
+   "kind": "low",
+   "title": "Lower Saxony state election winner",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://landeswahlleiter.niedersachsen.de/"
+   ],
+   "frequency": "one_off"
+  },
+  {
+   "series": "KXLOWTPERIOD",
+   "kind": "low",
+   "title": "Lowest temperature over a period",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi",
+    "https://www.weather.gov"
+   ],
+   "frequency": "custom"
+  },
+  {
+   "series": "KXLOWTOKC",
+   "kind": "low",
+   "title": "Low Temperature Oklahoma City",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://weather.com/kalshi"
+   ],
+   "frequency": "daily"
+  },
+  {
+   "series": "KXLOWFT",
+   "kind": "low",
+   "title": "Lowe's Foot Traffic",
+   "cli": null,
+   "asos": null,
+   "offset": null,
+   "sources": [
+    "https://www.carbonarc.ai/prisms?prism=13e1ba12-6825-4ea4-afcd-c00433c2deb6&entity=Lowe%27s+Companies"
+   ],
+   "frequency": "one_off"
+  }
+ ]
+}
