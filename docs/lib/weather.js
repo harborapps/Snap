@@ -17,6 +17,11 @@ const sigmoid = (x) => 1 / (1 + Math.exp(-x));
 /** Blend the model with the market's own price (w = trust in the model, 1 = model only). */
 export const blend = (pModel, pMarket, w) => (pMarket === null || w >= 1 ? pModel : sigmoid(w * logit(pModel) + (1 - w) * logit(pMarket)));
 
+// Lows are highs upside down: flip every temperature and bracket, and the same model works.
+export const flipObs = (days) => days.filter((d) => Number.isFinite(d.low)).map((d) => ({ date: d.date, high: -d.low, obs: d.obs.map(([m, f]) => [m, -f]) }));
+export const flipMarket = (m) => ({ ...m, lo: m.hi === null || m.hi === undefined ? null : -m.hi, hi: m.lo === null || m.lo === undefined ? null : -m.lo });
+export const flipMarkets = (days) => days.map((d) => ({ ...d, markets: d.markets.map(flipMarket) }));
+
 export const OBS_LAG_MIN = 15;      // readings reach the public a few minutes late; assume 15
 const D_MIN = -6, D_MAX = 30;       // range of "official high minus highest reading so far"
 const MIN_COUNT = 40;               // back off to a coarser group below this many past cases
@@ -222,7 +227,7 @@ export function trainWeather(obsDoc, marketsDoc, { target = 0.75, testShare = 0.
   };
   if (best) {
     const t = simulate(prepTest[best.rules.w](), best.rules);
-    result.best = { ...best, test: { n: t.n, winRate: t.winRate, dollars: t.dollars, worstDollars: t.worstDollars, days: t.days }, sampleTrades: t.trades.slice(-12) };
+    result.best = { ...best, test: { n: t.n, winRate: t.winRate, dollars: t.dollars, worstDollars: t.worstDollars, days: t.days }, sampleTrades: t.trades.slice(-12), allTestTrades: t.trades };
     result.passed = t.n >= 15 && t.winRate >= target && t.dollars > 0;
   }
   result.top = tried.filter((x) => x.n >= 25 && x.dollars > 0).sort((a, b) => b.dollars - a.dollars).slice(0, 5);

@@ -314,73 +314,49 @@ function tradesTable(trades, t) {
   }).join('')}</table>`;
 }
 
-// ---------- weather (NYC daily high) ----------
-let wxReport = null;
+// ---------- weather (every city) ----------
+let wxSummary = null;
 async function renderWeather() {
   const out = $('#weather-out');
   if (!out.innerHTML) out.innerHTML = '<div class="card loading"><div class="spin"></div>Loading…</div>';
   let v;
   try { v = await api('/weather'); } catch (e) { out.innerHTML = errCard(e); return schedule(renderWeather, 30000); }
-  if (!wxReport) wxReport = await fetch(`${DATA}weather-nyc-report.json`, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
-  const L = v.last;
+  if (!wxSummary) wxSummary = await fetch(`${DATA}weather/summary.json`, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  const S = wxSummary;
   const closed = v.trades.filter((x) => x.status === 'closed');
   const wins = closed.filter((x) => x.pnlCents > 0).length;
-  const total = closed.reduce((a, x) => a + x.pnlCents, 0) / 100;
-  const clock = (t) => { const ms = Date.parse(`${L.date}T05:00:00Z`) + t * 60000; return new Date(ms).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }); };
-  const rep = wxReport;
+  const open = v.trades.filter((x) => x.status === 'open').length;
+  const P = S?.portfolio;
+  const snaps = Object.values(v.snaps || {}).sort((a, b) => a.title.localeCompare(b.title));
+  const r = v.stakeRules || {};
   out.innerHTML = `
     ${v.errors?.length ? `<div class="card banner small"><b>Weather feed problem:</b> ${esc(v.errors[0].msg)}</div>` : ''}
     <div class="card">
-      <div class="game-h"><h2>NYC high today</h2>${L?.model ? (L.model.passed ? '<span class="pill good">Proven rules</span>' : '<span class="pill warn">Paper only: not proven</span>') : ''}</div>
-      ${L ? `<div class="stats">
-        <div class="stat"><div class="k">Highest so far</div><div class="v">${L.hiSoFar != null ? `${Math.round(L.hiSoFar)}°F` : '–'}</div></div>
-        <div class="stat"><div class="k">Latest reading</div><div class="v">${L.latest ? `${Math.round(L.latest[1])}°F` : '–'}</div></div>
+      <h2>Weather paper trading</h2>
+      <div class="stats">
+        <div class="stat"><div class="k">Profit so far</div><div class="v ${v.profitDollars > 0 ? 'good-t' : v.profitDollars < 0 ? 'bad-t' : ''}">${money(v.profitDollars)}</div></div>
+        <div class="stat"><div class="k">Next bet size</div><div class="v">$${v.stake}</div></div>
+        <div class="stat"><div class="k">Won</div><div class="v">${closed.length ? `${pct(wins / closed.length)} of ${closed.length}` : '–'}</div></div>
+        <div class="stat"><div class="k">Open now</div><div class="v">${open}</div></div>
       </div>
-      <p class="hint">Central Park, ${L.readings} readings since midnight (standard time). Updated ${new Date(L.at).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}.</p>
-      ${wxChart(v.obs)}
-      <table><tr><th>Bracket</th><th>Kalshi</th><th>Snap</th><th></th></tr>${L.brackets.map((b) => {
-        const sig = L.signals.find((x) => x.ticker === b.ticker);
-        return `<tr><td class="t">${esc(b.title)}</td><td>${cents(b.yb)} / ${cents(b.ya)}</td><td>${b.p == null ? '–' : pct(b.p)}</td><td>${sig ? `<span class="pill sig-pill">${sig.side === 'yes' ? 'Yes' : 'No'} ${pct(sig.p)}</span>` : ''}</td></tr>`;
-      }).join('')}</table>
-      <p class="hint">"Snap" is the chance the official NWS high lands in that bracket, learned from ${rep?.modelYears ? `${rep.modelYears[0].slice(0, 4)}–${rep.modelYears[1].slice(0, 4)}` : 'years of'} Central Park readings. Trades go in from ${L.model?.rules?.fromHour ?? '–'}:00 when the chance is ${pct(L.model?.rules?.minProb)}+ and beats the price by ${L.model?.rules?.minEdge ?? '–'}¢ after fees, and they're held until Kalshi settles the next morning.</p>`
-      : '<p class="muted small">Waiting for the recorder\'s first weather check (once a minute).</p>'}
+      <p class="hint">Bets start at $${r.base ?? 10} and grow $${r.step ?? 2} for every $${r.per ?? 10} of profit (up to $${r.max ?? 50}). If profit drops, so does the bet. Trading ${v.cities?.length || 0} cit${v.cities?.length === 1 ? 'y' : 'ies'} that passed testing.</p>
     </div>
 
-    <div class="card"><h2>How it tested</h2>${rep ? wxReportHtml(rep) : '<p class="muted small">The training report appears after the weather history finishes downloading on GitHub.</p>'}</div>
+    <div class="card"><h2>Which cities pass</h2>
+      ${S ? `${P ? `<p class="small">Passing cities together, on days training never saw (${esc(P.from)} → ${esc(P.to)}): <b>${P.trades} trades, ${pct(P.winRate)} won</b>. At a flat $10: <b class="${P.flatDollars > 0 ? 'good-t' : 'bad-t'}">${money(P.flatDollars)}</b>. With the growing bet: <b class="${P.grownDollars > 0 ? 'good-t' : 'bad-t'}">${money(P.grownDollars)}</b>, ending at $${P.finalStake} a bet, worst dip ${money(-P.maxDropDollars)}.</p>` : '<p class="small warn-t">No city has passed yet.</p>'}
+        <table><tr><th>Market</th><th>Trades</th><th>Won</th><th>¢/trade</th></tr>${S.cities.map((c) => `<tr><td class="t">${c.passed ? '<span class="pill good">pass</span> ' : ''}${esc(c.title)}</td><td>${c.test?.n ?? '–'}</td><td>${c.test ? pct(c.test.winRate) : '–'}</td><td class="${c.perTradeCents > 0 ? 'good-t' : c.perTradeCents < 0 ? 'bad-t' : ''}">${c.perTradeCents ?? '–'}</td></tr>`).join('')}</table>
+        <p class="hint">Each market is tuned on its earlier days and judged on its later days. "Pass" = won ${pct(0.75)}+ and made money on those later days. Retrained every morning on GitHub.</p>`
+        : '<p class="muted small">Results appear after the first training run finishes on GitHub.</p>'}
+    </div>
 
-    <div class="card"><h2>Weather paper trades</h2>
-      <div class="stats">
-        <div class="stat"><div class="k">Result</div><div class="v ${total > 0 ? 'good-t' : total < 0 ? 'bad-t' : ''}">${money(total)}</div></div>
-        <div class="stat"><div class="k">Won</div><div class="v">${closed.length ? `${pct(wins / closed.length)} of ${closed.length}` : '–'}</div></div>
-      </div>
-      ${v.trades.length ? tradesTable(v.trades.map((x) => ({ ...x, team: `${x.team} · ${x.date}` }))) : '<p class="muted small" style="margin-top:8px">None yet. They happen on their own when a bracket clears the rules.</p>'}
+    ${snaps.map((c) => `<div class="card"><details><summary><b>${esc(c.title)}</b> · ${c.kind === 'low' ? 'lowest' : 'highest'} so far ${c.extreme != null ? `${Math.round(c.extreme)}°F` : '–'}${c.signals.length ? ' <span class="pill sig-pill">signal</span>' : ''}</summary>
+      <table><tr><th>Bracket</th><th>Kalshi</th><th>Snap</th><th></th></tr>${c.brackets.map((b) => { const sg = c.signals.find((x) => x.ticker === b.ticker); return `<tr><td class="t">${esc(b.title)}</td><td>${cents(b.yb)} / ${cents(b.ya)}</td><td>${b.p == null ? '–' : pct(b.p)}</td><td>${sg ? `<span class="pill sig-pill">${sg.side === 'yes' ? 'Yes' : 'No'}</span>` : ''}</td></tr>`; }).join('')}</table>
+      <p class="hint">${c.readings} readings at ${esc(c.cli)} today. Checked ${new Date(c.at).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}. Trades from ${c.rules?.fromHour}:00 local at ${pct(c.rules?.minProb)}+.</p></details></div>`).join('')}
+
+    <div class="card"><h2>Weather trades</h2>
+      ${v.trades.length ? tradesTable(v.trades.map((x) => ({ ...x, team: `${x.title} · ${x.side === 'yes' ? 'Yes' : 'No'} · $${x.stake ?? 10}` }))) : '<p class="muted small">None yet. They happen on their own when a bracket clears its city\'s rules.</p>'}
     </div>`;
   schedule(renderWeather, 60000);
-}
-
-function wxReportHtml(r) {
-  if (r.error) return `<p class="muted small">${esc(r.error)}</p>`;
-  const b = r.best;
-  const head = r.passed
-    ? `<p><span class="pill good">Passed</span> On ${b.test.days} later days it never saw (${r.testRange[0]} → ${r.testRange[1]}): <b>${b.test.n} trades, ${pct(b.test.winRate)} won, ${money(b.test.dollars)}</b> at $10 a trade. Worst single trade ${money(b.test.worstDollars)}.</p>`
-    : b
-      ? `<p><span class="pill warn">Not passed</span> The best rules on the earlier days (${pct(b.train.winRate)} won, ${money(b.train.dollars)}) did ${pct(b.test.winRate)} and ${money(b.test.dollars)} on the later days it never saw. Paper trading keeps testing them live.</p>`
-      : `<p><span class="pill warn">Not passed</span> No rules won ${pct(r.target)}+ and made money even on the earlier days. Paper trading runs on the closest candidate to keep gathering evidence.</p>`;
-  return `${head}<p class="small muted">${r.marketDays} days of Kalshi prices: rules picked on ${r.trainRange[0]} → ${r.trainRange[1]}, judged on ${r.testRange[0]} → ${r.testRange[1]}.${b ? ` Rules: from ${b.rules.fromHour}:00, ${pct(b.rules.minProb)}+ chance, ${b.rules.minEdge}¢+ edge, price ${b.rules.minAsk ?? 3}–${b.rules.maxAsk}¢, ${b.rules.side && b.rules.side !== 'both' ? `${b.rules.side.toUpperCase()} only, ` : ''}up to ${b.rules.maxPerDay} a day, model trust ${Math.round((b.rules.w ?? 1) * 100)}%.` : ''}</p>
-    <details><summary>Does "Snap's chance" come true?</summary><table><tr><th>Snap said</th><th>Cases</th><th>Came true</th></tr>${r.calibrationTest.filter((c) => c.n).map((c) => `<tr><td>${Math.round(c.lo * 100)}–${Math.round(c.hi * 100)}%</td><td>${c.n}</td><td>${pct(c.actual)}</td></tr>`).join('')}</table></details>`;
-}
-
-function wxChart(obs) {
-  if (!obs || obs.length < 2) return '';
-  const W = 600, H = 120, pl = 28, pr = 8, pt = 8, pb = 16;
-  const fs = obs.map((o) => o.f), lo = Math.floor(Math.min(...fs) - 1), hi = Math.ceil(Math.max(...fs) + 1);
-  const x = (t) => pl + (t / 1440) * (W - pl - pr), y = (f) => pt + (1 - (f - lo) / Math.max(hi - lo, 1)) * (H - pt - pb);
-  let m = -Infinity; const maxLine = obs.map((o) => { m = Math.max(m, o.f); return `${x(o.t).toFixed(1)},${y(m).toFixed(1)}`; });
-  return `<svg class="chart small" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="height:120px">
-    <text x="2" y="${y(hi) + 8}">${hi}°</text><text x="2" y="${y(lo)}">${lo}°</text>
-    <path d="M${obs.map((o) => `${x(o.t).toFixed(1)},${y(o.f).toFixed(1)}`).join('L')}" fill="none" stroke="var(--mkt)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
-    <path d="M${maxLine.join('L')}" fill="none" stroke="var(--model)" stroke-width="1.6" stroke-dasharray="4 3" vector-effect="non-scaling-stroke"/>
-  </svg><div class="legend"><span><i style="background:var(--mkt)"></i>Reading</span><span><i style="background:var(--model)"></i>Highest so far</span></div>`;
 }
 
 // ---------- paper trades ----------
@@ -532,7 +508,11 @@ async function renderSettings() {
       ${range('s-cap', 'Stop for the day after losing', cfg.dailyLossCapDollars, 5, 1000, 5, (v) => `$${v}`)}
       <div class="toggle"><span>NFL</span><input type="checkbox" id="s-nfl" ${cfg.sports.nfl ? 'checked' : ''}></div>
       <div class="toggle"><span>College football</span><input type="checkbox" id="s-ncaaf" ${cfg.sports.ncaaf ? 'checked' : ''}></div>
-      <div class="toggle"><span>NYC weather paper trading</span><input type="checkbox" id="s-wx" ${cfg.weather?.paper !== false ? 'checked' : ''}></div>
+      <div class="toggle"><span>Weather paper trading (all passing cities)</span><input type="checkbox" id="s-wx" ${cfg.weather?.paper !== false ? 'checked' : ''}></div>
+      ${range('s-wxbase', 'Weather: starting bet', cfg.weather?.stake?.base ?? 10, 1, 100, 1, (v) => `$${v}`)}
+      ${range('s-wxstep', 'Weather: add this much…', cfg.weather?.stake?.step ?? 2, 0, 20, 1, (v) => `$${v}`)}
+      ${range('s-wxper', '…for every this much profit', cfg.weather?.stake?.per ?? 10, 5, 100, 5, (v) => `$${v}`)}
+      ${range('s-wxmax', 'Weather: biggest bet', cfg.weather?.stake?.max ?? 50, 10, 500, 10, (v) => `$${v}`)}
       <div class="row"><button class="primary" id="s-save" style="padding:10px 16px">Save</button><span id="s-msg" class="small muted" style="align-self:center"></span></div>
     </div>
 
@@ -554,7 +534,7 @@ async function renderSettings() {
     </div>`;
   let horizon = cfg.horizon;
   out.querySelectorAll('[data-h]').forEach((b) => (b.onclick = () => { horizon = Number(b.dataset.h); out.querySelectorAll('[data-h]').forEach((x) => x.classList.toggle('on', x === b)); }));
-  const fmts = { 's-prob': (v) => `${Math.round(v * 100)}%`, 's-edge': (v) => `${v}¢`, 's-spread': (v) => `${v}¢`, 's-stake': (v) => `$${v}`, 's-cool': (v) => `${v}s`, 's-catch': (v) => `${v}s`, 's-cap': (v) => `$${v}` };
+  const fmts = { 's-prob': (v) => `${Math.round(v * 100)}%`, 's-edge': (v) => `${v}¢`, 's-spread': (v) => `${v}¢`, 's-stake': (v) => `$${v}`, 's-cool': (v) => `${v}s`, 's-catch': (v) => `${v}s`, 's-wxbase': (v) => `$${v}`, 's-wxstep': (v) => `$${v}`, 's-wxper': (v) => `$${v}`, 's-wxmax': (v) => `$${v}`, 's-cap': (v) => `$${v}` };
   for (const [id, f] of Object.entries(fmts)) $(`#${id}`).oninput = (e) => { $(`#${id}-v`).textContent = f(Number(e.target.value)); };
   $('#s-save').onclick = async () => {
     $('#s-msg').textContent = 'Saving…';
@@ -564,7 +544,7 @@ async function renderSettings() {
         minProb: Number($('#s-prob').value), minEdgeCents: Number($('#s-edge').value), maxSpreadCents: Number($('#s-spread').value),
         stakeDollars: Number($('#s-stake').value), cooldownSec: Number($('#s-cool').value), dailyLossCapDollars: Number($('#s-cap').value), catchUpSec: Number($('#s-catch').value),
         sports: { nfl: $('#s-nfl').checked, ncaaf: $('#s-ncaaf').checked },
-        weather: { paper: $('#s-wx').checked },
+        weather: { paper: $('#s-wx').checked, stake: { base: Number($('#s-wxbase').value), step: Number($('#s-wxstep').value), per: Number($('#s-wxper').value), max: Number($('#s-wxmax').value) } },
       } });
       await api('/refresh', { body: {} });
       $('#s-msg').textContent = 'Saved';

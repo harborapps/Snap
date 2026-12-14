@@ -28,14 +28,14 @@ export const DEFAULT_CONFIG = {
   calA: 1, calB: 0,       // calibration from training: maps raw chance → chance that came true
   trained: null,          // summary of the training run these came from
   sports: { nfl: true, ncaaf: false },
-  weather: { enabled: true, paper: true, stakeDollars: 10 }, // NYC high-temperature paper trading
+  weather: { enabled: true, paper: true, stake: { base: 10, step: 2, per: 10, max: 50 } }, // weather paper trading; stake grows $2 per $10 profit
   realMoney: false,       // stays false until real trading ships (see README)
 };
 
 export const REAL_TRADING_AVAILABLE = false;
 
 export function mergeConfig(base, input = {}) {
-  const c = { ...DEFAULT_CONFIG, ...base, sports: { ...DEFAULT_CONFIG.sports, ...(base?.sports || {}) }, sigma: { ...DEFAULT_CONFIG.sigma, ...(base?.sigma || {}) }, weather: { ...DEFAULT_CONFIG.weather, ...(base?.weather || {}) } };
+  const c = { ...DEFAULT_CONFIG, ...base, sports: { ...DEFAULT_CONFIG.sports, ...(base?.sports || {}) }, sigma: { ...DEFAULT_CONFIG.sigma, ...(base?.sigma || {}) }, weather: { ...DEFAULT_CONFIG.weather, ...(base?.weather || {}), stake: { ...DEFAULT_CONFIG.weather.stake, ...(base?.weather?.stake || {}) } } };
   const n = (v, lo, hi) => (Number.isFinite(Number(v)) ? Math.min(hi, Math.max(lo, Number(v))) : undefined);
   const set = (k, v) => { if (v !== undefined) c[k] = v; };
   if (typeof input.paper === 'boolean') c.paper = input.paper;
@@ -57,7 +57,11 @@ export function mergeConfig(base, input = {}) {
   if (input.weather && typeof input.weather === 'object') {
     if (typeof input.weather.enabled === 'boolean') c.weather.enabled = input.weather.enabled;
     if (typeof input.weather.paper === 'boolean') c.weather.paper = input.weather.paper;
-    const st = n(input.weather.stakeDollars, 1, 10000); if (st !== undefined) c.weather.stakeDollars = st;
+    if (input.weather.stake && typeof input.weather.stake === 'object') {
+      const st = { ...(c.weather.stake || {}) };
+      for (const [k, lo, hi] of [['base', 1, 10000], ['step', 0, 1000], ['per', 1, 10000], ['max', 1, 100000]]) { const v = n(input.weather.stake[k], lo, hi); if (v !== undefined) st[k] = v; }
+      c.weather.stake = st;
+    }
   }
   if (input.sports && typeof input.sports === 'object') {
     for (const k of Object.keys(DEFAULT_CONFIG.sports)) if (typeof input.sports[k] === 'boolean') c.sports[k] = input.sports[k];

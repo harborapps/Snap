@@ -1,15 +1,18 @@
-name: Weather history
+name: Weather training
 
-# Refreshes NYC weather data for Snap's weather mode: years of Central Park
-# readings + official highs, and Kalshi's past NYC high-temperature markets.
-# Runs every morning after the NWS climate report is out.
+# Every morning: find all Kalshi daily high/low temperature cities, refresh each
+# city's history (cached between runs), retrain it, and rank the cities by how
+# they did on days the training never saw. Only small model/report files are
+# committed; the raw history lives in the Actions cache.
 on:
   schedule:
     - cron: '43 13 * * *'
   push:
     branches: [main]
     paths:
-      - 'scripts/build-weather.mjs'
+      - 'scripts/weather-*.mjs'
+      - 'docs/lib/weather.js'
+      - 'docs/lib/stake.js'
       - '.github/workflows/weather.yml'
   workflow_dispatch:
 
@@ -17,34 +20,71 @@ permissions:
   contents: write
 
 concurrency:
-  group: weather-history
+  group: weather-training
   cancel-in-progress: false
 
 jobs:
-  build:
+  cities:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: node scripts/weather-cities.mjs
+      - id: m
+        run: echo "matrix=$(node -e "const c=require('./docs/data/weather/cities.json').cities;console.log(JSON.stringify({include:c.map(x=>({series:x.series,cli:x.cli,offset:x.offset,kind:x.kind,title:x.title,aliases:(x.aliases||[]).join(',')}))}))")" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with: { name: cities, path: docs/data/weather/cities.json }
+
+  city:
+    needs: cities
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix: ${{ fromJSON(needs.cities.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: actions/cache@v4
         with:
-          node-version: '22'
-      - name: Git identity (the collector commits progress as it goes)
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-      - name: Build weather history
-        run: node scripts/build-weather.mjs 2>&1 | tee docs/data/weather-build.log
+          path: cache/weather
+          key: weather-${{ matrix.series }}-${{ github.run_id }}
+          restore-keys: weather-${{ matrix.series }}-
+      - name: Collect
+        run: node scripts/weather-collect.mjs --series ${{ matrix.series }} --cli ${{ matrix.cli }} --offset ${{ matrix.offset }} --aliases "${{ matrix.aliases }}"
       - name: Train
+        run: node scripts/weather-train.mjs --series ${{ matrix.series }} --cli ${{ matrix.cli }} --offset ${{ matrix.offset }} --kind ${{ matrix.kind }} --title "${{ matrix.title }}"
+      - uses: actions/upload-artifact@v4
         if: always()
-        run: node scripts/train-weather.mjs 2>&1 | tee -a docs/data/weather-build.log
-      - name: Commit if changed
-        if: always()
-        run: |
+        with:
+          name: city-${{ matrix.series }}
+          path: docs/data/weather/${{ matrix.series }}-*.json
+          if-no-files-found: ignore
+
+  summary:
+    needs: [cities, city]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: actions/download-artifact@v4
+        with: { path: artifacts }
+      - run: |
+          mkdir -p docs/data/weather
+          find artifacts -name '*.json' -exec cp {} docs/data/weather/ \;
+          node scripts/weather-summary.mjs | tee docs/data/weather/summary.log
+      - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add docs/data
+          git add docs/data/weather
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
-          git commit -m "Weather history: $(date -u +%F)"
+          git commit -m "Weather training: $(date -u +%F)"
           git pull --rebase origin main
           git push

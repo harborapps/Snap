@@ -39,6 +39,17 @@ Training then:
 
 Kalshi's public trades don't say who placed them, so this learns from the market's prices and the game results, not from following individual bettors. With minute prices, only holds of 2 minutes or longer can be trained this way. Shorter holds get tested on your own recordings.
 
+## Weather mode (every city)
+
+Kalshi runs daily high and low temperature markets for about 30 US cities. Each one settles on a named NWS station (Central Park for NYC, Midway for Chicago, and so on). Snap trains each one separately:
+
+- **Model:** learned from 15 years of that station's readings. At any moment it knows how far the official high (or low) usually still moves from the highest (or lowest) reading so far, given the hour, season, trend and how far the current reading is from the extreme. Lows use the same model upside down.
+- **Test:** tuned on each market's earlier ~60% of days, then judged on the later ~40% it never saw. A market **passes** only if those later days won 75%+ and made money after fees.
+- **Live:** the recorder paper trades only passing markets, checking a few cities a minute, and holds every trade until Kalshi settles it.
+- **Bet size:** starts at $10 and adds $2 for every $10 of profit ($12 after $10, $14 after $20…), up to a cap (default $50). If profit drops, the bet drops with it, never below $10. Change it in Settings.
+
+The GitHub Action `.github/workflows/weather.yml` runs every morning: it finds the cities (`scripts/weather-cities.mjs`), refreshes each one's history into the Actions cache (`scripts/weather-collect.mjs`), retrains it (`scripts/weather-train.mjs`), and ranks them (`scripts/weather-summary.mjs` → `docs/data/weather/summary.json`).
+
 ## Set up the recorder
 
 You need a free Cloudflare account. About 5 minutes.

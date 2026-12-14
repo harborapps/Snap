@@ -1,6 +1,6 @@
 // App shell cache. Recorder API calls always go to the network.
-const CACHE = 'snap-v2';
-const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'lib/model.js', 'lib/engine.js', 'lib/weather.js', 'lib/calibrate.js', 'train-worker.js', 'icon.svg', 'manifest.webmanifest'];
+const CACHE = 'snap-v3';
+const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'lib/model.js', 'lib/engine.js', 'lib/weather.js', 'lib/calibrate.js', 'lib/stake.js', 'train-worker.js', 'icon.svg', 'manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

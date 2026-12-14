@@ -46,9 +46,22 @@ for (const c of cities) {
     const mk = (await get(`${KALSHI}/markets?series_ticker=${c.series}&limit=1`)).markets?.[0];
     c.rules = mk ? String(mk.rules_primary || '').slice(0, 400) : null;
     c.lastMarket = mk ? { ticker: mk.ticker, close: mk.close_time } : null;
+    // station from the rules, e.g. "recorded at Chicago (CLIMDW)"; time zone from the closing time (local standard midnight)
+    const st = (c.rules || '').match(/\(CLI([A-Z]{3})\)/);
+    if (st) { c.cli = st[1]; c.asos = st[1]; }
+    if (mk?.close_time) { const h = new Date(mk.close_time).getUTCHours(); if (new Date(mk.close_time).getUTCMinutes() === 59 && h >= 3 && h <= 10) c.offset = h + 1; }
+    c.fahrenheit = /fahrenheit/i.test(c.rules || '');
+    c.active = !!(mk && Date.parse(mk.close_time) > Date.now() - 3 * 86400000);
   } catch (e) { c.error = e.message; }
 }
+// older names of the same market (e.g. HIGHCHI before KXHIGHCHI) for the archive
+const all = new Set(series.map((s) => s.ticker));
+for (const c of cities) c.aliases = [c.series.replace(/^KX/, '')].filter((a) => a !== c.series && all.has(a));
+const usable = cities.filter((c) => !c.skip && c.active && c.fahrenheit && c.cli && c.offset);
+// one series per station and kind (Kalshi sometimes runs two names for the same thing)
+const seen = new Set();
+const pick = usable.filter((c) => { const k = `${c.cli}|${c.kind}`; if (seen.has(k)) return false; seen.add(k); return true; });
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
-fs.writeFileSync(OUT, JSON.stringify({ built: Date.now(), cities }, null, 1));
-console.log(`${cities.length} temperature series; ${cities.filter((c) => c.cli && c.offset).length} with a known station and time zone`);
+fs.writeFileSync(OUT, JSON.stringify({ built: Date.now(), cities: pick.map(({ series, kind, title, cli, asos, offset, aliases }) => ({ series, kind, title, cli, asos, offset, aliases })), all: cities.filter((c) => !c.skip).map(({ series, kind, title, cli, offset, active, fahrenheit }) => ({ series, kind, title, cli, offset, active, fahrenheit })) }, null, 1));
+console.log(`usable: ${pick.length}`, pick.map((c) => `${c.series}:${c.cli}:${c.offset}`).join(' '));
 for (const c of cities.filter((x) => !x.skip)) console.log([c.series, c.kind, c.cli, c.offset, c.title, c.lastMarket?.close, (c.sources || []).join(' '), c.rules].join(' | '));
