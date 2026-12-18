@@ -1,51 +1,51 @@
-{"cities":4,"trades":348,"winRate":0.7988505747126436,"flatDollars":194.65,"grownDollars":565.79,"finalStake":50,"maxDropDollars":325.05,"from":"2026-07-28","to":"2026-12-16"}
+{"cities":4,"trades":345,"winRate":0.7971014492753623,"flatDollars":186.57,"grownDollars":561.21,"finalStake":50,"maxDropDollars":325.05,"from":"2026-07-28","to":"2026-12-17"}
 PASS KXLOWTLAX        76 trades  win 80%  $81.98  107.9¢/trade  
-PASS KXHIGHTSATX      86 trades  win 81%  $45.09  52.4¢/trade  
-PASS KXHIGHTATL      162 trades  win 79%  $59  36.4¢/trade  
+PASS KXHIGHTSATX      85 trades  win 81%  $42.02  49.4¢/trade  
 PASS KXHIGHTNOLA      24 trades  win 79%  $8.58  35.8¢/trade  
-     KXLOWTPHIL       59 trades  win 75%  $262.6  445.1¢/trade  
+PASS KXHIGHTATL      160 trades  win 79%  $53.99  33.7¢/trade  
+     KXLOWTPHIL       58 trades  win 74%  $262.69  452.9¢/trade  
      KXHIGHPHIL      364 trades  win 78%  $200.57  55.1¢/trade  
-     KXHIGHTPHX      169 trades  win 78%  $31.52  18.7¢/trade  
+     KXHIGHLAX        38 trades  win 89%  $20.48  53.9¢/trade  
      KXHIGHTSFO      101 trades  win 82%  $18.4  18.2¢/trade  
-     KXLOWTDEN        86 trades  win 79%  $1.31  1.5¢/trade  
+     KXHIGHTPHX      171 trades  win 78%  $29.63  17.3¢/trade  
+     KXHIGHTSEA       49 trades  win 82%  $1.16  2.4¢/trade  
+     KXLOWTDEN        86 trades  win 79%  $1.09  1.3¢/trade  
+     KXLOWTNYC        50 trades  win 88%  $0.42  0.8¢/trade  
      KXHIGHCHI       103 trades  win 85%  $-0.73  -0.7¢/trade  
-     KXHIGHTSEA       48 trades  win 81%  $-0.39  -0.8¢/trade  
-     KXLOWTNOLA       64 trades  win 81%  $-0.93  -1.5¢/trade  
      KXHIGHNY        219 trades  win 75%  $-7.18  -3.3¢/trade  
-     KXHIGHLAX        46 trades  win 91%  $-5.1  -11.1¢/trade  
+     KXLOWTNOLA       67 trades  win 81%  $-7.31  -10.9¢/trade  
      KXLOWTMIA        66 trades  win 77%  $-17.97  -27.2¢/trade  
-     KXHIGHTHOU      123 trades  win 73%  $-40.69  -33.1¢/trade  
-     KXLOWTDC         25 trades  win 88%  $-8.81  -35.2¢/trade  
+     KXHIGHTHOU      124 trades  win 73%  $-37.36  -30.1¢/trade  
+     KXLOWTMIN        55 trades  win 82%  $-21.34  -38.8¢/trade  
      KXHIGHMIA       144 trades  win 90%  $-57.37  -39.8¢/trade  
-     KXLOWTNYC        37 trades  win 68%  $-17.07  -46.1¢/trade  
-     KXHIGHAUS       435 trades  win 73%  $-215.89  -49.6¢/trade  
      KXHIGHDEN       105 trades  win 73%  $-52.13  -49.6¢/trade  
+     KXHIGHAUS       434 trades  win 73%  $-217.23  -50.1¢/trade  
      KXLOWTPHX        40 trades  win 80%  $-21.97  -54.9¢/trade  
-     KXHIGHTDC        91 trades  win 74%  $-54.83  -60.3¢/trade  
-     KXHIGHTMIN      148 trades  win 70%  $-108.84  -73.5¢/trade  
-     KXLOWTMIN        50 trades  win 80%  $-37.34  -74.7¢/trade  
-     KXLOWTSFO        44 trades  win 66%  $-34.09  -77.5¢/trade  
+     KXLOWTDC         27 trades  win 74%  $-18.85  -69.8¢/trade  
+     KXHIGHTDC        91 trades  win 73%  $-65.44  -71.9¢/trade  
+     KXLOWTSFO        44 trades  win 66%  $-34.43  -78.2¢/trade  
+     KXHIGHTMIN      149 trades  win 69%  $-117.13  -78.6¢/trade  
      KXLOWTLV         33 trades  win 82%  $-28.61  -86.7¢/trade  
      KXLOWTATL        27 trades  win 81%  $-24.14  -89.4¢/trade  
      KXLOWTOKC        64 trades  win 69%  $-65.84  -102.9¢/trade  
-     KXHIGHTDAL      164 trades  win 71%  $-178.28  -108.7¢/trade  
-     KXLOWTAUS        54 trades  win 67%  $-63.75  -118.1¢/trade  
-     KXLOWTSEA        77 trades  win 60%  $-111.64  -145¢/trade  
+     KXHIGHTDAL      164 trades  win 71%  $-177.99  -108.5¢/trade  
+     KXLOWTAUS        57 trades  win 65%  $-80.84  -141.8¢/trade  
+     KXLOWTDAL        56 trades  win 70%  $-80.8  -144.3¢/trade  
      KXLOWTBOS        76 trades  win 61%  $-111.37  -146.5¢/trade  
-     KXLOWTSAN        22 trades  win 73%  $-34.2  -155.5¢/trade  
-     KXLOWTDAL        54 trades  win 69%  $-86.13  -159.5¢/trade  
-     KXHIGHTOKC       90 trades  win 66%  $-144.7  -160.8¢/trade  
+     KXLOWTSATX       42 trades  win 69%  $-67.37  -160.4¢/trade  
+     KXLOWTSEA        82 trades  win 60%  $-133.48  -162.8¢/trade  
+     KXLOWTSAN        21 trades  win 71%  $-34.47  -164.1¢/trade  
      KXHIGHTLV        39 trades  win 67%  $-64.12  -164.4¢/trade  
-     KXLOWTSATX       41 trades  win 68%  $-68.11  -166.1¢/trade  
-     KXLOWTCHI        38 trades  win 68%  $-72.99  -192.1¢/trade  
-     KXHIGHTBOS       90 trades  win 54%  $-176.04  -195.6¢/trade  
-     KXLOWTHOU        52 trades  win 60%  $-104.03  -200.1¢/trade  
+     KXHIGHTOKC       88 trades  win 65%  $-146.91  -166.9¢/trade  
+     KXHIGHTBOS       92 trades  win 54%  $-185.6  -201.7¢/trade  
+     KXLOWTHOU        51 trades  win 59%  $-104.48  -204.9¢/trade  
+     KXLOWTCHI        39 trades  win 67%  $-83.67  -214.5¢/trade  
      KXHIGHTEWR        - trades  win -  $-  -¢/trade  
-     KXHIGHTORL        - trades  win -  $-  -¢/trade  Only 1 market days with readings so far.
+     KXHIGHTORL        - trades  win -  $-  -¢/trade  Only 2 market days with readings so far.
      KXHIGHTSAN        - trades  win -  $-  -¢/trade  
      KXHIGHTSDF        - trades  win -  $-  -¢/trade  
      KXHIGHTTTN        - trades  win -  $-  -¢/trade  
      KXLOWTEWR         - trades  win -  $-  -¢/trade  
-     KXLOWTORL         - trades  win -  $-  -¢/trade  Only 1 market days with readings so far.
+     KXLOWTORL         - trades  win -  $-  -¢/trade  Only 2 market days with readings so far.
      KXLOWTSDF         - trades  win -  $-  -¢/trade  
      KXLOWTTTN         - trades  win -  $-  -¢/trade  
