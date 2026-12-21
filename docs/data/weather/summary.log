@@ -1,6 +1,6 @@
-{"cities":4,"trades":345,"winRate":0.8,"flatDollars":199.69,"grownDollars":616.22,"finalStake":50,"maxDropDollars":325.05,"from":"2026-07-28","to":"2026-12-19"}
+{"cities":4,"trades":348,"winRate":0.7988505747126436,"flatDollars":197.49,"grownDollars":605.22,"finalStake":50,"maxDropDollars":325.05,"from":"2026-07-28","to":"2026-12-20"}
 PASS KXLOWTLAX        76 trades  win 80%  $81.98  107.9¢/trade  
-PASS KXHIGHTSATX      86 trades  win 81%  $44.63  51.9¢/trade  
+PASS KXHIGHTSATX      89 trades  win 81%  $42.43  47.7¢/trade  
 PASS KXHIGHTATL      160 trades  win 79%  $66.3  41.4¢/trade  
 PASS KXHIGHTNOLA      23 trades  win 78%  $6.78  29.5¢/trade  
      KXLOWTPHIL       59 trades  win 73%  $254.09  430.7¢/trade  

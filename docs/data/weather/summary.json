@@ -1,5 +1,5 @@
 {
- "built": 1797789878086,
+ "built": 1797890353247,
  "stake": {
   "base": 10,
   "step": 2,
@@ -8,14 +8,14 @@
  },
  "portfolio": {
   "cities": 4,
-  "trades": 345,
-  "winRate": 0.8,
-  "flatDollars": 199.69,
-  "grownDollars": 616.22,
+  "trades": 348,
+  "winRate": 0.7988505747126436,
+  "flatDollars": 197.49,
+  "grownDollars": 605.22,
   "finalStake": 50,
   "maxDropDollars": 325.05,
   "from": "2026-07-28",
-  "to": "2026-12-19"
+  "to": "2026-12-20"
  },
  "cities": [
   {
@@ -80,22 +80,22 @@
    "error": null,
    "halves": [
     {
-     "n": 44,
-     "winRate": 0.8409090909090909,
-     "dollars": 36.08
+     "n": 45,
+     "winRate": 0.8444444444444444,
+     "dollars": 39.28
     },
     {
-     "n": 42,
-     "winRate": 0.7857142857142857,
-     "dollars": 8.55
+     "n": 44,
+     "winRate": 0.7727272727272727,
+     "dollars": 3.15
     }
    ],
    "passed": true,
    "passedOneWindow": true,
-   "marketDays": 312,
+   "marketDays": 313,
    "testRange": [
     "2026-08-17",
-    "2026-12-19"
+    "2026-12-20"
    ],
    "train": {
     "n": 207,
@@ -104,11 +104,11 @@
     "worstDollars": -10.65
    },
    "test": {
-    "n": 86,
-    "winRate": 0.813953488372093,
-    "dollars": 44.63,
+    "n": 89,
+    "winRate": 0.8089887640449438,
+    "dollars": 42.43,
     "worstDollars": -10.15,
-    "days": 71
+    "days": 72
    },
    "rules": {
     "w": 0.25,
@@ -122,7 +122,7 @@
     "calA": 0.7534399398746449,
     "calB": -0.25730678346037383
    },
-   "perTradeCents": 51.9
+   "perTradeCents": 47.7
   },
   {
    "series": "KXHIGHTATL",
@@ -1205,10 +1205,10 @@
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 932,
+   "marketDays": 933,
    "testRange": [
     "2025-12-12",
-    "2026-12-19"
+    "2026-12-20"
    ],
    "train": {
     "n": 636,
@@ -1682,10 +1682,10 @@
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 372,
+   "marketDays": 373,
    "testRange": [
     "2026-07-24",
-    "2026-12-19"
+    "2026-12-20"
    ],
    "train": {
     "n": 102,
@@ -1841,15 +1841,15 @@
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 261,
+   "marketDays": 262,
    "testRange": [
-    "2026-09-06",
-    "2026-12-19"
+    "2026-09-07",
+    "2026-12-20"
    ],
    "train": {
-    "n": 78,
-    "winRate": 0.9230769230769231,
-    "dollars": 54.64,
+    "n": 80,
+    "winRate": 0.925,
+    "dollars": 56.75,
     "worstDollars": -10.15
    },
    "test": {
@@ -1868,8 +1868,8 @@
     "minAsk": 40,
     "side": "both",
     "maxPerDay": 3,
-    "calA": 0.9951874365575932,
-    "calB": -0.013744476311731995
+    "calA": 0.9981505029211494,
+    "calB": -0.011861188948673945
    },
    "perTradeCents": -160.4
   },
