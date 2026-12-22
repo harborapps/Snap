@@ -1,271 +1,6 @@
 {
- "built": 1797889947208,
+ "built": 1797969783134,
  "cities": [
-  {
-   "series": "KXHIGHPHIL",
-   "kind": "high",
-   "title": "Highest temperature in Philadelphia",
-   "cli": "PHL",
-   "asos": "PHL",
-   "offset": 5,
-   "aliases": []
-  },
-  {
-   "series": "KXLOWTHOU",
-   "kind": "low",
-   "title": "Low Temperature Houston",
-   "cli": "HOU",
-   "asos": "HOU",
-   "offset": 6,
-   "aliases": []
-  },
-  {
-   "series": "KXHIGHTTTN",
-   "kind": "high",
-   "title": "Trenton, NJ Daily Max Temp",
-   "cli": "TTN",
-   "asos": "TTN",
-   "offset": 5,
-   "aliases": []
-  },
-  {
-   "series": "KXHIGHTMIN",
-   "kind": "high",
-   "title": "Minneapolis Daily High Temperature",
-   "cli": "MSP",
-   "asos": "MSP",
-   "offset": 6,
-   "aliases": []
-  },
-  {
-   "series": "KXLOWTLV",
-   "kind": "low",
-   "title": "Las Vegas Daily Low Temperature",
-   "cli": "LAS",
-   "asos": "LAS",
-   "offset": 8,
-   "aliases": []
-  },
-  {
-   "series": "KXLOWTDEN",
-   "kind": "low",
-   "title": "Lowest temperature in Denver",
-   "cli": "DEN",
-   "asos": "DEN",
-   "offset": 7,
-   "aliases": []
-  },
-  {
-   "series": "KXLOWTBOS",
-   "kind": "low",
-   "title": "Low Temperature Boston",
-   "cli": "BOS",
-   "asos": "BOS",
-   "offset": 5,
-   "aliases": []
-  },
-  {
-   "series": "KXHIGHDEN",
-   "kind": "high",
-   "title": "Highest temperature in Denver",
-   "cli": "DEN",
-   "asos": "DEN",
-   "offset": 7,
-   "aliases": []
-  },
-  {
-   "series": "KXLOWTDC",
-   "kind": "low",
-   "title": "Lowest Temperature DC ",
-   "cli": "DCA",
-   "asos": "DCA",
-   "offset": 5,
-   "aliases": []
-  },
-  {
-   "series": "KXHIGHTSAN",
-   "kind": "high",
-   "title": "High Temperature San Diego",
-   "cli": "SAN",
-   "asos": "SAN",
-   "offset": 8,
-   "aliases": []
-  },
-  {
-   "series": "KXLOWTAUS",
-   "kind": "low",
-   "title": "Lowest temperature in Austin",
-   "cli": "AUS",
-   "asos": "AUS",
-   "offset": 6,
-   "aliases": []
-  },
-  {
-   "series": "KXLOWTORL",
-   "kind": "low",
-   "title": "Lowest temperature in Orlando",
-   "cli": "MCO",
-   "asos": "MCO",
-   "offset": 5,
-   "aliases": []
-  },
-  {
-   "series": "KXLOWTLAX",
-   "kind": "low",
-   "title": "Lowest Temperature in LA",
-   "cli": "LAX",
-   "asos": "LAX",
-   "offset": 8,
-   "aliases": []
-  },
-  {
-   "series": "KXLOWTATL",
-   "kind": "low",
-   "title": "Low Temperature Atlanta",
-   "cli": "ATL",
-   "asos": "ATL",
-   "offset": 5,
-   "aliases": []
-  },
-  {
-   "series": "KXHIGHTATL",
-   "kind": "high",
-   "title": "Atlanta Max Temperature",
-   "cli": "ATL",
-   "asos": "ATL",
-   "offset": 5,
-   "aliases": []
-  },
-  {
-   "series": "KXHIGHTBOS",
-   "kind": "high",
-   "title": "Boston Maximum Daily Temperature",
-   "cli": "BOS",
-   "asos": "BOS",
-   "offset": 5,
-   "aliases": []
-  },
-  {
-   "series": "KXHIGHTHOU",
-   "kind": "high",
-   "title": "Daily High Temperature Houston",
-   "cli": "HOU",
-   "asos": "HOU",
-   "offset": 6,
-   "aliases": []
-  },
-  {
-   "series": "KXHIGHTLV",
-   "kind": "high",
-   "title": "Las Vegas Max Daily Temperature",
-   "cli": "LAS",
-   "asos": "LAS",
-   "offset": 8,
-   "aliases": []
-  },
-  {
-   "series": "KXHIGHTDAL",
-   "kind": "high",
-   "title": "Dallas Maximum Temperature",
-   "cli": "DFW",
-   "asos": "DFW",
-   "offset": 6,
-   "aliases": []
-  },
-  {
-   "series": "KXLOWTCHI",
-   "kind": "low",
-   "title": "Lowest Temperature Chicago",
-   "cli": "MDW",
-   "asos": "MDW",
-   "offset": 6,
-   "aliases": []
-  },
-  {
-   "series": "KXLOWTNOLA",
-   "kind": "low",
-   "title": "NOLA Low Temperature",
-   "cli": "MSY",
-   "asos": "MSY",
-   "offset": 6,
-   "aliases": []
-  },
-  {
-   "series": "KXLOWTEWR",
-   "kind": "low",
-   "title": "Newark, NJ (EWR) Daily Low Temp",
-   "cli": "EWR",
-   "asos": "EWR",
-   "offset": 5,
-   "aliases": []
-  },
-  {
-   "series": "KXHIGHTOKC",
-   "kind": "high",
-   "title": "Oklahoma City Maximum High Temperature",
-   "cli": "OKC",
-   "asos": "OKC",
-   "offset": 6,
-   "aliases": []
-  },
-  {
-   "series": "KXHIGHTDC",
-   "kind": "high",
-   "title": "Washington DC Daily Max Temp",
-   "cli": "DCA",
-   "asos": "DCA",
-   "offset": 5,
-   "aliases": []
-  },
-  {
-   "series": "KXHIGHMIA",
-   "kind": "high",
-   "title": "Highest temperature in Miami",
-   "cli": "MIA",
-   "asos": "MIA",
-   "offset": 5,
-   "aliases": [
-    "HIGHMIA"
-   ]
-  },
-  {
-   "series": "KXHIGHTORL",
-   "kind": "high",
-   "title": "Highest temperature in Orlando",
-   "cli": "MCO",
-   "asos": "MCO",
-   "offset": 5,
-   "aliases": []
-  },
-  {
-   "series": "KXHIGHNY",
-   "kind": "high",
-   "title": "Highest temperature in NYC",
-   "cli": "NYC",
-   "asos": "NYC",
-   "offset": 5,
-   "aliases": [
-    "HIGHNY"
-   ]
-  },
-  {
-   "series": "KXLOWTDAL",
-   "kind": "low",
-   "title": "Lowest temperature Dallas",
-   "cli": "DFW",
-   "asos": "DFW",
-   "offset": 6,
-   "aliases": []
-  },
-  {
-   "series": "KXLOWTMIN",
-   "kind": "low",
-   "title": "Low temperature Minneapolis",
-   "cli": "MSP",
-   "asos": "MSP",
-   "offset": 6,
-   "aliases": []
-  },
   {
    "series": "KXLOWTTTN",
    "kind": "low",
@@ -276,9 +11,9 @@
    "aliases": []
   },
   {
-   "series": "KXLOWTSFO",
-   "kind": "low",
-   "title": "Lowest Temperature San Francisco",
+   "series": "KXHIGHTSFO",
+   "kind": "high",
+   "title": "San Francisco High Temperature Daily",
    "cli": "SFO",
    "asos": "SFO",
    "offset": 8,
@@ -294,6 +29,80 @@
    "aliases": []
   },
   {
+   "series": "KXHIGHTLV",
+   "kind": "high",
+   "title": "Las Vegas Max Daily Temperature",
+   "cli": "LAS",
+   "asos": "LAS",
+   "offset": 8,
+   "aliases": []
+  },
+  {
+   "series": "KXLOWTNYC",
+   "kind": "low",
+   "title": "Lowest temperature in NYC",
+   "cli": "NYC",
+   "asos": "NYC",
+   "offset": 5,
+   "aliases": []
+  },
+  {
+   "series": "KXHIGHMIA",
+   "kind": "high",
+   "title": "Highest temperature in Miami",
+   "cli": "MIA",
+   "asos": "MIA",
+   "offset": 5,
+   "aliases": [
+    "HIGHMIA"
+   ]
+  },
+  {
+   "series": "KXHIGHTOKC",
+   "kind": "high",
+   "title": "Oklahoma City Maximum High Temperature",
+   "cli": "OKC",
+   "asos": "OKC",
+   "offset": 6,
+   "aliases": []
+  },
+  {
+   "series": "KXLOWTATL",
+   "kind": "low",
+   "title": "Low Temperature Atlanta",
+   "cli": "ATL",
+   "asos": "ATL",
+   "offset": 5,
+   "aliases": []
+  },
+  {
+   "series": "KXLOWTDEN",
+   "kind": "low",
+   "title": "Lowest temperature in Denver",
+   "cli": "DEN",
+   "asos": "DEN",
+   "offset": 7,
+   "aliases": []
+  },
+  {
+   "series": "KXHIGHTTTN",
+   "kind": "high",
+   "title": "Trenton, NJ Daily Max Temp",
+   "cli": "TTN",
+   "asos": "TTN",
+   "offset": 5,
+   "aliases": []
+  },
+  {
+   "series": "KXHIGHTSDF",
+   "kind": "high",
+   "title": "HIGHEST Temperature Louisville",
+   "cli": "SDF",
+   "asos": "SDF",
+   "offset": 5,
+   "aliases": []
+  },
+  {
    "series": "KXHIGHTSATX",
    "kind": "high",
    "title": "San Antonio Daily Maximum Temperature",
@@ -303,22 +112,92 @@
    "aliases": []
   },
   {
-   "series": "KXHIGHAUS",
-   "kind": "high",
-   "title": "Highest temperature in Austin",
+   "series": "KXLOWTAUS",
+   "kind": "low",
+   "title": "Lowest temperature in Austin",
    "cli": "AUS",
    "asos": "AUS",
    "offset": 6,
-   "aliases": [
-    "HIGHAUS"
-   ]
+   "aliases": []
   },
   {
-   "series": "KXLOWTNYC",
+   "series": "KXHIGHPHIL",
+   "kind": "high",
+   "title": "Highest temperature in Philadelphia",
+   "cli": "PHL",
+   "asos": "PHL",
+   "offset": 5,
+   "aliases": []
+  },
+  {
+   "series": "KXHIGHDEN",
+   "kind": "high",
+   "title": "Highest temperature in Denver",
+   "cli": "DEN",
+   "asos": "DEN",
+   "offset": 7,
+   "aliases": []
+  },
+  {
+   "series": "KXHIGHTBOS",
+   "kind": "high",
+   "title": "Boston Maximum Daily Temperature",
+   "cli": "BOS",
+   "asos": "BOS",
+   "offset": 5,
+   "aliases": []
+  },
+  {
+   "series": "KXLOWTBOS",
    "kind": "low",
-   "title": "Lowest temperature in NYC",
-   "cli": "NYC",
-   "asos": "NYC",
+   "title": "Low Temperature Boston",
+   "cli": "BOS",
+   "asos": "BOS",
+   "offset": 5,
+   "aliases": []
+  },
+  {
+   "series": "KXHIGHTPHX",
+   "kind": "high",
+   "title": "Phoenix High Temperature Daily",
+   "cli": "PHX",
+   "asos": "PHX",
+   "offset": 7,
+   "aliases": []
+  },
+  {
+   "series": "KXLOWTSFO",
+   "kind": "low",
+   "title": "Lowest Temperature San Francisco",
+   "cli": "SFO",
+   "asos": "SFO",
+   "offset": 8,
+   "aliases": []
+  },
+  {
+   "series": "KXLOWTSDF",
+   "kind": "low",
+   "title": "Lowest Temperature SDF",
+   "cli": "SDF",
+   "asos": "SDF",
+   "offset": 5,
+   "aliases": []
+  },
+  {
+   "series": "KXLOWTMIA",
+   "kind": "low",
+   "title": "Lowest temperature in Miami",
+   "cli": "MIA",
+   "asos": "MIA",
+   "offset": 5,
+   "aliases": []
+  },
+  {
+   "series": "KXLOWTEWR",
+   "kind": "low",
+   "title": "Newark, NJ (EWR) Daily Low Temp",
+   "cli": "EWR",
+   "asos": "EWR",
    "offset": 5,
    "aliases": []
   },
@@ -332,12 +211,48 @@
    "aliases": []
   },
   {
-   "series": "KXLOWTSAN",
+   "series": "KXLOWTORL",
    "kind": "low",
-   "title": "Low Temperature San Diego",
-   "cli": "SAN",
-   "asos": "SAN",
-   "offset": 8,
+   "title": "Lowest temperature in Orlando",
+   "cli": "MCO",
+   "asos": "MCO",
+   "offset": 5,
+   "aliases": []
+  },
+  {
+   "series": "KXHIGHTORL",
+   "kind": "high",
+   "title": "Highest temperature in Orlando",
+   "cli": "MCO",
+   "asos": "MCO",
+   "offset": 5,
+   "aliases": []
+  },
+  {
+   "series": "KXLOWTHOU",
+   "kind": "low",
+   "title": "Low Temperature Houston",
+   "cli": "HOU",
+   "asos": "HOU",
+   "offset": 6,
+   "aliases": []
+  },
+  {
+   "series": "KXLOWTDAL",
+   "kind": "low",
+   "title": "Lowest temperature Dallas",
+   "cli": "DFW",
+   "asos": "DFW",
+   "offset": 6,
+   "aliases": []
+  },
+  {
+   "series": "KXHIGHTATL",
+   "kind": "high",
+   "title": "Atlanta Max Temperature",
+   "cli": "ATL",
+   "asos": "ATL",
+   "offset": 5,
    "aliases": []
   },
   {
@@ -346,33 +261,6 @@
    "title": "Newark, NJ (EWR) Daily Max Temp",
    "cli": "EWR",
    "asos": "EWR",
-   "offset": 5,
-   "aliases": []
-  },
-  {
-   "series": "KXHIGHTSEA",
-   "kind": "high",
-   "title": "Seattle Maximum Temperature Daily",
-   "cli": "SEA",
-   "asos": "SEA",
-   "offset": 8,
-   "aliases": []
-  },
-  {
-   "series": "KXHIGHTPHX",
-   "kind": "high",
-   "title": "Phoenix High Temperature Daily",
-   "cli": "PHX",
-   "asos": "PHX",
-   "offset": 7,
-   "aliases": []
-  },
-  {
-   "series": "KXLOWTSDF",
-   "kind": "low",
-   "title": "Lowest Temperature SDF",
-   "cli": "SDF",
-   "asos": "SDF",
    "offset": 5,
    "aliases": []
   },
@@ -388,12 +276,77 @@
    ]
   },
   {
-   "series": "KXLOWTMIA",
-   "kind": "low",
-   "title": "Lowest temperature in Miami",
-   "cli": "MIA",
-   "asos": "MIA",
+   "series": "KXHIGHTDC",
+   "kind": "high",
+   "title": "Washington DC Daily Max Temp",
+   "cli": "DCA",
+   "asos": "DCA",
    "offset": 5,
+   "aliases": []
+  },
+  {
+   "series": "KXLOWTCHI",
+   "kind": "low",
+   "title": "Lowest Temperature Chicago",
+   "cli": "MDW",
+   "asos": "MDW",
+   "offset": 6,
+   "aliases": []
+  },
+  {
+   "series": "KXLOWTLAX",
+   "kind": "low",
+   "title": "Lowest Temperature in LA",
+   "cli": "LAX",
+   "asos": "LAX",
+   "offset": 8,
+   "aliases": []
+  },
+  {
+   "series": "KXLOWTDC",
+   "kind": "low",
+   "title": "Lowest Temperature DC ",
+   "cli": "DCA",
+   "asos": "DCA",
+   "offset": 5,
+   "aliases": []
+  },
+  {
+   "series": "KXHIGHNY",
+   "kind": "high",
+   "title": "Highest temperature in NYC",
+   "cli": "NYC",
+   "asos": "NYC",
+   "offset": 5,
+   "aliases": [
+    "HIGHNY"
+   ]
+  },
+  {
+   "series": "KXLOWTPHX",
+   "kind": "low",
+   "title": "Low Temperature Phoenix",
+   "cli": "PHX",
+   "asos": "PHX",
+   "offset": 7,
+   "aliases": []
+  },
+  {
+   "series": "KXLOWTSEA",
+   "kind": "low",
+   "title": "Low Temperature Seattle",
+   "cli": "SEA",
+   "asos": "SEA",
+   "offset": 8,
+   "aliases": []
+  },
+  {
+   "series": "KXLOWTMIN",
+   "kind": "low",
+   "title": "Low temperature Minneapolis",
+   "cli": "MSP",
+   "asos": "MSP",
+   "offset": 6,
    "aliases": []
   },
   {
@@ -402,6 +355,71 @@
    "title": "Highest temperature in Los Angeles",
    "cli": "LAX",
    "asos": "LAX",
+   "offset": 8,
+   "aliases": []
+  },
+  {
+   "series": "KXHIGHTSAN",
+   "kind": "high",
+   "title": "High Temperature San Diego",
+   "cli": "SAN",
+   "asos": "SAN",
+   "offset": 8,
+   "aliases": []
+  },
+  {
+   "series": "KXHIGHTMIN",
+   "kind": "high",
+   "title": "Minneapolis Daily High Temperature",
+   "cli": "MSP",
+   "asos": "MSP",
+   "offset": 6,
+   "aliases": []
+  },
+  {
+   "series": "KXHIGHTHOU",
+   "kind": "high",
+   "title": "Daily High Temperature Houston",
+   "cli": "HOU",
+   "asos": "HOU",
+   "offset": 6,
+   "aliases": []
+  },
+  {
+   "series": "KXHIGHAUS",
+   "kind": "high",
+   "title": "Highest temperature in Austin",
+   "cli": "AUS",
+   "asos": "AUS",
+   "offset": 6,
+   "aliases": [
+    "HIGHAUS"
+   ]
+  },
+  {
+   "series": "KXLOWTSAN",
+   "kind": "low",
+   "title": "Low Temperature San Diego",
+   "cli": "SAN",
+   "asos": "SAN",
+   "offset": 8,
+   "aliases": []
+  },
+  {
+   "series": "KXLOWTNOLA",
+   "kind": "low",
+   "title": "NOLA Low Temperature",
+   "cli": "MSY",
+   "asos": "MSY",
+   "offset": 6,
+   "aliases": []
+  },
+  {
+   "series": "KXHIGHTSEA",
+   "kind": "high",
+   "title": "Seattle Maximum Temperature Daily",
+   "cli": "SEA",
+   "asos": "SEA",
    "offset": 8,
    "aliases": []
   },
@@ -424,267 +442,42 @@
    "aliases": []
   },
   {
-   "series": "KXHIGHTSFO",
+   "series": "KXHIGHTDAL",
    "kind": "high",
-   "title": "San Francisco High Temperature Daily",
-   "cli": "SFO",
-   "asos": "SFO",
-   "offset": 8,
-   "aliases": []
-  },
-  {
-   "series": "KXLOWTSEA",
-   "kind": "low",
-   "title": "Low Temperature Seattle",
-   "cli": "SEA",
-   "asos": "SEA",
-   "offset": 8,
-   "aliases": []
-  },
-  {
-   "series": "KXLOWTPHX",
-   "kind": "low",
-   "title": "Low Temperature Phoenix",
-   "cli": "PHX",
-   "asos": "PHX",
-   "offset": 7,
-   "aliases": []
-  },
-  {
-   "series": "KXHIGHTSDF",
-   "kind": "high",
-   "title": "HIGHEST Temperature Louisville",
-   "cli": "SDF",
-   "asos": "SDF",
-   "offset": 5,
-   "aliases": []
-  }
- ],
- "all": [
-  {
-   "series": "KXLOWTLTFM",
-   "kind": "low",
-   "title": "Daily low temp Istanbul",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "HIGHCHI",
-   "kind": "high",
-   "title": "Highest temperature in Chicago",
-   "cli": "MDW",
+   "title": "Dallas Maximum Temperature",
+   "cli": "DFW",
+   "asos": "DFW",
    "offset": 6,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXHIGHPHIL",
-   "kind": "high",
-   "title": "Highest temperature in Philadelphia",
-   "cli": "PHL",
-   "offset": 5,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXLOWTHOU",
-   "kind": "low",
-   "title": "Low Temperature Houston",
-   "cli": "HOU",
-   "offset": 6,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXHIGHTTTN",
-   "kind": "high",
-   "title": "Trenton, NJ Daily Max Temp",
-   "cli": "TTN",
-   "offset": 5,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXHIGHTMIN",
-   "kind": "high",
-   "title": "Minneapolis Daily High Temperature",
-   "cli": "MSP",
-   "offset": 6,
-   "active": true,
-   "fahrenheit": true
+   "aliases": []
   },
   {
    "series": "KXLOWTLV",
    "kind": "low",
    "title": "Las Vegas Daily Low Temperature",
    "cli": "LAS",
+   "asos": "LAS",
    "offset": 8,
-   "active": true,
-   "fahrenheit": true
-  },
+   "aliases": []
+  }
+ ],
+ "all": [
   {
-   "series": "KXLOWTDEN",
+   "series": "KXLOWMIA",
    "kind": "low",
-   "title": "Lowest temperature in Denver",
-   "cli": "DEN",
-   "offset": 7,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXLOWTKSAN",
-   "kind": "low",
-   "title": "Low Temperature San Diego",
+   "title": "Lowest temperature in Miami",
    "cli": null,
    "offset": null,
    "active": false,
    "fahrenheit": false
   },
   {
-   "series": "HIGHMIA",
-   "kind": "high",
-   "title": "Highest temperature in Miami",
-   "cli": "MIA",
-   "offset": 5,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWTBOS",
+   "series": "KXLOWTTTN",
    "kind": "low",
-   "title": "Low Temperature Boston",
-   "cli": "BOS",
+   "title": "Trenton Daily low temp ",
+   "cli": "TTN",
    "offset": 5,
    "active": true,
    "fahrenheit": true
-  },
-  {
-   "series": "KXHIGHTSBGR",
-   "kind": "high",
-   "title": "Daly high temp Sao Paulo",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXHIGHDEN",
-   "kind": "high",
-   "title": "Highest temperature in Denver",
-   "cli": "DEN",
-   "offset": 7,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXHIGHTZSPD",
-   "kind": "high",
-   "title": "Daily high temp Shanghai",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWTEDDB",
-   "kind": "low",
-   "title": "Daily Low Temp Berlin ",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXHIGHTZBAA",
-   "kind": "high",
-   "title": "Beijing Daily High Temperature",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWAUS",
-   "kind": "low",
-   "title": "Lowest temperature in Austin",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWTDC",
-   "kind": "low",
-   "title": "Lowest Temperature DC ",
-   "cli": "DCA",
-   "offset": 5,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXHIGHTEDDB",
-   "kind": "high",
-   "title": "Daily high temp Berlin",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWTRKSI",
-   "kind": "low",
-   "title": "Daily low temp Seoul",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWPHIL",
-   "kind": "low",
-   "title": "Lowest temperature in Philadelphia",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXHIGHTSAN",
-   "kind": "high",
-   "title": "High Temperature San Diego",
-   "cli": "SAN",
-   "offset": 8,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXLOWTAUS",
-   "kind": "low",
-   "title": "Lowest temperature in Austin",
-   "cli": "AUS",
-   "offset": 6,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXLOWTEHAM",
-   "kind": "low",
-   "title": "Amsterdam Daily Low Temperature",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWTZBAA",
-   "kind": "low",
-   "title": "Beijing Daily Low Temperature",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
   },
   {
    "series": "KXHIGHHOU",
@@ -696,36 +489,9 @@
    "fahrenheit": false
   },
   {
-   "series": "KXLOWTORL",
-   "kind": "low",
-   "title": "Lowest temperature in Orlando",
-   "cli": "MCO",
-   "offset": 5,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXLOWTLAX",
-   "kind": "low",
-   "title": "Lowest Temperature in LA",
-   "cli": "LAX",
-   "offset": 8,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXLOWTATL",
-   "kind": "low",
-   "title": "Low Temperature Atlanta",
-   "cli": "ATL",
-   "offset": 5,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXLOWDEN",
-   "kind": "low",
-   "title": "Lowest temperature in Denver",
+   "series": "KXHIGHTZSPD",
+   "kind": "high",
+   "title": "Daily high temp Shanghai",
    "cli": null,
    "offset": null,
    "active": false,
@@ -741,90 +507,36 @@
    "fahrenheit": false
   },
   {
-   "series": "HIGHNY0",
+   "series": "KXHIGHTSFO",
    "kind": "high",
-   "title": "NYC high temperature",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
+   "title": "San Francisco High Temperature Daily",
+   "cli": "SFO",
+   "offset": 8,
+   "active": true,
+   "fahrenheit": true
   },
   {
-   "series": "KXLOWTLSGG",
+   "series": "KXLOWTPHIL",
    "kind": "low",
-   "title": "Daily low temperature Geneva",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXHIGHTLSGG",
-   "kind": "high",
-   "title": "Daily high temp Geneva",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXHIGHTATL",
-   "kind": "high",
-   "title": "Atlanta Max Temperature",
-   "cli": "ATL",
+   "title": "Lowest temperature in Philadelphia",
+   "cli": "PHL",
    "offset": 5,
    "active": true,
    "fahrenheit": true
   },
   {
-   "series": "KXHIGHTBOS",
+   "series": "KXHIGHTWSSS",
    "kind": "high",
-   "title": "Boston Maximum Daily Temperature",
-   "cli": "BOS",
-   "offset": 5,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXLOWTVHHH",
-   "kind": "low",
-   "title": "Daily low temp Hong Kong",
+   "title": "Daily high temp Singapore",
    "cli": null,
    "offset": null,
    "active": false,
    "fahrenheit": false
   },
   {
-   "series": "KXHIGHTHOU",
+   "series": "KXHIGHTSBGR",
    "kind": "high",
-   "title": "Daily High Temperature Houston",
-   "cli": "HOU",
-   "offset": 6,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXLOWTCYYZ",
-   "kind": "low",
-   "title": "Daily low temp Toronto",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "HIGHAUS",
-   "kind": "high",
-   "title": "Highest temperature in Austin",
-   "cli": "AUS",
-   "offset": 6,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWTMMMX",
-   "kind": "low",
-   "title": "Daily low temp Mexico City",
+   "title": "Daly high temp Sao Paulo",
    "cli": null,
    "offset": null,
    "active": false,
@@ -840,13 +552,175 @@
    "fahrenheit": true
   },
   {
-   "series": "KXHIGHTDAL",
+   "series": "KXLOWTNYC",
+   "kind": "low",
+   "title": "Lowest temperature in NYC",
+   "cli": "NYC",
+   "offset": 5,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXHIGHTMMMX",
    "kind": "high",
-   "title": "Dallas Maximum Temperature",
-   "cli": "DFW",
+   "title": "Daily high temp Mexico City",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXHIGHTYSSY",
+   "kind": "high",
+   "title": "Daily high temp Sydney",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXHIGHMIA",
+   "kind": "high",
+   "title": "Highest temperature in Miami",
+   "cli": "MIA",
+   "offset": 5,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXHIGHTOKC",
+   "kind": "high",
+   "title": "Oklahoma City Maximum High Temperature",
+   "cli": "OKC",
    "offset": 6,
    "active": true,
    "fahrenheit": true
+  },
+  {
+   "series": "KXHIGHTVABB",
+   "kind": "high",
+   "title": "Daily high temp Mumbai",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXLOWTATL",
+   "kind": "low",
+   "title": "Low Temperature Atlanta",
+   "cli": "ATL",
+   "offset": 5,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXLOWTEBBR",
+   "kind": "low",
+   "title": "Daily low temp Brussels",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXLOWTDEN",
+   "kind": "low",
+   "title": "Lowest temperature in Denver",
+   "cli": "DEN",
+   "offset": 7,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXHIGHTRJTT",
+   "kind": "high",
+   "title": "Daily high temp Tokyo",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXHIGHTTTN",
+   "kind": "high",
+   "title": "Trenton, NJ Daily Max Temp",
+   "cli": "TTN",
+   "offset": 5,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXLOWTEHAM",
+   "kind": "low",
+   "title": "Amsterdam Daily Low Temperature",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "HIGHAUS",
+   "kind": "high",
+   "title": "Highest temperature in Austin",
+   "cli": "AUS",
+   "offset": 6,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXHIGHTSDF",
+   "kind": "high",
+   "title": "HIGHEST Temperature Louisville",
+   "cli": "SDF",
+   "offset": 5,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXHIGHTKSAN",
+   "kind": "high",
+   "title": "Daily High Temperature San Diego",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXHIGHTSATX",
+   "kind": "high",
+   "title": "San Antonio Daily Maximum Temperature",
+   "cli": "SAT",
+   "offset": 6,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXLOWTAUS",
+   "kind": "low",
+   "title": "Lowest temperature in Austin",
+   "cli": "AUS",
+   "offset": 6,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXHIGHPHIL",
+   "kind": "high",
+   "title": "Highest temperature in Philadelphia",
+   "cli": "PHL",
+   "offset": 5,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXLOWTZSPD",
+   "kind": "low",
+   "title": "Daily low temp Shanghai",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
   },
   {
    "series": "KXLOWNY",
@@ -858,67 +732,103 @@
    "fahrenheit": false
   },
   {
-   "series": "KXLOWTCHI",
-   "kind": "low",
-   "title": "Lowest Temperature Chicago",
-   "cli": "MDW",
-   "offset": 6,
+   "series": "KXHIGHDEN",
+   "kind": "high",
+   "title": "Highest temperature in Denver",
+   "cli": "DEN",
+   "offset": 7,
    "active": true,
    "fahrenheit": true
   },
   {
-   "series": "KXHIGHTLFPG",
+   "series": "KXHIGHTBOS",
    "kind": "high",
-   "title": "Daily high temp Paris",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWTOMDB",
-   "kind": "low",
-   "title": "Daily low temp Dubai",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWTNOLA",
-   "kind": "low",
-   "title": "NOLA Low Temperature",
-   "cli": "MSY",
-   "offset": 6,
+   "title": "Boston Maximum Daily Temperature",
+   "cli": "BOS",
+   "offset": 5,
    "active": true,
    "fahrenheit": true
   },
   {
-   "series": "KXLOWTWSSS",
+   "series": "KXLOWTBOS",
    "kind": "low",
-   "title": "Daily low temp Singapore",
+   "title": "Low Temperature Boston",
+   "cli": "BOS",
+   "offset": 5,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXLOWLAX",
+   "kind": "low",
+   "title": "Lowest temperature in Los Angeles",
    "cli": null,
    "offset": null,
    "active": false,
    "fahrenheit": false
   },
   {
-   "series": "KXLOWTYSSY",
+   "series": "KXLOWTEGLL",
    "kind": "low",
-   "title": "Daily low temp Sydney",
+   "title": "Daily low temp London",
    "cli": null,
    "offset": null,
    "active": false,
    "fahrenheit": false
   },
   {
-   "series": "KXHIGHTWSSS",
+   "series": "KXLOWTLTFM",
+   "kind": "low",
+   "title": "Daily low temp Istanbul",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXHIGHTPHX",
    "kind": "high",
-   "title": "Daily high temp Singapore",
+   "title": "Phoenix High Temperature Daily",
+   "cli": "PHX",
+   "offset": 7,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "HIGHNY0",
+   "kind": "high",
+   "title": "NYC high temperature",
    "cli": null,
    "offset": null,
    "active": false,
    "fahrenheit": false
+  },
+  {
+   "series": "KXLOWTSFO",
+   "kind": "low",
+   "title": "Lowest Temperature San Francisco",
+   "cli": "SFO",
+   "offset": 8,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXLOWTSDF",
+   "kind": "low",
+   "title": "Lowest Temperature SDF",
+   "cli": "SDF",
+   "offset": 5,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXLOWTMIA",
+   "kind": "low",
+   "title": "Lowest temperature in Miami",
+   "cli": "MIA",
+   "offset": 5,
+   "active": true,
+   "fahrenheit": true
   },
   {
    "series": "KXLOWTEWR",
@@ -930,11 +840,299 @@
    "fahrenheit": true
   },
   {
-   "series": "KXHIGHTOKC",
+   "series": "KXLOWTEDDF",
+   "kind": "low",
+   "title": "Daily low temp Frankfurt",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXHIGHTEHAM",
    "kind": "high",
-   "title": "Oklahoma City Maximum High Temperature",
+   "title": "Amsterdam Daily High Temperature",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXLOWTMEM",
+   "kind": "low",
+   "title": "Lowest temperature in Memphis",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXLOWTOKC",
+   "kind": "low",
+   "title": "Low Temperature Oklahoma City",
    "cli": "OKC",
    "offset": 6,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXLOWTLFPG",
+   "kind": "low",
+   "title": "Daily low temp Paris ",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXLOWTORL",
+   "kind": "low",
+   "title": "Lowest temperature in Orlando",
+   "cli": "MCO",
+   "offset": 5,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXHIGHTEGLL",
+   "kind": "high",
+   "title": "Daily high temp London ",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "HIGHCHI",
+   "kind": "high",
+   "title": "Highest temperature in Chicago",
+   "cli": "MDW",
+   "offset": 6,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXHIGHTLFPG",
+   "kind": "high",
+   "title": "Daily high temp Paris",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXLOWTCYYZ",
+   "kind": "low",
+   "title": "Daily low temp Toronto",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXHIGHTORL",
+   "kind": "high",
+   "title": "Highest temperature in Orlando",
+   "cli": "MCO",
+   "offset": 5,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXLOWTKSAN",
+   "kind": "low",
+   "title": "Low Temperature San Diego",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXLOWTEDDB",
+   "kind": "low",
+   "title": "Daily Low Temp Berlin ",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "HIGHMIA",
+   "kind": "high",
+   "title": "Highest temperature in Miami",
+   "cli": "MIA",
+   "offset": 5,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXHIGHTVHHH",
+   "kind": "high",
+   "title": "Daily high temp Hong Kong",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXLOWTHOU",
+   "kind": "low",
+   "title": "Low Temperature Houston",
+   "cli": "HOU",
+   "offset": 6,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXLOWTDAL",
+   "kind": "low",
+   "title": "Lowest temperature Dallas",
+   "cli": "DFW",
+   "offset": 6,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXHIGHTATL",
+   "kind": "high",
+   "title": "Atlanta Max Temperature",
+   "cli": "ATL",
+   "offset": 5,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXHIGHTEWR",
+   "kind": "high",
+   "title": "Newark, NJ (EWR) Daily Max Temp",
+   "cli": "EWR",
+   "offset": 5,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXHIGHCHI",
+   "kind": "high",
+   "title": "Highest temperature in Chicago",
+   "cli": "MDW",
+   "offset": 6,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXLOWTMMMX",
+   "kind": "low",
+   "title": "Daily low temp Mexico City",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXHIGHTDC",
+   "kind": "high",
+   "title": "Washington DC Daily Max Temp",
+   "cli": "DCA",
+   "offset": 5,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXLOWTCHI",
+   "kind": "low",
+   "title": "Lowest Temperature Chicago",
+   "cli": "MDW",
+   "offset": 6,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXHIGHTLSGG",
+   "kind": "high",
+   "title": "Daily high temp Geneva",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXLOWPHIL",
+   "kind": "low",
+   "title": "Lowest temperature in Philadelphia",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXHIGHTLTFM",
+   "kind": "high",
+   "title": "Daily high temp Istanbul",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXLOWTLAX",
+   "kind": "low",
+   "title": "Lowest Temperature in LA",
+   "cli": "LAX",
+   "offset": 8,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXLOWTDC",
+   "kind": "low",
+   "title": "Lowest Temperature DC ",
+   "cli": "DCA",
+   "offset": 5,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXHIGHNY",
+   "kind": "high",
+   "title": "Highest temperature in NYC",
+   "cli": "NYC",
+   "offset": 5,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXLOWTZBAA",
+   "kind": "low",
+   "title": "Beijing Daily Low Temperature",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXLOWTWSSS",
+   "kind": "low",
+   "title": "Daily low temp Singapore",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXLOWTPHX",
+   "kind": "low",
+   "title": "Low Temperature Phoenix",
+   "cli": "PHX",
+   "offset": 7,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXLOWTSEA",
+   "kind": "low",
+   "title": "Low Temperature Seattle",
+   "cli": "SEA",
+   "offset": 8,
    "active": true,
    "fahrenheit": true
   },
@@ -957,69 +1155,6 @@
    "fahrenheit": false
   },
   {
-   "series": "KXHIGHTDC",
-   "kind": "high",
-   "title": "Washington DC Daily Max Temp",
-   "cli": "DCA",
-   "offset": 5,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXHIGHMIA",
-   "kind": "high",
-   "title": "Highest temperature in Miami",
-   "cli": "MIA",
-   "offset": 5,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXLOWTEDDF",
-   "kind": "low",
-   "title": "Daily low temp Frankfurt",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWTLFPG",
-   "kind": "low",
-   "title": "Daily low temp Paris ",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXHIGHTORL",
-   "kind": "high",
-   "title": "Highest temperature in Orlando",
-   "cli": "MCO",
-   "offset": 5,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXHIGHNY",
-   "kind": "high",
-   "title": "Highest temperature in NYC",
-   "cli": "NYC",
-   "offset": 5,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXLOWTDAL",
-   "kind": "low",
-   "title": "Lowest temperature Dallas",
-   "cli": "DFW",
-   "offset": 6,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
    "series": "KXLOWTMIN",
    "kind": "low",
    "title": "Low temperature Minneapolis",
@@ -1029,27 +1164,27 @@
    "fahrenheit": true
   },
   {
-   "series": "KXLOWTTTN",
+   "series": "KXLOWTLSGG",
    "kind": "low",
-   "title": "Trenton Daily low temp ",
-   "cli": "TTN",
-   "offset": 5,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXLOWCHI",
-   "kind": "low",
-   "title": "Lowest temperature in Chicago",
+   "title": "Daily low temperature Geneva",
    "cli": null,
    "offset": null,
    "active": false,
    "fahrenheit": false
   },
   {
-   "series": "KXHIGHTKSAN",
+   "series": "KXHIGHLAX",
    "kind": "high",
-   "title": "Daily High Temperature San Diego",
+   "title": "Highest temperature in Los Angeles",
+   "cli": "LAX",
+   "offset": 8,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXHIGHTZBAA",
+   "kind": "high",
+   "title": "Beijing Daily High Temperature",
    "cli": null,
    "offset": null,
    "active": false,
@@ -1065,72 +1200,9 @@
    "fahrenheit": false
   },
   {
-   "series": "KXLOWTSBGR",
-   "kind": "low",
-   "title": "Daily low temp Sao Paulo ",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWNYC",
-   "kind": "low",
-   "title": "Lowest temperature in New York",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWTSFO",
-   "kind": "low",
-   "title": "Lowest Temperature San Francisco",
-   "cli": "SFO",
-   "offset": 8,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXLOWTPHIL",
-   "kind": "low",
-   "title": "Lowest temperature in Philadelphia",
-   "cli": "PHL",
-   "offset": 5,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXHIGHNY0",
+   "series": "KXHIGHTEDDF",
    "kind": "high",
-   "title": "NYC high temperature",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXHIGHTLTFM",
-   "kind": "high",
-   "title": "Daily high temp Istanbul",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXHIGHTSATX",
-   "kind": "high",
-   "title": "San Antonio Daily Maximum Temperature",
-   "cli": "SAT",
-   "offset": 6,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXHIGHTYSSY",
-   "kind": "high",
-   "title": "Daily high temp Sydney",
+   "title": "Daily high temp Frankfurt",
    "cli": null,
    "offset": null,
    "active": false,
@@ -1146,207 +1218,36 @@
    "fahrenheit": false
   },
   {
-   "series": "KXHIGHTRKSI",
+   "series": "KXHIGHTEDDB",
    "kind": "high",
-   "title": "Daily high temp Seoul",
+   "title": "Daily high temp Berlin",
    "cli": null,
    "offset": null,
    "active": false,
    "fahrenheit": false
   },
   {
-   "series": "KXHIGHTEGLL",
+   "series": "KXHIGHTEBBR",
    "kind": "high",
-   "title": "Daily high temp London ",
+   "title": "Daily high temp Brussels",
    "cli": null,
    "offset": null,
    "active": false,
    "fahrenheit": false
   },
   {
-   "series": "KXHIGHAUS",
+   "series": "KXHIGHTSAN",
    "kind": "high",
-   "title": "Highest temperature in Austin",
-   "cli": "AUS",
-   "offset": 6,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXHIGHTRJTT",
-   "kind": "high",
-   "title": "Daily high temp Tokyo",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWTEGLL",
-   "kind": "low",
-   "title": "Daily low temp London",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWTNYC",
-   "kind": "low",
-   "title": "Lowest temperature in NYC",
-   "cli": "NYC",
-   "offset": 5,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXHIGHTVABB",
-   "kind": "high",
-   "title": "Daily high temp Mumbai",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWTOKC",
-   "kind": "low",
-   "title": "Low Temperature Oklahoma City",
-   "cli": "OKC",
-   "offset": 6,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXLOWTSAN",
-   "kind": "low",
-   "title": "Low Temperature San Diego",
+   "title": "High Temperature San Diego",
    "cli": "SAN",
    "offset": 8,
    "active": true,
    "fahrenheit": true
   },
   {
-   "series": "KXHIGHTEWR",
-   "kind": "high",
-   "title": "Newark, NJ (EWR) Daily Max Temp",
-   "cli": "EWR",
-   "offset": 5,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXHIGHTSEA",
-   "kind": "high",
-   "title": "Seattle Maximum Temperature Daily",
-   "cli": "SEA",
-   "offset": 8,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXHIGHTPHX",
-   "kind": "high",
-   "title": "Phoenix High Temperature Daily",
-   "cli": "PHX",
-   "offset": 7,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXLOWTSDF",
+   "series": "KXLOWTYSSY",
    "kind": "low",
-   "title": "Lowest Temperature SDF",
-   "cli": "SDF",
-   "offset": 5,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXHIGHCHI",
-   "kind": "high",
-   "title": "Highest temperature in Chicago",
-   "cli": "MDW",
-   "offset": 6,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXHIGHTEDDF",
-   "kind": "high",
-   "title": "Daily high temp Frankfurt",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWTMIA",
-   "kind": "low",
-   "title": "Lowest temperature in Miami",
-   "cli": "MIA",
-   "offset": 5,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXHIGHLAX",
-   "kind": "high",
-   "title": "Highest temperature in Los Angeles",
-   "cli": "LAX",
-   "offset": 8,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXLOWTZSPD",
-   "kind": "low",
-   "title": "Daily low temp Shanghai",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWTSATX",
-   "kind": "low",
-   "title": "Lowest Temperature SATX",
-   "cli": "SAT",
-   "offset": 6,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXLOWTRJTT",
-   "kind": "low",
-   "title": "Daily low temp Tokyo",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXHIGHTNOLA",
-   "kind": "high",
-   "title": "New Orleans Max temp Daily",
-   "cli": "MSY",
-   "offset": 6,
-   "active": true,
-   "fahrenheit": true
-  },
-  {
-   "series": "KXHIGHTMMMX",
-   "kind": "high",
-   "title": "Daily high temp Mexico City",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXHIGHTOMDB",
-   "kind": "high",
-   "title": "Daily high temp Dubai",
+   "title": "Daily low temp Sydney",
    "cli": null,
    "offset": null,
    "active": false,
@@ -1362,101 +1263,200 @@
    "fahrenheit": false
   },
   {
-   "series": "KXLOWTMEM",
-   "kind": "low",
-   "title": "Lowest temperature in Memphis",
+   "series": "KXHIGHTOMDB",
+   "kind": "high",
+   "title": "Daily high temp Dubai",
    "cli": null,
    "offset": null,
    "active": false,
    "fahrenheit": false
   },
   {
-   "series": "KXHIGHTSFO",
+   "series": "KXHIGHTMIN",
    "kind": "high",
-   "title": "San Francisco High Temperature Daily",
-   "cli": "SFO",
+   "title": "Minneapolis Daily High Temperature",
+   "cli": "MSP",
+   "offset": 6,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXHIGHTHOU",
+   "kind": "high",
+   "title": "Daily High Temperature Houston",
+   "cli": "HOU",
+   "offset": 6,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXLOWCHI",
+   "kind": "low",
+   "title": "Lowest temperature in Chicago",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXHIGHAUS",
+   "kind": "high",
+   "title": "Highest temperature in Austin",
+   "cli": "AUS",
+   "offset": 6,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXHIGHTRKSI",
+   "kind": "high",
+   "title": "Daily high temp Seoul",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXLOWTSAN",
+   "kind": "low",
+   "title": "Low Temperature San Diego",
+   "cli": "SAN",
    "offset": 8,
    "active": true,
    "fahrenheit": true
   },
   {
-   "series": "KXHIGHTEBBR",
-   "kind": "high",
-   "title": "Daily high temp Brussels",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWTEBBR",
+   "series": "KXLOWTNOLA",
    "kind": "low",
-   "title": "Daily low temp Brussels",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
+   "title": "NOLA Low Temperature",
+   "cli": "MSY",
+   "offset": 6,
+   "active": true,
+   "fahrenheit": true
   },
   {
-   "series": "KXHIGHTVHHH",
-   "kind": "high",
-   "title": "Daily high temp Hong Kong",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWTSEA",
+   "series": "KXLOWNYC",
    "kind": "low",
-   "title": "Low Temperature Seattle",
+   "title": "Lowest temperature in New York",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXLOWTRJTT",
+   "kind": "low",
+   "title": "Daily low temp Tokyo",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXHIGHTSEA",
+   "kind": "high",
+   "title": "Seattle Maximum Temperature Daily",
    "cli": "SEA",
    "offset": 8,
    "active": true,
    "fahrenheit": true
   },
   {
-   "series": "KXLOWLAX",
+   "series": "KXLOWTSATX",
    "kind": "low",
-   "title": "Lowest temperature in Los Angeles",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXHIGHTEHAM",
-   "kind": "high",
-   "title": "Amsterdam Daily High Temperature",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWMIA",
-   "kind": "low",
-   "title": "Lowest temperature in Miami",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
-  },
-  {
-   "series": "KXLOWTPHX",
-   "kind": "low",
-   "title": "Low Temperature Phoenix",
-   "cli": "PHX",
-   "offset": 7,
+   "title": "Lowest Temperature SATX",
+   "cli": "SAT",
+   "offset": 6,
    "active": true,
    "fahrenheit": true
   },
   {
-   "series": "KXHIGHTSDF",
+   "series": "KXLOWTRKSI",
+   "kind": "low",
+   "title": "Daily low temp Seoul",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXLOWDEN",
+   "kind": "low",
+   "title": "Lowest temperature in Denver",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXLOWTVHHH",
+   "kind": "low",
+   "title": "Daily low temp Hong Kong",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXHIGHTNOLA",
    "kind": "high",
-   "title": "HIGHEST Temperature Louisville",
-   "cli": "SDF",
-   "offset": 5,
+   "title": "New Orleans Max temp Daily",
+   "cli": "MSY",
+   "offset": 6,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXLOWTSBGR",
+   "kind": "low",
+   "title": "Daily low temp Sao Paulo ",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXHIGHTDAL",
+   "kind": "high",
+   "title": "Dallas Maximum Temperature",
+   "cli": "DFW",
+   "offset": 6,
+   "active": true,
+   "fahrenheit": true
+  },
+  {
+   "series": "KXLOWAUS",
+   "kind": "low",
+   "title": "Lowest temperature in Austin",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXLOWTOMDB",
+   "kind": "low",
+   "title": "Daily low temp Dubai",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXHIGHNY0",
+   "kind": "high",
+   "title": "NYC high temperature",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
+   "series": "KXLOWTLV",
+   "kind": "low",
+   "title": "Las Vegas Daily Low Temperature",
+   "cli": "LAS",
+   "offset": 8,
    "active": true,
    "fahrenheit": true
   }
