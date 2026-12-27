@@ -1,5 +1,5 @@
 {
- "built": 1798309872756,
+ "built": 1798396892033,
  "stake": {
   "base": 10,
   "step": 2,
@@ -39,15 +39,15 @@
    ],
    "passed": true,
    "passedOneWindow": true,
-   "marketDays": 378,
+   "marketDays": 379,
    "testRange": [
-    "2026-07-27",
-    "2026-12-25"
+    "2026-07-28",
+    "2026-12-26"
    ],
    "train": {
-    "n": 168,
-    "winRate": 0.8571428571428571,
-    "dollars": 202.66,
+    "n": 169,
+    "winRate": 0.8579881656804734,
+    "dollars": 203.69,
     "worstDollars": -10.35
    },
    "test": {
@@ -66,8 +66,8 @@
     "minAsk": 40,
     "side": "both",
     "maxPerDay": 3,
-    "calA": 1.1113796421054334,
-    "calB": 0.030936446171312817
+    "calA": 1.1135621180714976,
+    "calB": 0.03162828947413305
    },
    "perTradeCents": 97.1
   },
@@ -82,7 +82,7 @@
     {
      "n": 34,
      "winRate": 0.7941176470588235,
-     "dollars": -33.34
+     "dollars": -33.44
     },
     {
      "n": 29,
@@ -92,21 +92,21 @@
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 378,
+   "marketDays": 379,
    "testRange": [
-    "2026-07-27",
-    "2026-12-25"
+    "2026-07-28",
+    "2026-12-26"
    ],
    "train": {
     "n": 131,
     "winRate": 0.8702290076335878,
-    "dollars": 113.19,
-    "worstDollars": -10.42
+    "dollars": 113.58,
+    "worstDollars": -10.3
    },
    "test": {
     "n": 63,
     "winRate": 0.7301587301587301,
-    "dollars": 250.09,
+    "dollars": 249.99,
     "worstDollars": -10.44,
     "days": 31
    },
@@ -119,10 +119,10 @@
     "minAsk": 3,
     "side": "both",
     "maxPerDay": 3,
-    "calA": 0.9509844169936398,
-    "calB": -0.050418469718822106
+    "calA": 0.9533579790907648,
+    "calB": -0.048448201905320974
    },
-   "perTradeCents": 397
+   "perTradeCents": 396.8
   },
   {
    "series": "KXHIGHPHIL",
@@ -134,34 +134,34 @@
    "halves": [
     {
      "n": 204,
-     "winRate": 0.75,
-     "dollars": -34.1
+     "winRate": 0.7549019607843137,
+     "dollars": -15.88
     },
     {
-     "n": 156,
-     "winRate": 0.8076923076923077,
-     "dollars": 211.64
+     "n": 154,
+     "winRate": 0.8051948051948052,
+     "dollars": 191.4
     }
    ],
    "passed": false,
    "passedOneWindow": true,
-   "marketDays": 766,
+   "marketDays": 767,
    "testRange": [
-    "2026-02-22",
-    "2026-12-25"
+    "2026-02-23",
+    "2026-12-26"
    ],
    "train": {
-    "n": 576,
-    "winRate": 0.7864583333333334,
-    "dollars": 470.93,
+    "n": 577,
+    "winRate": 0.7868284228769498,
+    "dollars": 482.5,
     "worstDollars": -10.67
    },
    "test": {
-    "n": 360,
-    "winRate": 0.775,
-    "dollars": 177.54,
+    "n": 358,
+    "winRate": 0.776536312849162,
+    "dollars": 175.52,
     "worstDollars": -10.67,
-    "days": 209
+    "days": 208
    },
    "rules": {
     "w": 1,
@@ -172,10 +172,10 @@
     "minAsk": 3,
     "side": "both",
     "maxPerDay": 3,
-    "calA": 0.7439652801927422,
-    "calB": -0.256472344822354
+    "calA": 0.7433746529122106,
+    "calB": -0.2569542098321814
    },
-   "perTradeCents": 49.3
+   "perTradeCents": 49
   },
   {
    "series": "KXHIGHTNOLA",
@@ -198,15 +198,15 @@
    ],
    "passed": false,
    "passedOneWindow": true,
-   "marketDays": 346,
+   "marketDays": 347,
    "testRange": [
-    "2026-08-09",
-    "2026-12-25"
+    "2026-08-10",
+    "2026-12-26"
    ],
    "train": {
     "n": 79,
     "winRate": 0.8987341772151899,
-    "dollars": 109.49,
+    "dollars": 110.53,
     "worstDollars": -9.97
    },
    "test": {
@@ -225,8 +225,8 @@
     "minAsk": 40,
     "side": "both",
     "maxPerDay": 3,
-    "calA": 0.8151657602711961,
-    "calB": -0.1797769834174021
+    "calA": 0.8169259090918451,
+    "calB": -0.17815843490431774
    },
    "perTradeCents": 41
   },
@@ -251,10 +251,10 @@
    ],
    "passed": false,
    "passedOneWindow": true,
-   "marketDays": 325,
+   "marketDays": 326,
    "testRange": [
     "2026-08-18",
-    "2026-12-25"
+    "2026-12-26"
    ],
    "train": {
     "n": 373,
@@ -284,57 +284,57 @@
    "perTradeCents": 25
   },
   {
-   "series": "KXHIGHTSFO",
-   "title": "San Francisco High Temperature Daily",
+   "series": "KXHIGHTSATX",
+   "title": "San Antonio Daily Maximum Temperature",
    "kind": "high",
-   "cli": "SFO",
-   "offset": 8,
+   "cli": "SAT",
+   "offset": 6,
    "error": null,
    "halves": [
     {
-     "n": 48,
-     "winRate": 0.875,
-     "dollars": 37.92
+     "n": 46,
+     "winRate": 0.8260869565217391,
+     "dollars": 29.6
     },
     {
-     "n": 53,
-     "winRate": 0.7735849056603774,
-     "dollars": -19.75
+     "n": 46,
+     "winRate": 0.7391304347826086,
+     "dollars": -15.46
     }
    ],
    "passed": false,
    "passedOneWindow": true,
-   "marketDays": 346,
+   "marketDays": 319,
    "testRange": [
-    "2026-08-09",
-    "2026-12-25"
+    "2026-08-21",
+    "2026-12-26"
    ],
    "train": {
-    "n": 135,
-    "winRate": 0.8,
-    "dollars": 97.61,
-    "worstDollars": -10.67
+    "n": 210,
+    "winRate": 0.8047619047619048,
+    "dollars": 211.44,
+    "worstDollars": -10.65
    },
    "test": {
-    "n": 101,
-    "winRate": 0.8217821782178217,
-    "dollars": 18.17,
-    "worstDollars": -9.99,
-    "days": 67
+    "n": 92,
+    "winRate": 0.782608695652174,
+    "dollars": 14.14,
+    "worstDollars": -10.67,
+    "days": 74
    },
    "rules": {
     "w": 0.25,
-    "minProb": 0.8,
+    "minProb": 0.75,
     "minEdge": 1,
     "fromHour": 10,
     "maxAsk": 90,
     "minAsk": 3,
-    "side": "both",
+    "side": "no",
     "maxPerDay": 3,
-    "calA": 0.7344643136179457,
-    "calB": -0.27609712438584966
+    "calA": 0.7513579452168446,
+    "calB": -0.2589326774809424
    },
-   "perTradeCents": 18
+   "perTradeCents": 15.4
   },
   {
    "series": "KXHIGHTPHX",
@@ -346,32 +346,32 @@
    "halves": [
     {
      "n": 87,
-     "winRate": 0.7931034482758621,
-     "dollars": 34.84
+     "winRate": 0.7816091954022989,
+     "dollars": 19.52
     },
     {
-     "n": 82,
-     "winRate": 0.7439024390243902,
-     "dollars": -9.17
+     "n": 83,
+     "winRate": 0.7469879518072289,
+     "dollars": -0.9
     }
    ],
    "passed": false,
    "passedOneWindow": true,
-   "marketDays": 324,
+   "marketDays": 325,
    "testRange": [
-    "2026-08-17",
-    "2026-12-25"
+    "2026-08-18",
+    "2026-12-26"
    ],
    "train": {
-    "n": 328,
-    "winRate": 0.823170731707317,
-    "dollars": 120.74,
+    "n": 329,
+    "winRate": 0.8237082066869301,
+    "dollars": 125.13,
     "worstDollars": -10.42
    },
    "test": {
-    "n": 169,
-    "winRate": 0.7692307692307693,
-    "dollars": 25.67,
+    "n": 170,
+    "winRate": 0.7647058823529411,
+    "dollars": 18.62,
     "worstDollars": -10.42,
     "days": 105
    },
@@ -384,63 +384,63 @@
     "minAsk": 40,
     "side": "both",
     "maxPerDay": 3,
-    "calA": 0.7064982643204707,
-    "calB": -0.29985773126160775
+    "calA": 0.7080111125362797,
+    "calB": -0.2981960106897292
    },
-   "perTradeCents": 15.2
+   "perTradeCents": 11
   },
   {
-   "series": "KXHIGHTSATX",
-   "title": "San Antonio Daily Maximum Temperature",
+   "series": "KXHIGHTSFO",
+   "title": "San Francisco High Temperature Daily",
    "kind": "high",
-   "cli": "SAT",
-   "offset": 6,
+   "cli": "SFO",
+   "offset": 8,
    "error": null,
    "halves": [
     {
-     "n": 45,
-     "winRate": 0.8222222222222222,
-     "dollars": 27.45
+     "n": 50,
+     "winRate": 0.88,
+     "dollars": 42.05
     },
     {
-     "n": 45,
-     "winRate": 0.7333333333333333,
-     "dollars": -18.75
+     "n": 53,
+     "winRate": 0.7547169811320755,
+     "dollars": -34.81
     }
    ],
    "passed": false,
    "passedOneWindow": true,
-   "marketDays": 318,
+   "marketDays": 347,
    "testRange": [
-    "2026-08-20",
-    "2026-12-25"
+    "2026-08-10",
+    "2026-12-26"
    ],
    "train": {
-    "n": 210,
-    "winRate": 0.8047619047619048,
-    "dollars": 211.44,
-    "worstDollars": -10.65
+    "n": 142,
+    "winRate": 0.795774647887324,
+    "dollars": 84.57,
+    "worstDollars": -10.67
    },
    "test": {
-    "n": 90,
-    "winRate": 0.7777777777777778,
-    "dollars": 8.7,
-    "worstDollars": -10.67,
-    "days": 73
+    "n": 103,
+    "winRate": 0.8155339805825242,
+    "dollars": 7.24,
+    "worstDollars": -10.15,
+    "days": 69
    },
    "rules": {
     "w": 0.25,
-    "minProb": 0.75,
+    "minProb": 0.8,
     "minEdge": 1,
     "fromHour": 10,
-    "maxAsk": 90,
+    "maxAsk": 97,
     "minAsk": 3,
-    "side": "no",
+    "side": "both",
     "maxPerDay": 3,
-    "calA": 0.7539875690209861,
-    "calB": -0.2563813468770261
+    "calA": 0.7368028764171238,
+    "calB": -0.273635616346999
    },
-   "perTradeCents": 9.7
+   "perTradeCents": 7
   },
   {
    "series": "KXLOWTNYC",
@@ -463,10 +463,10 @@
    ],
    "passed": false,
    "passedOneWindow": true,
-   "marketDays": 377,
+   "marketDays": 378,
    "testRange": [
     "2026-07-27",
-    "2026-12-25"
+    "2026-12-26"
    ],
    "train": {
     "n": 68,
@@ -509,17 +509,17 @@
      "dollars": 7.98
     },
     {
-     "n": 47,
-     "winRate": 0.851063829787234,
-     "dollars": -8.71
+     "n": 48,
+     "winRate": 0.8541666666666666,
+     "dollars": -8.25
     }
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 937,
+   "marketDays": 939,
    "testRange": [
-    "2025-12-15",
-    "2026-12-24"
+    "2025-12-16",
+    "2026-12-26"
    ],
    "train": {
     "n": 77,
@@ -528,11 +528,11 @@
     "worstDollars": -10.67
    },
    "test": {
-    "n": 103,
-    "winRate": 0.8543689320388349,
-    "dollars": -0.73,
+    "n": 104,
+    "winRate": 0.8557692307692307,
+    "dollars": -0.27,
     "worstDollars": -10.62,
-    "days": 64
+    "days": 65
    },
    "rules": {
     "w": 1,
@@ -543,10 +543,10 @@
     "minAsk": 3,
     "side": "no",
     "maxPerDay": 3,
-    "calA": 0.7564769184024963,
-    "calB": -0.23741369101969256
+    "calA": 0.7575933709537207,
+    "calB": -0.23624563312561342
    },
-   "perTradeCents": -0.7
+   "perTradeCents": -0.3
   },
   {
    "series": "KXHIGHNY",
@@ -569,10 +569,10 @@
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 935,
+   "marketDays": 936,
    "testRange": [
     "2025-12-17",
-    "2026-12-25"
+    "2026-12-26"
    ],
    "train": {
     "n": 245,
@@ -602,112 +602,6 @@
    "perTradeCents": -1.1
   },
   {
-   "series": "KXLOWTDEN",
-   "title": "Lowest temperature in Denver",
-   "kind": "low",
-   "cli": "DEN",
-   "offset": 7,
-   "error": null,
-   "halves": [
-    {
-     "n": 41,
-     "winRate": 0.8292682926829268,
-     "dollars": 18.73
-    },
-    {
-     "n": 49,
-     "winRate": 0.7551020408163265,
-     "dollars": -22.5
-    }
-   ],
-   "passed": false,
-   "passedOneWindow": false,
-   "marketDays": 378,
-   "testRange": [
-    "2026-07-27",
-    "2026-12-25"
-   ],
-   "train": {
-    "n": 91,
-    "winRate": 0.7912087912087912,
-    "dollars": 8.04,
-    "worstDollars": -10.29
-   },
-   "test": {
-    "n": 90,
-    "winRate": 0.7888888888888889,
-    "dollars": -3.77,
-    "worstDollars": -10.15,
-    "days": 43
-   },
-   "rules": {
-    "w": 0.75,
-    "minProb": 0.8,
-    "minEdge": 3,
-    "fromHour": 10,
-    "maxAsk": 90,
-    "minAsk": 40,
-    "side": "no",
-    "maxPerDay": 3,
-    "calA": 0.7270138183809207,
-    "calB": -0.26381397816332464
-   },
-   "perTradeCents": -4.2
-  },
-  {
-   "series": "KXHIGHDEN",
-   "title": "Highest temperature in Denver",
-   "kind": "high",
-   "cli": "DEN",
-   "offset": 7,
-   "error": null,
-   "halves": [
-    {
-     "n": 50,
-     "winRate": 0.76,
-     "dollars": -25.14
-    },
-    {
-     "n": 45,
-     "winRate": 0.7555555555555555,
-     "dollars": 17.69
-    }
-   ],
-   "passed": false,
-   "passedOneWindow": false,
-   "marketDays": 766,
-   "testRange": [
-    "2026-02-22",
-    "2026-12-25"
-   ],
-   "train": {
-    "n": 90,
-    "winRate": 0.7888888888888889,
-    "dollars": 87.52,
-    "worstDollars": -10.15
-   },
-   "test": {
-    "n": 95,
-    "winRate": 0.7578947368421053,
-    "dollars": -7.45,
-    "worstDollars": -10.29,
-    "days": 71
-   },
-   "rules": {
-    "w": 0.75,
-    "minProb": 0.75,
-    "minEdge": 1,
-    "fromHour": 15,
-    "maxAsk": 97,
-    "minAsk": 40,
-    "side": "both",
-    "maxPerDay": 3,
-    "calA": 0.6985979336431754,
-    "calB": -0.3159594783910302
-   },
-   "perTradeCents": -7.8
-  },
-  {
    "series": "KXHIGHLAX",
    "title": "Highest temperature in Los Angeles",
    "kind": "high",
@@ -728,10 +622,10 @@
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 718,
+   "marketDays": 719,
    "testRange": [
-    "2026-03-13",
-    "2026-12-25"
+    "2026-03-14",
+    "2026-12-26"
    ],
    "train": {
     "n": 60,
@@ -755,10 +649,63 @@
     "minAsk": 3,
     "side": "no",
     "maxPerDay": 3,
-    "calA": 0.8557320224891686,
-    "calB": -0.12762707890914468
+    "calA": 0.8561545981447255,
+    "calB": -0.1272858712571746
    },
    "perTradeCents": -12.7
+  },
+  {
+   "series": "KXLOWTDEN",
+   "title": "Lowest temperature in Denver",
+   "kind": "low",
+   "cli": "DEN",
+   "offset": 7,
+   "error": null,
+   "halves": [
+    {
+     "n": 41,
+     "winRate": 0.8048780487804879,
+     "dollars": 4.17
+    },
+    {
+     "n": 49,
+     "winRate": 0.7551020408163265,
+     "dollars": -18.37
+    }
+   ],
+   "passed": false,
+   "passedOneWindow": false,
+   "marketDays": 379,
+   "testRange": [
+    "2026-07-28",
+    "2026-12-26"
+   ],
+   "train": {
+    "n": 94,
+    "winRate": 0.7978723404255319,
+    "dollars": 16.01,
+    "worstDollars": -10.29
+   },
+   "test": {
+    "n": 90,
+    "winRate": 0.7777777777777778,
+    "dollars": -14.2,
+    "worstDollars": -10.15,
+    "days": 43
+   },
+   "rules": {
+    "w": 0.75,
+    "minProb": 0.8,
+    "minEdge": 3,
+    "fromHour": 10,
+    "maxAsk": 90,
+    "minAsk": 40,
+    "side": "no",
+    "maxPerDay": 3,
+    "calA": 0.7258573818676963,
+    "calB": -0.2651531752200919
+   },
+   "perTradeCents": -15.8
   },
   {
    "series": "KXLOWTMIA",
@@ -781,10 +728,10 @@
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 375,
+   "marketDays": 376,
    "testRange": [
     "2026-07-29",
-    "2026-12-25"
+    "2026-12-26"
    ],
    "train": {
     "n": 69,
@@ -834,10 +781,10 @@
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 267,
+   "marketDays": 268,
    "testRange": [
     "2026-09-10",
-    "2026-12-25"
+    "2026-12-26"
    ],
    "train": {
     "n": 78,
@@ -867,57 +814,110 @@
    "perTradeCents": -24.6
   },
   {
-   "series": "KXHIGHTSEA",
-   "title": "Seattle Maximum Temperature Daily",
+   "series": "KXHIGHAUS",
+   "title": "Highest temperature in Austin",
    "kind": "high",
-   "cli": "SEA",
-   "offset": 8,
+   "cli": "AUS",
+   "offset": 6,
    "error": null,
    "halves": [
     {
-     "n": 34,
-     "winRate": 0.8823529411764706,
-     "dollars": -3.21
+     "n": 278,
+     "winRate": 0.7733812949640287,
+     "dollars": 11.22
     },
     {
-     "n": 38,
-     "winRate": 0.7894736842105263,
-     "dollars": -20.29
+     "n": 224,
+     "winRate": 0.7276785714285714,
+     "dollars": -146.82
     }
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 346,
+   "marketDays": 939,
    "testRange": [
-    "2026-08-09",
-    "2026-12-25"
+    "2025-12-16",
+    "2026-12-26"
    ],
    "train": {
-    "n": 120,
-    "winRate": 0.9166666666666666,
-    "dollars": 74.83,
-    "worstDollars": -9.97
+    "n": 709,
+    "winRate": 0.7743300423131171,
+    "dollars": 210.45,
+    "worstDollars": -10.42
    },
    "test": {
-    "n": 72,
-    "winRate": 0.8333333333333334,
-    "dollars": -23.5,
-    "worstDollars": -10.05,
-    "days": 50
+    "n": 502,
+    "winRate": 0.7529880478087649,
+    "dollars": -135.6,
+    "worstDollars": -10.42,
+    "days": 286
    },
    "rules": {
-    "w": 0.5,
-    "minProb": 0.9,
+    "w": 0.75,
+    "minProb": 0.85,
     "minEdge": 1,
     "fromHour": 10,
-    "maxAsk": 97,
+    "maxAsk": 90,
     "minAsk": 40,
     "side": "both",
     "maxPerDay": 3,
-    "calA": 0.734781958691441,
-    "calB": -0.2739044287406597
+    "calA": 0.6793305513672034,
+    "calB": -0.33157700484551694
    },
-   "perTradeCents": -32.6
+   "perTradeCents": -27
+  },
+  {
+   "series": "KXHIGHDEN",
+   "title": "Highest temperature in Denver",
+   "kind": "high",
+   "cli": "DEN",
+   "offset": 7,
+   "error": null,
+   "halves": [
+    {
+     "n": 112,
+     "winRate": 0.8035714285714286,
+     "dollars": 18.64
+    },
+    {
+     "n": 99,
+     "winRate": 0.7070707070707071,
+     "dollars": -92.68
+    }
+   ],
+   "passed": false,
+   "passedOneWindow": false,
+   "marketDays": 767,
+   "testRange": [
+    "2026-02-23",
+    "2026-12-26"
+   ],
+   "train": {
+    "n": 328,
+    "winRate": 0.8140243902439024,
+    "dollars": 86.38,
+    "worstDollars": -10.29
+   },
+   "test": {
+    "n": 211,
+    "winRate": 0.7582938388625592,
+    "dollars": -74.04,
+    "worstDollars": -10.42,
+    "days": 145
+   },
+   "rules": {
+    "w": 0.75,
+    "minProb": 0.9,
+    "minEdge": 1,
+    "fromHour": 10,
+    "maxAsk": 90,
+    "minAsk": 40,
+    "side": "both",
+    "maxPerDay": 3,
+    "calA": 0.6949301810117388,
+    "calB": -0.3201042328921453
+   },
+   "perTradeCents": -35.1
   },
   {
    "series": "KXHIGHMIA",
@@ -928,22 +928,22 @@
    "error": null,
    "halves": [
     {
-     "n": 78,
-     "winRate": 0.8846153846153846,
-     "dollars": -42.9
+     "n": 79,
+     "winRate": 0.8860759493670886,
+     "dollars": -42.44
     },
     {
      "n": 68,
      "winRate": 0.9117647058823529,
-     "dollars": -13.65
+     "dollars": -13.27
     }
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 931,
+   "marketDays": 932,
    "testRange": [
-    "2025-12-17",
-    "2026-12-25"
+    "2025-12-18",
+    "2026-12-26"
    ],
    "train": {
     "n": 86,
@@ -952,11 +952,11 @@
     "worstDollars": -9.97
    },
    "test": {
-    "n": 146,
-    "winRate": 0.8972602739726028,
-    "dollars": -56.55,
+    "n": 147,
+    "winRate": 0.8979591836734694,
+    "dollars": -55.71,
     "worstDollars": -10.08,
-    "days": 119
+    "days": 120
    },
    "rules": {
     "w": 0.5,
@@ -967,10 +967,63 @@
     "minAsk": 40,
     "side": "both",
     "maxPerDay": 3,
-    "calA": 0.9081861025812284,
-    "calB": -0.08120180231137276
+    "calA": 0.9072076283879413,
+    "calB": -0.08194420220868776
    },
-   "perTradeCents": -38.7
+   "perTradeCents": -37.9
+  },
+  {
+   "series": "KXHIGHTSEA",
+   "title": "Seattle Maximum Temperature Daily",
+   "kind": "high",
+   "cli": "SEA",
+   "offset": 8,
+   "error": null,
+   "halves": [
+    {
+     "n": 34,
+     "winRate": 0.8823529411764706,
+     "dollars": -3.67
+    },
+    {
+     "n": 36,
+     "winRate": 0.7777777777777778,
+     "dollars": -22.84
+    }
+   ],
+   "passed": false,
+   "passedOneWindow": false,
+   "marketDays": 347,
+   "testRange": [
+    "2026-08-10",
+    "2026-12-26"
+   ],
+   "train": {
+    "n": 120,
+    "winRate": 0.9166666666666666,
+    "dollars": 73.91,
+    "worstDollars": -9.97
+   },
+   "test": {
+    "n": 70,
+    "winRate": 0.8285714285714286,
+    "dollars": -26.51,
+    "worstDollars": -10.05,
+    "days": 48
+   },
+   "rules": {
+    "w": 0.5,
+    "minProb": 0.9,
+    "minEdge": 1,
+    "fromHour": 10,
+    "maxAsk": 97,
+    "minAsk": 40,
+    "side": "both",
+    "maxPerDay": 3,
+    "calA": 0.732313004992778,
+    "calB": -0.2764872080863639
+   },
+   "perTradeCents": -37.9
   },
   {
    "series": "KXLOWTDC",
@@ -993,10 +1046,10 @@
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 267,
+   "marketDays": 268,
    "testRange": [
     "2026-09-10",
-    "2026-12-25"
+    "2026-12-26"
    ],
    "train": {
     "n": 78,
@@ -1026,59 +1079,6 @@
    "perTradeCents": -39.1
   },
   {
-   "series": "KXHIGHAUS",
-   "title": "Highest temperature in Austin",
-   "kind": "high",
-   "cli": "AUS",
-   "offset": 6,
-   "error": null,
-   "halves": [
-    {
-     "n": 239,
-     "winRate": 0.7615062761506276,
-     "dollars": -27.66
-    },
-    {
-     "n": 193,
-     "winRate": 0.6994818652849741,
-     "dollars": -190.61
-    }
-   ],
-   "passed": false,
-   "passedOneWindow": false,
-   "marketDays": 938,
-   "testRange": [
-    "2025-12-15",
-    "2026-12-25"
-   ],
-   "train": {
-    "n": 635,
-    "winRate": 0.7700787401574803,
-    "dollars": 223.86,
-    "worstDollars": -10.42
-   },
-   "test": {
-    "n": 432,
-    "winRate": 0.7337962962962963,
-    "dollars": -218.27,
-    "worstDollars": -10.42,
-    "days": 257
-   },
-   "rules": {
-    "w": 1,
-    "minProb": 0.9,
-    "minEdge": 3,
-    "fromHour": 10,
-    "maxAsk": 97,
-    "minAsk": 40,
-    "side": "both",
-    "maxPerDay": 3,
-    "calA": 0.6797736098844447,
-    "calB": -0.3310753687171497
-   },
-   "perTradeCents": -50.5
-  },
-  {
    "series": "KXLOWTPHX",
    "title": "Low Temperature Phoenix",
    "kind": "low",
@@ -1099,10 +1099,10 @@
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 266,
+   "marketDays": 267,
    "testRange": [
-    "2026-09-09",
-    "2026-12-25"
+    "2026-09-10",
+    "2026-12-26"
    ],
    "train": {
     "n": 61,
@@ -1126,8 +1126,8 @@
     "minAsk": 40,
     "side": "no",
     "maxPerDay": 3,
-    "calA": 0.9248631653440634,
-    "calB": -0.05638902312880187
+    "calA": 0.9266290315280983,
+    "calB": -0.0553094028566674
    },
    "perTradeCents": -51
   },
@@ -1152,10 +1152,10 @@
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 267,
+   "marketDays": 268,
    "testRange": [
     "2026-09-10",
-    "2026-12-25"
+    "2026-12-26"
    ],
    "train": {
     "n": 63,
@@ -1185,59 +1185,6 @@
    "perTradeCents": -59.4
   },
   {
-   "series": "KXHIGHTHOU",
-   "title": "Daily High Temperature Houston",
-   "kind": "high",
-   "cli": "HOU",
-   "offset": 6,
-   "error": null,
-   "halves": [
-    {
-     "n": 62,
-     "winRate": 0.7419354838709677,
-     "dollars": -26.99
-    },
-    {
-     "n": 54,
-     "winRate": 0.7037037037037037,
-     "dollars": -42.97
-    }
-   ],
-   "passed": false,
-   "passedOneWindow": false,
-   "marketDays": 318,
-   "testRange": [
-    "2026-08-20",
-    "2026-12-25"
-   ],
-   "train": {
-    "n": 256,
-    "winRate": 0.83984375,
-    "dollars": 283.42,
-    "worstDollars": -10.56
-   },
-   "test": {
-    "n": 116,
-    "winRate": 0.7241379310344828,
-    "dollars": -69.96,
-    "worstDollars": -10.51,
-    "days": 78
-   },
-   "rules": {
-    "w": 1,
-    "minProb": 0.9,
-    "minEdge": 1,
-    "fromHour": 10,
-    "maxAsk": 97,
-    "minAsk": 3,
-    "side": "no",
-    "maxPerDay": 3,
-    "calA": 0.7832073890598381,
-    "calB": -0.21272646188740307
-   },
-   "perTradeCents": -60.3
-  },
-  {
    "series": "KXHIGHTDC",
    "title": "Washington DC Daily Max Temp",
    "kind": "high",
@@ -1258,10 +1205,10 @@
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 340,
+   "marketDays": 341,
    "testRange": [
     "2026-08-12",
-    "2026-12-25"
+    "2026-12-26"
    ],
    "train": {
     "n": 75,
@@ -1299,33 +1246,33 @@
    "error": null,
    "halves": [
     {
-     "n": 89,
-     "winRate": 0.7303370786516854,
-     "dollars": -92.76
+     "n": 88,
+     "winRate": 0.7386363636363636,
+     "dollars": -82.18
     },
     {
      "n": 81,
      "winRate": 0.7037037037037037,
-     "dollars": -39.6
+     "dollars": -29.21
     }
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 318,
+   "marketDays": 319,
    "testRange": [
-    "2026-08-20",
-    "2026-12-25"
+    "2026-08-21",
+    "2026-12-26"
    ],
    "train": {
-    "n": 350,
-    "winRate": 0.82,
-    "dollars": 277.07,
+    "n": 352,
+    "winRate": 0.8181818181818182,
+    "dollars": 268.04,
     "worstDollars": -10.68
    },
    "test": {
-    "n": 170,
-    "winRate": 0.7176470588235294,
-    "dollars": -132.36,
+    "n": 169,
+    "winRate": 0.7218934911242604,
+    "dollars": -111.39,
     "worstDollars": -10.62,
     "days": 97
    },
@@ -1338,116 +1285,63 @@
     "minAsk": 3,
     "side": "both",
     "maxPerDay": 3,
-    "calA": 0.8146401413757393,
-    "calB": -0.1863109830039396
+    "calA": 0.8147520302997767,
+    "calB": -0.18605144365256002
    },
-   "perTradeCents": -77.9
+   "perTradeCents": -65.9
   },
   {
-   "series": "KXLOWTSFO",
-   "title": "Lowest Temperature San Francisco",
-   "kind": "low",
-   "cli": "SFO",
-   "offset": 8,
+   "series": "KXHIGHTHOU",
+   "title": "Daily High Temperature Houston",
+   "kind": "high",
+   "cli": "HOU",
+   "offset": 6,
    "error": null,
    "halves": [
     {
-     "n": 21,
-     "winRate": 0.8095238095238095,
-     "dollars": 24.14
+     "n": 58,
+     "winRate": 0.7241379310344828,
+     "dollars": -51.37
     },
     {
-     "n": 22,
-     "winRate": 0.5,
-     "dollars": -64.07
+     "n": 55,
+     "winRate": 0.6909090909090909,
+     "dollars": -49.52
     }
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 267,
+   "marketDays": 319,
    "testRange": [
-    "2026-09-10",
-    "2026-12-25"
+    "2026-08-21",
+    "2026-12-26"
    ],
    "train": {
-    "n": 89,
-    "winRate": 0.8764044943820225,
-    "dollars": 288.05,
-    "worstDollars": -10.68
+    "n": 251,
+    "winRate": 0.848605577689243,
+    "dollars": 277.9,
+    "worstDollars": -10.56
    },
    "test": {
-    "n": 43,
-    "winRate": 0.6511627906976745,
-    "dollars": -39.93,
-    "worstDollars": -10.65,
-    "days": 24
-   },
-   "rules": {
-    "w": 0.75,
-    "minProb": 0.75,
-    "minEdge": 6,
-    "fromHour": 15,
-    "maxAsk": 97,
-    "minAsk": 3,
-    "side": "both",
-    "maxPerDay": 3,
-    "calA": 1.109542047501053,
-    "calB": 0.03463442669740522
-   },
-   "perTradeCents": -92.9
-  },
-  {
-   "series": "KXLOWTSEA",
-   "title": "Low Temperature Seattle",
-   "kind": "low",
-   "cli": "SEA",
-   "offset": 8,
-   "error": null,
-   "halves": [
-    {
-     "n": 46,
-     "winRate": 0.5869565217391305,
-     "dollars": -88.61
-    },
-    {
-     "n": 43,
-     "winRate": 0.6511627906976745,
-     "dollars": 3.57
-    }
-   ],
-   "passed": false,
-   "passedOneWindow": false,
-   "marketDays": 267,
-   "testRange": [
-    "2026-09-10",
-    "2026-12-25"
-   ],
-   "train": {
-    "n": 85,
-    "winRate": 0.8588235294117647,
-    "dollars": 93.09,
-    "worstDollars": -10.54
-   },
-   "test": {
-    "n": 89,
-    "winRate": 0.6179775280898876,
-    "dollars": -85.04,
-    "worstDollars": -10.68,
-    "days": 42
+    "n": 113,
+    "winRate": 0.7079646017699115,
+    "dollars": -100.89,
+    "worstDollars": -10.51,
+    "days": 77
    },
    "rules": {
     "w": 1,
-    "minProb": 0.75,
+    "minProb": 0.9,
     "minEdge": 1,
-    "fromHour": 17,
+    "fromHour": 10,
     "maxAsk": 97,
     "minAsk": 3,
-    "side": "both",
+    "side": "no",
     "maxPerDay": 3,
-    "calA": 1.0777984824916516,
-    "calB": 0.021443953871540865
+    "calA": 0.7802843606093589,
+    "calB": -0.21531855934482005
    },
-   "perTradeCents": -95.6
+   "perTradeCents": -89.3
   },
   {
    "series": "KXHIGHTMIN",
@@ -1470,10 +1364,10 @@
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 325,
+   "marketDays": 326,
    "testRange": [
     "2026-08-18",
-    "2026-12-25"
+    "2026-12-26"
    ],
    "train": {
     "n": 290,
@@ -1523,10 +1417,10 @@
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 266,
+   "marketDays": 267,
    "testRange": [
-    "2026-09-10",
-    "2026-12-25"
+    "2026-09-11",
+    "2026-12-26"
    ],
    "train": {
     "n": 75,
@@ -1550,8 +1444,8 @@
     "minAsk": 40,
     "side": "no",
     "maxPerDay": 3,
-    "calA": 1.0163171576924435,
-    "calB": -0.005272704069786736
+    "calA": 1.0189548266694084,
+    "calB": -0.003940478704214628
    },
    "perTradeCents": -100.6
   },
@@ -1629,10 +1523,10 @@
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 267,
+   "marketDays": 268,
    "testRange": [
     "2026-09-10",
-    "2026-12-25"
+    "2026-12-26"
    ],
    "train": {
     "n": 107,
@@ -1672,31 +1566,31 @@
     {
      "n": 32,
      "winRate": 0.71875,
-     "dollars": -24.93
+     "dollars": -24.01
     },
     {
      "n": 36,
      "winRate": 0.6388888888888888,
-     "dollars": -53.65
+     "dollars": -52.84
     }
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 266,
+   "marketDays": 267,
    "testRange": [
-    "2026-09-09",
-    "2026-12-25"
+    "2026-09-10",
+    "2026-12-26"
    ],
    "train": {
-    "n": 84,
-    "winRate": 0.7738095238095238,
-    "dollars": 231.78,
+    "n": 85,
+    "winRate": 0.7764705882352941,
+    "dollars": 233.01,
     "worstDollars": -10.65
    },
    "test": {
     "n": 68,
     "winRate": 0.6764705882352942,
-    "dollars": -78.58,
+    "dollars": -76.85,
     "worstDollars": -10.68,
     "days": 31
    },
@@ -1709,10 +1603,116 @@
     "minAsk": 3,
     "side": "both",
     "maxPerDay": 3,
-    "calA": 1.1652373006029932,
-    "calB": 0.08016737073219338
+    "calA": 1.1687419932352365,
+    "calB": 0.08187808262849001
    },
-   "perTradeCents": -115.6
+   "perTradeCents": -113
+  },
+  {
+   "series": "KXLOWTSFO",
+   "title": "Lowest Temperature San Francisco",
+   "kind": "low",
+   "cli": "SFO",
+   "offset": 8,
+   "error": null,
+   "halves": [
+    {
+     "n": 21,
+     "winRate": 0.8095238095238095,
+     "dollars": 24.14
+    },
+    {
+     "n": 23,
+     "winRate": 0.4782608695652174,
+     "dollars": -74.22
+    }
+   ],
+   "passed": false,
+   "passedOneWindow": false,
+   "marketDays": 268,
+   "testRange": [
+    "2026-09-10",
+    "2026-12-26"
+   ],
+   "train": {
+    "n": 89,
+    "winRate": 0.8764044943820225,
+    "dollars": 288.05,
+    "worstDollars": -10.68
+   },
+   "test": {
+    "n": 44,
+    "winRate": 0.6363636363636364,
+    "dollars": -50.08,
+    "worstDollars": -10.65,
+    "days": 25
+   },
+   "rules": {
+    "w": 0.75,
+    "minProb": 0.75,
+    "minEdge": 6,
+    "fromHour": 15,
+    "maxAsk": 97,
+    "minAsk": 3,
+    "side": "both",
+    "maxPerDay": 3,
+    "calA": 1.109542047501053,
+    "calB": 0.03463442669740522
+   },
+   "perTradeCents": -113.8
+  },
+  {
+   "series": "KXLOWTSEA",
+   "title": "Low Temperature Seattle",
+   "kind": "low",
+   "cli": "SEA",
+   "offset": 8,
+   "error": null,
+   "halves": [
+    {
+     "n": 46,
+     "winRate": 0.5869565217391305,
+     "dollars": -88.61
+    },
+    {
+     "n": 45,
+     "winRate": 0.6222222222222222,
+     "dollars": -17.08
+    }
+   ],
+   "passed": false,
+   "passedOneWindow": false,
+   "marketDays": 268,
+   "testRange": [
+    "2026-09-10",
+    "2026-12-26"
+   ],
+   "train": {
+    "n": 85,
+    "winRate": 0.8588235294117647,
+    "dollars": 93.09,
+    "worstDollars": -10.54
+   },
+   "test": {
+    "n": 91,
+    "winRate": 0.6043956043956044,
+    "dollars": -105.69,
+    "worstDollars": -10.68,
+    "days": 43
+   },
+   "rules": {
+    "w": 1,
+    "minProb": 0.75,
+    "minEdge": 1,
+    "fromHour": 17,
+    "maxAsk": 97,
+    "minAsk": 3,
+    "side": "both",
+    "maxPerDay": 3,
+    "calA": 1.0777984824916516,
+    "calB": 0.021443953871540865
+   },
+   "perTradeCents": -116.1
   },
   {
    "series": "KXLOWTAUS",
@@ -1735,15 +1735,15 @@
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 377,
+   "marketDays": 378,
    "testRange": [
     "2026-07-27",
-    "2026-12-25"
+    "2026-12-26"
    ],
    "train": {
     "n": 102,
     "winRate": 0.7745098039215687,
-    "dollars": 208.24,
+    "dollars": 209.14,
     "worstDollars": -10.63
    },
    "test": {
@@ -1762,8 +1762,8 @@
     "minAsk": 3,
     "side": "both",
     "maxPerDay": 3,
-    "calA": 0.9393288322797086,
-    "calB": -0.06227402482298177
+    "calA": 0.9397295829673453,
+    "calB": -0.06193766828486894
    },
    "perTradeCents": -121.3
   },
@@ -1788,10 +1788,10 @@
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 267,
+   "marketDays": 268,
    "testRange": [
     "2026-09-10",
-    "2026-12-25"
+    "2026-12-26"
    ],
    "train": {
     "n": 81,
@@ -1841,10 +1841,10 @@
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 267,
+   "marketDays": 268,
    "testRange": [
     "2026-09-10",
-    "2026-12-25"
+    "2026-12-26"
    ],
    "train": {
     "n": 60,
@@ -1940,17 +1940,17 @@
      "dollars": -61.82
     },
     {
-     "n": 47,
-     "winRate": 0.48936170212765956,
-     "dollars": -114.62
+     "n": 48,
+     "winRate": 0.5,
+     "dollars": -113.78
     }
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 323,
+   "marketDays": 324,
    "testRange": [
-    "2026-08-18",
-    "2026-12-25"
+    "2026-08-19",
+    "2026-12-26"
    ],
    "train": {
     "n": 192,
@@ -1959,9 +1959,9 @@
     "worstDollars": -10.68
    },
    "test": {
-    "n": 93,
-    "winRate": 0.5483870967741935,
-    "dollars": -176.44,
+    "n": 94,
+    "winRate": 0.5531914893617021,
+    "dollars": -175.6,
     "worstDollars": -10.63,
     "days": 69
    },
@@ -1974,63 +1974,10 @@
     "minAsk": 3,
     "side": "both",
     "maxPerDay": 3,
-    "calA": 0.8315934534037736,
-    "calB": -0.1756850291983471
+    "calA": 0.8343229841370661,
+    "calB": -0.17300340544474238
    },
-   "perTradeCents": -189.7
-  },
-  {
-   "series": "KXLOWTHOU",
-   "title": "Low Temperature Houston",
-   "kind": "low",
-   "cli": "HOU",
-   "offset": 6,
-   "error": null,
-   "halves": [
-    {
-     "n": 25,
-     "winRate": 0.44,
-     "dollars": -106.57
-    },
-    {
-     "n": 29,
-     "winRate": 0.7241379310344828,
-     "dollars": -2.76
-    }
-   ],
-   "passed": false,
-   "passedOneWindow": false,
-   "marketDays": 267,
-   "testRange": [
-    "2026-09-10",
-    "2026-12-25"
-   ],
-   "train": {
-    "n": 112,
-    "winRate": 0.8660714285714286,
-    "dollars": 140.42,
-    "worstDollars": -10.35
-   },
-   "test": {
-    "n": 54,
-    "winRate": 0.5925925925925926,
-    "dollars": -109.33,
-    "worstDollars": -10.35,
-    "days": 24
-   },
-   "rules": {
-    "w": 1,
-    "minProb": 0.75,
-    "minEdge": 1,
-    "fromHour": 15,
-    "maxAsk": 90,
-    "minAsk": 40,
-    "side": "both",
-    "maxPerDay": 3,
-    "calA": 1.0592354240795983,
-    "calB": 0.02007718445317081
-   },
-   "perTradeCents": -202.5
+   "perTradeCents": -186.8
   },
   {
    "series": "KXHIGHTLV",
@@ -2053,10 +2000,10 @@
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 346,
+   "marketDays": 347,
    "testRange": [
-    "2026-08-09",
-    "2026-12-25"
+    "2026-08-10",
+    "2026-12-26"
    ],
    "train": {
     "n": 201,
@@ -2080,10 +2027,63 @@
     "minAsk": 3,
     "side": "both",
     "maxPerDay": 3,
-    "calA": 0.7600669038994543,
-    "calB": -0.23297545481602538
+    "calA": 0.761590662334955,
+    "calB": -0.23158558270483573
    },
    "perTradeCents": -202.7
+  },
+  {
+   "series": "KXLOWTHOU",
+   "title": "Low Temperature Houston",
+   "kind": "low",
+   "cli": "HOU",
+   "offset": 6,
+   "error": null,
+   "halves": [
+    {
+     "n": 25,
+     "winRate": 0.44,
+     "dollars": -106.57
+    },
+    {
+     "n": 29,
+     "winRate": 0.7241379310344828,
+     "dollars": -3.36
+    }
+   ],
+   "passed": false,
+   "passedOneWindow": false,
+   "marketDays": 268,
+   "testRange": [
+    "2026-09-10",
+    "2026-12-26"
+   ],
+   "train": {
+    "n": 112,
+    "winRate": 0.8660714285714286,
+    "dollars": 140.42,
+    "worstDollars": -10.35
+   },
+   "test": {
+    "n": 54,
+    "winRate": 0.5925925925925926,
+    "dollars": -109.93,
+    "worstDollars": -10.35,
+    "days": 24
+   },
+   "rules": {
+    "w": 1,
+    "minProb": 0.75,
+    "minEdge": 1,
+    "fromHour": 15,
+    "maxAsk": 90,
+    "minAsk": 40,
+    "side": "both",
+    "maxPerDay": 3,
+    "calA": 1.059235488409101,
+    "calB": 0.020077226889569002
+   },
+   "perTradeCents": -203.6
   },
   {
    "series": "KXLOWTSAN",
@@ -2106,10 +2106,10 @@
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 127,
+   "marketDays": 128,
    "testRange": [
     "2026-11-03",
-    "2026-12-25"
+    "2026-12-26"
    ],
    "train": {
     "n": 70,
@@ -2159,10 +2159,10 @@
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 378,
+   "marketDays": 379,
    "testRange": [
-    "2026-07-27",
-    "2026-12-25"
+    "2026-07-28",
+    "2026-12-26"
    ],
    "train": {
     "n": 144,
@@ -2186,8 +2186,8 @@
     "minAsk": 3,
     "side": "both",
     "maxPerDay": 3,
-    "calA": 0.8035430309131903,
-    "calB": -0.1835267935039779
+    "calA": 0.8020671206086343,
+    "calB": -0.1852640949133664
    },
    "perTradeCents": -250.5
   },
@@ -2205,17 +2205,17 @@
      "dollars": -72.4
     },
     {
-     "n": 18,
-     "winRate": 0.6666666666666666,
-     "dollars": -32.03
+     "n": 19,
+     "winRate": 0.6842105263157895,
+     "dollars": -30.48
     }
    ],
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 122,
+   "marketDays": 123,
    "testRange": [
     "2026-11-07",
-    "2026-12-25"
+    "2026-12-26"
    ],
    "train": {
     "n": 60,
@@ -2224,11 +2224,11 @@
     "worstDollars": -10.35
    },
    "test": {
-    "n": 38,
-    "winRate": 0.5789473684210527,
-    "dollars": -104.43,
+    "n": 39,
+    "winRate": 0.5897435897435898,
+    "dollars": -102.88,
     "worstDollars": -10.29,
-    "days": 26
+    "days": 27
    },
    "rules": {
     "w": 1,
@@ -2242,7 +2242,7 @@
     "calA": 0.7021795399178027,
     "calB": -0.30196238058944747
    },
-   "perTradeCents": -274.8
+   "perTradeCents": -263.8
   },
   {
    "series": "KXHIGHTEWR",
@@ -2254,10 +2254,10 @@
    "halves": null,
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 122,
+   "marketDays": 123,
    "testRange": [
     "2026-11-07",
-    "2026-12-25"
+    "2026-12-26"
    ],
    "train": null,
    "test": null,
@@ -2270,7 +2270,7 @@
    "kind": "high",
    "cli": "MCO",
    "offset": 5,
-   "error": "Only 9 market days with readings so far.",
+   "error": "Only 11 market days with readings so far.",
    "halves": null,
    "passed": false,
    "passedOneWindow": false,
@@ -2291,10 +2291,10 @@
    "halves": null,
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 127,
+   "marketDays": 128,
    "testRange": [
     "2026-11-03",
-    "2026-12-25"
+    "2026-12-26"
    ],
    "train": null,
    "test": null,
@@ -2311,10 +2311,10 @@
    "halves": null,
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 120,
+   "marketDays": 121,
    "testRange": [
     "2026-11-08",
-    "2026-12-25"
+    "2026-12-26"
    ],
    "train": null,
    "test": null,
@@ -2331,10 +2331,10 @@
    "halves": null,
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 122,
+   "marketDays": 123,
    "testRange": [
     "2026-11-07",
-    "2026-12-25"
+    "2026-12-26"
    ],
    "train": null,
    "test": null,
@@ -2347,7 +2347,7 @@
    "kind": "low",
    "cli": "MCO",
    "offset": 5,
-   "error": "Only 10 market days with readings so far.",
+   "error": "Only 11 market days with readings so far.",
    "halves": null,
    "passed": false,
    "passedOneWindow": false,
@@ -2368,10 +2368,10 @@
    "halves": null,
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 120,
+   "marketDays": 121,
    "testRange": [
     "2026-11-08",
-    "2026-12-25"
+    "2026-12-26"
    ],
    "train": null,
    "test": null,
@@ -2388,10 +2388,10 @@
    "halves": null,
    "passed": false,
    "passedOneWindow": false,
-   "marketDays": 122,
+   "marketDays": 123,
    "testRange": [
     "2026-11-07",
-    "2026-12-25"
+    "2026-12-26"
    ],
    "train": null,
    "test": null,
