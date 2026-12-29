@@ -1,5 +1,5 @@
 {
- "built": 1798500784036,
+ "built": 1798577939048,
  "cities": [
   {
    "series": "KXLOWTTTN",
@@ -498,6 +498,15 @@
    "fahrenheit": false
   },
   {
+   "series": "KXLOWTWPB",
+   "kind": "low",
+   "title": "Lowest temperature in West Palm Beach",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
    "series": "KXLOWTVHHH",
    "kind": "low",
    "title": "Daily low temp Hong Kong",
@@ -523,6 +532,15 @@
    "offset": 5,
    "active": true,
    "fahrenheit": true
+  },
+  {
+   "series": "KXLOWTTPA",
+   "kind": "low",
+   "title": "Lowest temperature in Tampa",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
   },
   {
    "series": "KXLOWTSFO",
@@ -1002,6 +1020,15 @@
    "fahrenheit": false
   },
   {
+   "series": "KXHIGHTWPB",
+   "kind": "high",
+   "title": "Highest temperature in West Palm Beach",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
+  },
+  {
    "series": "KXHIGHTVHHH",
    "kind": "high",
    "title": "Daily high temp Hong Kong",
@@ -1027,6 +1054,15 @@
    "offset": 5,
    "active": true,
    "fahrenheit": true
+  },
+  {
+   "series": "KXHIGHTTPA",
+   "kind": "high",
+   "title": "Highest temperature in Tampa",
+   "cli": null,
+   "offset": null,
+   "active": false,
+   "fahrenheit": false
   },
   {
    "series": "KXHIGHTSFO",
