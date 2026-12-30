@@ -1,12 +1,30 @@
 {
- "built": 1798577939048,
+ "built": 1798662489230,
  "cities": [
+  {
+   "series": "KXLOWTWPB",
+   "kind": "low",
+   "title": "Lowest temperature in West Palm Beach",
+   "cli": "DJT",
+   "asos": "DJT",
+   "offset": 5,
+   "aliases": []
+  },
   {
    "series": "KXLOWTTTN",
    "kind": "low",
    "title": "Trenton Daily low temp ",
    "cli": "TTN",
    "asos": "TTN",
+   "offset": 5,
+   "aliases": []
+  },
+  {
+   "series": "KXLOWTTPA",
+   "kind": "low",
+   "title": "Lowest temperature in Tampa",
+   "cli": "TPA",
+   "asos": "TPA",
    "offset": 5,
    "aliases": []
   },
@@ -227,11 +245,29 @@
    "aliases": []
   },
   {
+   "series": "KXHIGHTWPB",
+   "kind": "high",
+   "title": "Highest temperature in West Palm Beach",
+   "cli": "DJT",
+   "asos": "DJT",
+   "offset": 5,
+   "aliases": []
+  },
+  {
    "series": "KXHIGHTTTN",
    "kind": "high",
    "title": "Trenton, NJ Daily Max Temp",
    "cli": "TTN",
    "asos": "TTN",
+   "offset": 5,
+   "aliases": []
+  },
+  {
+   "series": "KXHIGHTTPA",
+   "kind": "high",
+   "title": "Highest temperature in Tampa",
+   "cli": "TPA",
+   "asos": "TPA",
    "offset": 5,
    "aliases": []
   },
@@ -501,10 +537,10 @@
    "series": "KXLOWTWPB",
    "kind": "low",
    "title": "Lowest temperature in West Palm Beach",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
+   "cli": "DJT",
+   "offset": 5,
+   "active": true,
+   "fahrenheit": true
   },
   {
    "series": "KXLOWTVHHH",
@@ -537,10 +573,10 @@
    "series": "KXLOWTTPA",
    "kind": "low",
    "title": "Lowest temperature in Tampa",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
+   "cli": "TPA",
+   "offset": 5,
+   "active": true,
+   "fahrenheit": true
   },
   {
    "series": "KXLOWTSFO",
@@ -1023,10 +1059,10 @@
    "series": "KXHIGHTWPB",
    "kind": "high",
    "title": "Highest temperature in West Palm Beach",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
+   "cli": "DJT",
+   "offset": 5,
+   "active": true,
+   "fahrenheit": true
   },
   {
    "series": "KXHIGHTVHHH",
@@ -1059,10 +1095,10 @@
    "series": "KXHIGHTTPA",
    "kind": "high",
    "title": "Highest temperature in Tampa",
-   "cli": null,
-   "offset": null,
-   "active": false,
-   "fahrenheit": false
+   "cli": "TPA",
+   "offset": 5,
+   "active": true,
+   "fahrenheit": true
   },
   {
    "series": "KXHIGHTSFO",
